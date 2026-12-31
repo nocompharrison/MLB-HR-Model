@@ -1,4 +1,4 @@
-<!-- source: https://www.rotowire.com/basketball/nba-dfs-picks-today.php | fetched: 2026-12-31 18:35 ET -->
+<!-- source: https://www.rotowire.com/basketball/nba-dfs-picks-today.php | fetched: 2026-12-31 18:50 ET -->
 
 # NBA DFS Picks Today
 ![Author Image](https://assets.rotowire.com/images/photos/Joe-Mayo.png)
@@ -21,6 +21,12 @@ Stay on top of the most important news impacting today's slate with our live new
 Thursday, December 31 - Latest RotoWire player news for tonight's games
 All newsTop stories
 Teams playing today (18) All NBA news Atlanta Hawks (MIL @ ATL) Brooklyn Nets (BKN @ SAC) Charlotte Hornets (SAN @ CHA) Cleveland Cavaliers (LAC @ CLE) Denver Nuggets (DEN @ MIN) Indiana Pacers (ORL @ IND) Los Angeles Clippers (LAC @ CLE) Los Angeles Lakers (LAL @ NOP) Miami Heat (MIA @ OKC) Milwaukee Bucks (MIL @ ATL) Minnesota Timberwolves (DEN @ MIN) New Orleans Pelicans (LAL @ NOP) New York Knicks (NYK @ PHX) Oklahoma City Thunder (MIA @ OKC) Orlando Magic (ORL @ IND) Phoenix Suns (NYK @ PHX) Sacramento Kings (BKN @ SAC) San Antonio Spurs (SAN @ CHA)
+Miami HeatMIA @ OKC - 8:00 PM ET
+**[Tim Hardaway](https://www.rotowire.com/basketball/player/tim-hardaway-3459)** _F_ OUT6:37 PM ET
+#### Won't face Oklahoma City
+Hardaway (illness) is listed as out for Thursday's game versus the Thunder.
+Analysis
+Hardaway logged 18 minutes in Tuesday's 115-99 loss to Dallas, though he will miss Thursday's meeting with Oklahoma City due to an illness, marking his second absence in the last three games. Without him, Ryan Conwell and Myron Gardner are the favorites to see increased action.
 Los Angeles LakersLAL @ NOP - 8:00 PM ET
 **[Walker Kessler](https://www.rotowire.com/basketball/player/walker-kessler-5644)** _C_ OUT _Top_ 6:10 PM ET
 #### Won't play Thursday
@@ -45,13 +51,7 @@ Atlanta HawksMIL @ ATL - 3:00 PM ET
 Alexander-Walker amassed 32 points (10-18 FG, 6-7 3Pt, 6-6 FT), nine assists, five rebounds and one steal across 35 minutes in Thursday's 128-111 win over the Bucks.
 Analysis
 Alexander-Walker got into a rhythm from beyond the arc and erupted for a game-high scoring total against Milwaukee. The 28-year-old has knocked down six triples in back-to-back outings following a three-game stretch in which he shot just 3-for-23 from downtown. He also paced all players in assists Thursday, dishing out a season-high nine dimes.
-Milwaukee BucksMIL @ ATL - 3:00 PM ET
-**[Kel'el Ware](https://www.rotowire.com/basketball/player/kelel-ware-6275)** _C_ _Top_ 5:23 PM ET
-#### Logs another double-double in loss
-Ware finished Thursday's 128-111 loss to the Hawks with 29 points (12-18 FG, 5-6 3Pt), 13 rebounds, four assists, two blocks and one steal across 36 minutes.
-Analysis
-Ware turned in an efficient all-around shooting performance and torched the nets from beyond the arc en route to a team-high scoring total. The third-year center also paced all players in rebounds, securing his fifth straight double-double. During that span, he's averaged 18.6 points, 12.6 rebounds, 2.8 assists, 1.0 steals and 1.0 blocks per contest.
-Show 5 more (29 remaining)
+Show 5 more (30 remaining)
 Top = RotoWire's highest-priority updates. Injury tags: Q = Questionable, P = Probable, D = Doubtful, OUT = Out (hover for details). Updates every 5 minutes.News: RotoWire
 ## **NBA Starting Lineups**
 Know who is expected to start, with salaries and projected points for Draftkings and Fanduel. Bookmark our [NBA starting lineups](https://www.rotowire.com/basketball/nba-lineups.php) page to turn on alerts and view the next day's lineups.

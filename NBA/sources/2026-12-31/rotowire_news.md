@@ -1,4 +1,4 @@
-<!-- source: https://www.rotowire.com/basketball/news.php | fetched: 2026-12-31 18:35 ET -->
+<!-- source: https://www.rotowire.com/basketball/news.php | fetched: 2026-12-31 18:50 ET -->
 
 News Filters
 [All](https://www.rotowire.com/basketball/news.php?view=all) [Latest](https://www.rotowire.com/basketball/news.php) [Injuries](https://www.rotowire.com/basketball/news.php?view=injuries) [Top](https://www.rotowire.com/basketball/news.php?view=top) [ATL](https://www.rotowire.com/basketball/news.php?team=ATL) [BKN](https://www.rotowire.com/basketball/news.php?team=BKN) [BOS](https://www.rotowire.com/basketball/news.php?team=BOS) [CHA](https://www.rotowire.com/basketball/news.php?team=CHA) [CHI](https://www.rotowire.com/basketball/news.php?team=CHI) [CLE](https://www.rotowire.com/basketball/news.php?team=CLE) [DET](https://www.rotowire.com/basketball/news.php?team=DET) [IND](https://www.rotowire.com/basketball/news.php?team=IND) [MIA](https://www.rotowire.com/basketball/news.php?team=MIA) [MIL](https://www.rotowire.com/basketball/news.php?team=MIL) [NYK](https://www.rotowire.com/basketball/news.php?team=NYK) [ORL](https://www.rotowire.com/basketball/news.php?team=ORL) [PHI](https://www.rotowire.com/basketball/news.php?team=PHI) [TOR](https://www.rotowire.com/basketball/news.php?team=TOR) [WAS](https://www.rotowire.com/basketball/news.php?team=WAS)
@@ -12,6 +12,14 @@ Positions
 News Display Mode
 Compact 
 Expanded 
+![MIA](https://assets.rotowire.com/images/teamlogo/basketball/100MIA.png?v=10)
+[Tim Hardaway](https://www.rotowire.com/basketball/player/tim-hardaway-3459)[Won't face Oklahoma City](https://www.rotowire.com/basketball/headlines/tim-hardaway-injury-wont-face-oklahoma-city-546539)
+**F** Miami Heat
+Illness
+December 31, 2026
+Hardaway (illness) is listed as [out](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-31_06_30PM.pdf) for Thursday's game versus the Thunder.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
 ![WAS](https://assets.rotowire.com/images/teamlogo/basketball/100WAS.png?v=10)
 [Draymond Green](https://www.rotowire.com/basketball/player/draymond-green-3299)[Will remain away from team](https://www.rotowire.com/basketball/headlines/draymond-green-injury-will-remain-away-from-team-546538)
 **C** Washington Wizards
@@ -193,14 +201,6 @@ George (right groin strain) is [out](https://ak-static.cms.nba.com/referee/injur
 Oblique
 December 31, 2026
 Podziemski is expected to miss at least two weeks after being diagnosed with an oblique strain, per [Shams Charania of ESPN](https://x.com/ShamsCharania/status/2138749420875251878?s=20).
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![TOR](https://assets.rotowire.com/images/teamlogo/basketball/100TOR.png?v=10)
-[Jakob Poeltl](https://www.rotowire.com/basketball/player/jakob-poeltl-3870)[Questionable for Friday](https://www.rotowire.com/basketball/headlines/jakob-poeltl-injury-questionable-for-friday-546514)
-**C** Toronto Raptors
-Ribs
-December 31, 2026
-Poeltl (rib) is [listed as questionable](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2026-12-31_04_15PM.pdf) for Friday's game against the Clippers.
 **ANALYSIS**  
 [Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
 [Get More News](https://www.rotowire.com/subscribe/)
