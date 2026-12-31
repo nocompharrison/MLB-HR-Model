@@ -1,4 +1,4 @@
-# NBA transcripts | 2026-12-31 | updated 2026-12-31 18:36 ET
+# NBA transcripts | 2026-12-31 | updated 2026-12-31 18:51 ET
 # raw base: https://raw.githubusercontent.com/nocompharrison/MLB-HR-Model/main/
 # 18 files in NBA/transcripts/2026-12-31:
 NBA/transcripts/2026-12-31/2R97ad4g-nE_ActionNetwork_Top_NBA_Picks_Player_Props_Best_Bets_for_Thursday_12_31_Buckets_Podcas.txt
