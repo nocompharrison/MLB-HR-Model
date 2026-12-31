@@ -1,4 +1,4 @@
-<!-- source: https://www.fantasypros.com/nba/player-news.php | fetched: 2026-12-31 16:11 ET -->
+<!-- source: https://www.fantasypros.com/nba/player-news.php | fetched: 2026-12-31 18:06 ET -->
 
 # Fantasy Basketball News
 ##  Latest Player Updates 
@@ -7,6 +7,34 @@
 All News Breaking News Rumors NBA Draft Game Recaps Injuries Transactions
 Teams Atlanta Hawks Boston Celtics Brooklyn Nets Charlotte Hornets Chicago Bulls Cleveland Cavaliers Dallas Mavericks Denver Nuggets Detroit Pistons Golden State Warriors Houston Rockets Indiana Pacers Los Angeles Clippers Los Angeles Lakers Memphis Grizzlies Miami Heat Milwaukee Bucks Minnesota Timberwolves New Orleans Pelicans New York Knicks Oklahoma City Thunder Orlando Magic Philadelphia 76ers Phoenix Suns Portland Trail Blazers Sacramento Kings San Antonio Spurs Toronto Raptors Utah Jazz Washington Wizards
 Positions Guards Forwards Centers
+[![Anfernee Simons](https://images.fantasypros.com/images/players/nba/3536/headshot/100x100.png)](https://www.fantasypros.com/nba/players/anfernee-simons.php)
+G - PHI
+[» Rankings](https://www.fantasypros.com/nba/players/anfernee-simons.php)  
+[» Stats](https://www.fantasypros.com/nba/stats/anfernee-simons.php)  
+[» More News](https://www.fantasypros.com/nba/news/anfernee-simons.php)
+[Anfernee Simons leads Philly bench in loss to Suns](https://www.fantasypros.com/nba/news/630337/anfernee-simons-leads-philly-bench-loss-to-suns.php)  
+
+Thu, Dec 31st 4:48pm EST  
+By [Garrett Ball](https://www.fantasypros.com/news/correspondents/garrett-ball.php)
+Anfernee Simons scored 15 points (6-11 FG, 3-6 3P) with three rebounds and a steal in the Sixers’ 123-117 loss to the Suns on Wednesday.
+**_Fantasy Impact:_** Simons led the Sixers bench in scoring, with Kentavious Caldwell-Pope coming in second with 11. Simons has really seen his production fall off over the last few months, averaging 12 points per game in October, 10 in November, and now less than eight in December. He’s tough to start in most formats.
+Category: [Game Recaps](https://www.fantasypros.com/nba/game-recaps.php)
+**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
+* * *
+[![Brandin Podziemski](https://images.fantasypros.com/images/players/nba/6003/headshot/100x100.png)](https://www.fantasypros.com/nba/players/brandin-podziemski.php)
+G - GSW
+[» Rankings](https://www.fantasypros.com/nba/players/brandin-podziemski.php)  
+[» Stats](https://www.fantasypros.com/nba/stats/brandin-podziemski.php)  
+[» More News](https://www.fantasypros.com/nba/news/brandin-podziemski.php)
+[Brandin Podziemski (oblique) out at least two weeks with oblique strain](https://www.fantasypros.com/nba/news/630336/brandin-podziemski-oblique-out-least-two-weeks-with-oblique-strain.php)  
+
+Thu, Dec 31st 4:42pm EST  
+By [Garrett Ball](https://www.fantasypros.com/news/correspondents/garrett-ball.php)
+Brandin Podziemski (oblique) is out for at least two weeks with an oblique strain. (Source: [Shams Charania on X](https://x.com/shamscharania/status/2138749420875251878?EC=cf3ZmOfzXnKDyopsE9M&s=46))
+**_Fantasy Impact:_** Podziemski is having a breakout year, taking on a larger role given the injuries to the Warriors roster this season as well as naturally getting better at the game as his experience grows. It’s an unfortunate situation, the Warriors are already short handed, and the newly acquired Anthony Davis is ironically the healthiest star in Golden State star at the moment.
+Category: [Injury Updates](https://www.fantasypros.com/nba/injury-news.php)
+**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
+* * *
 [![OG Anunoby](https://images.fantasypros.com/images/players/nba/3325/headshot/100x100.png)](https://www.fantasypros.com/nba/players/og-anunoby.php)
 F - NYK
 [» Rankings](https://www.fantasypros.com/nba/players/og-anunoby.php)  
@@ -133,20 +161,6 @@ Alperen Sengun finished with 17 points (8-20 FG, 1-2 FT), 10 rebounds, and nine 
 Category: [Game Recaps](https://www.fantasypros.com/nba/game-recaps.php)
 **Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
 * * *
-[![Brandin Podziemski](https://images.fantasypros.com/images/players/nba/6003/headshot/100x100.png)](https://www.fantasypros.com/nba/players/brandin-podziemski.php)
-G - GSW
-[» Rankings](https://www.fantasypros.com/nba/players/brandin-podziemski.php)  
-[» Stats](https://www.fantasypros.com/nba/stats/brandin-podziemski.php)  
-[» More News](https://www.fantasypros.com/nba/news/brandin-podziemski.php)
-[Brandin Podziemski pours in 26 points Wednesday night](https://www.fantasypros.com/nba/news/630295/brandin-podziemski-pours-26-points-wednesday-night.php)  
-
-Thu, Dec 31st 9:43am EST  
-By [Nate Miller](https://www.fantasypros.com/news/correspondents/nate-miller.php)
-Brandin Podziemski scored 26 points (10-21 FG, 6-11 3PT) in Wednesday's 106-105 win over the Rockets. 
-**_Fantasy Impact:_** Podziemski closed out a strong December by eclipsing 20 points for the seventh time in 14 games and leading the Warriors to a one-point win. For the month, the fourth-year guard averaged 18.6 points, 4.8 rebounds, 4.1 assists, 3.4 treys (45.2%), and 1.3 steals. Podziemski has taken another step forward for the Warriors this season. 
-Category: [Game Recaps](https://www.fantasypros.com/nba/game-recaps.php)
-**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
-* * *
 [![Trae Young](https://images.fantasypros.com/images/players/nba/3473/headshot/100x100.png)](https://www.fantasypros.com/nba/players/trae-young.php)
 G - WAS
 [» Rankings](https://www.fantasypros.com/nba/players/trae-young.php)  
@@ -270,20 +284,6 @@ Thu, Dec 31st 7:26am EST
 By [Chris Schommer](https://www.fantasypros.com/news/correspondents/chris-schommer.php)
 Payton Pritchard led the Celtics bench attack Wednesday night, scoring a team-high 27 points (10-19 FG, 5-12 3PT, 2-2 FT) while also dishing out two assists, recording one steal, and grabbing five rebounds in a 115-100 win over the Bulls.
 **_Fantasy Impact:_** Pritchard continues a steady stretch on both ends of the floor, finishing with two or more rebounds, two or more assists, and 11 or more points in each of his last five contests. The guard has rewarded head coach Joe Mazzulla with another dynamic options in a deep Boston lineup while leading the second unit most nights, averaging 14.7 points and 4.2 assists per game to go along with a usage rate of 21.0% so far this season.
-Category: [Game Recaps](https://www.fantasypros.com/nba/game-recaps.php)
-**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
-* * *
-[![Paul George](https://images.fantasypros.com/images/players/nba/2169/headshot/100x100.png)](https://www.fantasypros.com/nba/players/paul-george.php)
-F - BOS
-[» Rankings](https://www.fantasypros.com/nba/players/paul-george.php)  
-[» Stats](https://www.fantasypros.com/nba/stats/paul-george.php)  
-[» More News](https://www.fantasypros.com/nba/news/paul-george.php)
-[Paul George fills stat sheet in Wednesday's win over Bulls](https://www.fantasypros.com/nba/news/630283/paul-george-fills-stat-sheet-wednesdays-win-over-bulls.php)  
-
-Thu, Dec 31st 7:22am EST  
-By [Chris Schommer](https://www.fantasypros.com/news/correspondents/chris-schommer.php)
-Paul George filled the stat sheet for the Celtics Wednesday night, dishing out three assists, recording two steals, grabbing five rebounds, and scoring 25 points (9-15 FG, 4-7 3PT, 3-3 FT) in a 115-100 win over the Bulls.
-**_Fantasy Impact:_** George continues a solid stretch on the offensive end of the floor, scoring 20 or more points in four of his last five contests. The veteran offers head coach Joe Mazzulla another reliable option as part of a talented Boston lineup, averaging 18.8 points, 2.0 steals, 3.7 assists, and 4.9 rebounds per game while posting a usage rate of 25.8% so far this season.
 Category: [Game Recaps](https://www.fantasypros.com/nba/game-recaps.php)
 **Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
 * * *

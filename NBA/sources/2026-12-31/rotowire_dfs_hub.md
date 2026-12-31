@@ -1,4 +1,4 @@
-<!-- source: https://www.rotowire.com/basketball/nba-dfs-picks-today.php | fetched: 2026-12-31 16:11 ET -->
+<!-- source: https://www.rotowire.com/basketball/nba-dfs-picks-today.php | fetched: 2026-12-31 18:06 ET -->
 
 # NBA DFS Picks Today
 ![Author Image](https://assets.rotowire.com/images/photos/Joe-Mayo.png)
@@ -21,37 +21,37 @@ Stay on top of the most important news impacting today's slate with our live new
 Thursday, December 31 - Latest RotoWire player news for tonight's games
 All newsTop stories
 Teams playing today (18) All NBA news Atlanta Hawks (MIL @ ATL) Brooklyn Nets (BKN @ SAC) Charlotte Hornets (SAN @ CHA) Cleveland Cavaliers (LAC @ CLE) Denver Nuggets (DEN @ MIN) Indiana Pacers (ORL @ IND) Los Angeles Clippers (LAC @ CLE) Los Angeles Lakers (LAL @ NOP) Miami Heat (MIA @ OKC) Milwaukee Bucks (MIL @ ATL) Minnesota Timberwolves (DEN @ MIN) New Orleans Pelicans (LAL @ NOP) New York Knicks (NYK @ PHX) Oklahoma City Thunder (MIA @ OKC) Orlando Magic (ORL @ IND) Phoenix Suns (NYK @ PHX) Sacramento Kings (BKN @ SAC) San Antonio Spurs (SAN @ CHA)
+Cleveland CavaliersLAC @ CLE - 3:00 PM ET
+**[Donovan Mitchell](https://www.rotowire.com/basketball/player/donovan-mitchell-4166)** _G_ _Top_ 5:43 PM ET
+#### Erupts for season-high 42 points Thursday
+Mitchell finished Thursday's 135-123 win over the Clippers with 42 points (16-26 FG, 3-9 3Pt, 7-7 FT), three rebounds, nine assists and two steals across 35 minutes.
+Analysis
+Mitchell delivered a dazzling performance while leading the Cavs in scoring and dimes. He did so efficiently by matching a season high with 16 made field goals in addition to a perfect outing at the charity stripe. Mitchell eclipsed the 30-point threshold for the ninth time and recorded his first 40-piece of the season to help Cleveland win for the fifth time in the last six games. Over the last three contests, Mitchell is averaging 33.3 points, 3.3 rebounds, 6.3 assists, 1.7 steals and 3.3 threes in 35.7 minutes while shooting 53.6 percent overall and 94.1 percent from the line.
+Los Angeles ClippersLAC @ CLE - 3:00 PM ET
+**[Darius Garland](https://www.rotowire.com/basketball/player/darius-garland-4749)** _G_ _Top_ 5:34 PM ET
+#### Scores 23 points in return to Cleveland
+Garland notched 23 points (8-15 FG, 3-6 3Pt, 4-4 FT), one rebound and four assists across 28 minutes during Thursday's 135-123 loss to Cleveland.
+Analysis
+Garland was under a minutes restriction in his return from a three-game absence due to an ankle injury, but he was still able to lead the Clippers in scoring. He was comfortable playing in the arena he spent the first six years of his career as a member of the Cavs, as Garland was efficient from all over the court. He eclipsed the 20-point threshold for the first time since Dec. 13 and drained more than two triples for the first time in his last six outings. Thursday is the first leg of a back-to-back set for the Clippers, so there's a possibility Garland could sit out Friday's road tilt in Toronto.
+Atlanta HawksMIL @ ATL - 3:00 PM ET
+**[Nickeil Alexander-Walker](https://www.rotowire.com/basketball/player/nickeil-alexander-walker-4765)** _G_ _Top_ 5:27 PM ET
+#### Drops 32 points in win
+Alexander-Walker amassed 32 points (10-18 FG, 6-7 3Pt, 6-6 FT), nine assists, five rebounds and one steal across 35 minutes in Thursday's 128-111 win over the Bucks.
+Analysis
+Alexander-Walker got into a rhythm from beyond the arc and erupted for a game-high scoring total against Milwaukee. The 28-year-old has knocked down six triples in back-to-back outings following a three-game stretch in which he shot just 3-for-23 from downtown. He also paced all players in assists Thursday, dishing out a season-high nine dimes.
+Milwaukee BucksMIL @ ATL - 3:00 PM ET
+**[Kel'el Ware](https://www.rotowire.com/basketball/player/kelel-ware-6275)** _C_ _Top_ 5:23 PM ET
+#### Logs another double-double in loss
+Ware finished Thursday's 128-111 loss to the Hawks with 29 points (12-18 FG, 5-6 3Pt), 13 rebounds, four assists, two blocks and one steal across 36 minutes.
+Analysis
+Ware turned in an efficient all-around shooting performance and torched the nets from beyond the arc en route to a team-high scoring total. The third-year center also paced all players in rebounds, securing his fifth straight double-double. During that span, he's averaged 18.6 points, 12.6 rebounds, 2.8 assists, 1.0 steals and 1.0 blocks per contest.
 Denver NuggetsDEN @ MIN - 4:00 PM ET
 **[Kris Dunn](https://www.rotowire.com/basketball/player/kris-dunn-3854)** _G_ 3:41 PM ET
 #### Jumping into starting lineup
 Dunn is in the starting lineup for Thursday's game versus the Timberwolves.
 Analysis
 Derrick Jones (adductor) is out of action, allowing Dunn to make his first start since Nov. 17 with the Clippers and also as a member of the Nuggets. The defensive-minded guard got off to a hot start earlier this year as part of the first unit with Los Angeles, having averaged 7.4 points, 4.2 assists, 3.8 rebounds and 2.1 steals in 26.9 minutes per contest across 13 games as a starter in 2026-27.
-Charlotte HornetsSAN @ CHA - 1:00 PM ET
-**[Naz Reid](https://www.rotowire.com/basketball/player/naz-reid-4806)** _C_ _Top_ 3:38 PM ET
-#### Scores 15 points in blowout loss
-Reid registered 15 points (5-15 FG, 1-5 3Pt, 4-6 FT), eight rebounds, four assists and one block across 40 minutes during Thursday's 115-93 loss to San Antonio.
-Analysis
-Reid and the Hornets struggled to get much going in the second half, as they were outscored 60-35 over the final 24 minutes of play. Reid was still able to post an all-around effort despite an underwhelming shooting performance. Thursday also marked his first outing with fewer than two made triples since Dec. 16.
-San Antonio SpursSAN @ CHA - 1:00 PM ET
-**[Victor Wembanyama](https://www.rotowire.com/basketball/player/victor-wembanyama-5809)** _C_ _Top_ 3:36 PM ET
-#### Drops 31 points in victory
-Wembanyama finished Thursday's 115-93 win over the Hornets with 31 points (12-23 FG, 3-7 3Pt, 4-5 FT), 13 rebounds, four blocks, three assists and one steal across 28 minutes.
-Analysis
-Wembanyama stuffed the stat sheet in the front end of this back-to-back set, pacing all players in points, rebounds and blocks. The superstar big man continues to rack up blocks, as he's swatted multiple shots in seven straight games while averaging 4.6 blocks per game during that span. He's also scored at least 25 points in each of his last 19 appearances, knocking down three or more triples in nine of those outings.
-New York KnicksNYK @ PHX - 9:00 PM ET
-**[Landry Shamet](https://www.rotowire.com/basketball/player/landry-shamet-4414)** _G_ OUT3:07 PM ET
-#### Ruled out Thursday
-Shamet (calf) has been ruled out for Thursday's game at Phoenix.
-Analysis
-Shamet will miss the second leg of this back-to-back set, and his next opportunity to play will come Saturday at Denver. With OG Anunoby (toe), Miles McBride (groin), Mohamed Diawara (calf) and Shamet all sidelined, there will be more minutes available for guys like Pacome Dadiet, Jordan Clarkson and Tyler Kolek.
-New York KnicksNYK @ PHX - 9:00 PM ET
-**[Jalen Brunson](https://www.rotowire.com/basketball/player/jalen-brunson-4405)** _G_ Q _Top_ 3:04 PM ET
-#### Questionable Thursday
-Brunson (neck) is listed as questionable for Thursday's game against the Suns.
-Analysis
-Brunson is dealing with a cervical compression in the right side of his neck, leaving his status for Thursday's road tilt in Phoenix up in the air. If he's unable to suit up, Jose Alvarado and Tyler Kolek would step in to handle playmaking duties for the Knicks.
-Show 5 more (24 remaining)
+Show 5 more (28 remaining)
 Top = RotoWire's highest-priority updates. Injury tags: Q = Questionable, P = Probable, D = Doubtful, OUT = Out (hover for details). Updates every 5 minutes.News: RotoWire
 ## **NBA Starting Lineups**
 Know who is expected to start, with salaries and projected points for Draftkings and Fanduel. Bookmark our [NBA starting lineups](https://www.rotowire.com/basketball/nba-lineups.php) page to turn on alerts and view the next day's lineups.
