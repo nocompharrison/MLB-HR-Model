@@ -1,4 +1,4 @@
-<!-- source: https://www.fanduel.com/research/nba | fetched: 2026-12-31 18:40 ET -->
+<!-- source: https://www.fanduel.com/research/nba | fetched: 2026-12-31 18:54 ET -->
 
 
 ---
@@ -53,7 +53,7 @@ Odds/lines subject to change
 Knicks at Suns — 9:00 p.m. ET
 14+ Rebounds
 [Karl-Anthony Towns](https://sportsbook.fanduel.com/teams/nba/roster/karl-anthony-towns-2326)
-+126
++110
 * * *
 [View more odds in Sportsbook](https://sportsbook.fanduel.com/basketball/nba/new-york-knicks-@-phoenix-suns-36480689)
 Odds/lines subject to change
@@ -848,7 +848,7 @@ Link
   * **Coverage:**
 
 
-The New Orleans Pelicans (8-27) host the Los Angeles Lakers (25-8) after losing nine home games in a row. The Lakers are heavy favorites by 11.5 points in the matchup, which begins at 8 p.m. ET on Thursday, December 31, 2026. The matchup's over/under is 225.5.
+The New Orleans Pelicans (8-27) are heavy underdogs (by 10.5 points) to break a nine-game home losing streak when they host the Los Angeles Lakers (25-8) on Thursday, December 31, 2026 at 8 p.m. ET. The matchup has an over/under set at 225.5 points.
 ## Pelicans vs. Lakers Odds & Spread
 All [NBA betting lines, odds and prop bets](https://sportsbook.fanduel.com/navigation/nba) are from FanDuel Sportsbook.  
  |  
@@ -858,30 +858,30 @@ All [NBA betting lines, odds and prop bets](https://sportsbook.fanduel.com/navig
 _All NBA win probability predictions and picks are according to numberFire._  
 **Prediction:** Lakers win (80.6%)
 ## Pelicans vs. Lakers Betting Trends
-  * The Lakers are 21-12-0 against the spread this season.
-  * The Pelicans are 17-18-0 against the spread this season.
-  * Games involving the Lakers have hit the over 19 times out of 35 chances this season.
-  * Pelicans games this year have eclipsed the over/under 17 times in 35 opportunities (48.6%).
-  * Los Angeles has covered the spread in a lower percentage of its home games than road games. It has covered eight times in 17 games at home, and it has covered 13 times in 16 games on the road.
-  * At home, the Lakers go over the over/under 58.8% of the time (10 of 17 games). They've hit the over in 56.2% of away games (nine of 16 contests).
-  * Against the spread, New Orleans has had better results away (8-8-0) than at home (9-10-0).
-  * In terms of the over/under, Pelicans games have gone over 11 of 19 times at home (57.9%), and six of 16 away (37.5%).
+  * The Lakers have put together a record of 21-12-0 against the spread this season.
+  * The Pelicans have played 35 games, with 17 wins against the spread.
+  * This season, Lakers games have hit the over 19 times out of 35 chances.
+  * Pelicans games this season have hit the over on 17 of 35 set point totals (48.6%).
+  * Against the spread, Los Angeles has fared worse at home, covering eight times in 17 home games, and 13 times in 16 road games.
+  * In terms of point totals, the Lakers hit the over more often at home, as they've eclipsed the total 10 times in 17 opportunities this season (58.8%). On the road, they have hit the over nine times in 16 opportunities (56.2%).
+  * In 2026-27 against the spread, New Orleans has a lower winning percentage at home (.474, 9-10-0 record) than on the road (.500, 8-8-0).
+  * Looking at the over/under, Pelicans games have gone over 11 of 19 times at home (57.9%), and six of 16 away (37.5%).
 
 
 ## Lakers Leaders
-  * Luka Doncic's numbers on the season are 36.2 points, 6.3 rebounds and 7.9 assists per contest, shooting 45.9% from the field and 36.1% from downtown, with an average of 4.8 made 3-pointers (first in NBA).
-  * Walker Kessler averages 12.1 points, 11.4 boards and 2 assists.
-  * Austin Reaves is averaging 25.4 points, 4 boards and 5.4 assists. At the other end, he averages 0.9 steals and 0.2 blocked shots.
-  * Quentin Grimes is averaging 13.2 points, 3.1 boards and 3.1 assists. At the other end, he averages 0.7 steals and 0.2 blocked shots.
+  * Luka Doncic is averaging 36.2 points, 6.3 boards and 7.9 assists. Defensively, he averages 1.7 steals (seventh in league) and 0.5 blocked shots.
+  * Walker Kessler is averaging 12.1 points, 2.0 assists and 11.4 boards.
+  * Austin Reaves averages 25.4 points, 4.0 boards and 5.4 assists, shooting 47.8% from the field and 36.7% from downtown, with 2.4 made 3-pointers per game.
+  * Quentin Grimes is averaging 13.2 points, 3.1 rebounds and 3.1 assists.
   * Jake LaRavia is averaging 7.2 points, 4.3 rebounds and 1.9 assists.
 
 
 ## Pelicans Leaders
-  * Zion Williamson is averaging 22.2 points, 5.4 boards and 2.9 assists for the Pelicans.
-  * Jeremiah Fears averages 14.9 points, 4.5 rebounds and 5.2 assists. He is also making 40.7% of his shots from the field and 26.7% from 3-point range, with 1 triples per game.
-  * Per game, Michael Porter Jr. provides the Pelicans 19 points, 6.9 rebounds and 1.9 assists, plus 1 steal and 0.3 blocks.
-  * The Pelicans receive 11 points per game from Derik Queen, plus 7.1 boards and 2.3 assists.
-  * Saddiq Bey's numbers on the season are 14.3 points, 4.4 rebounds and 2.3 assists per contest. He is sinking 41.9% of his shots from the floor and 34.3% from 3-point range, with an average of 2 treys.
+  * Per game, Jeremiah Fears gets the Pelicans 14.9 points, 4.5 boards and 5.2 assists. He also averages 1.2 steals and 0.5 blocks.
+  * Michael Porter Jr. averages 19.0 points, 6.9 rebounds and 1.9 assists. He is also sinking 44.7% of his shots from the field and 37.2% from beyond the arc, with 3.0 treys per game.
+  * Per game, Derik Queen gives the Pelicans 11.0 points, 7.1 rebounds and 2.3 assists, plus 1.0 steal and 1.0 block.
+  * Per game, Saddiq Bey gets the Pelicans 14.3 points, 4.4 boards and 2.3 assists, plus 1.0 steal and 0.3 blocks.
+  * The Pelicans receive 14.1 points per game from Jalen Green, plus 3.3 boards and 2.9 assists.
 
 
 For more NBA betting insights, check out [FanDuel Research's NBA home page](https://fanduel.com/research/nba).
@@ -1024,7 +1024,7 @@ Link
   * **Coverage:** NBCS-CA, PCK-SAC, YES, and DAZN-YES
 
 
-The Sacramento Kings (4-27) are 5.5-point underdogs as they look to end a four-game home losing streak when they square off against the Brooklyn Nets (12-21) on Thursday, December 31, 2026 at Golden 1 Center. The contest airs at 6 p.m. ET on NBCS-CA, PCK-SAC, YES, and DAZN-YES. The over/under is 224.5 for the matchup.
+The Sacramento Kings (4-27) will look to break a five-game losing streak when they host the Brooklyn Nets (12-21) on Thursday, December 31, 2026 at Golden 1 Center as 5.5-point underdogs. The contest airs at 6 p.m. ET on NBCS-CA, PCK-SAC, YES, and DAZN-YES. The matchup has a point total of 224.5.
 ## Kings vs. Nets Odds & Spread
 All [NBA betting lines, odds and prop bets](https://sportsbook.fanduel.com/navigation/nba) are from FanDuel Sportsbook.  
  |  
@@ -1032,32 +1032,32 @@ All [NBA betting lines, odds and prop bets](https://sportsbook.fanduel.com/navig
  |  
 ## Kings vs. Nets Prediction & Pick
 _All NBA win probability predictions and picks are according to numberFire._  
-**Prediction:** Nets win (51.6%)
+**Prediction:**
 ## Kings vs. Nets Betting Trends
   * The Nets are 20-13-0 against the spread this season.
-  * In the Kings' 31 games this year, they have 12 wins against the spread.
-  * This season, Nets games have hit the over 20 times out of 31 chances.
-  * Kings games this year have gone over the point total 45.2% of the time (14 out of 31 games with a set point total).
-  * Brooklyn has covered the spread in a lower percentage of its home games than road games. It has covered eight times in 16 games at home, and it has covered 12 times in 17 games on the road.
-  * In terms of over/unders, the Nets hit the over less often in home games, as they've eclipsed the total eight times in 16 opportunities this season (50%). In away games, they have hit the over 12 times in 17 opportunities (70.6%).
-  * Against the spread, Sacramento has had better results on the road (6-7-0) than at home (6-12-0).
-  * Kings games have finished above the over/under less frequently at home (eight times out of 18) than away (six of 13) this season.
+  * In the Kings' 31 games this season, they have 12 wins against the spread.
+  * Games involving the Nets have hit the over 20 times out of 31 chances this season.
+  * Kings games this season have gone over the total in 14 of 31 opportunities (45.2%).
+  * Brooklyn has covered the spread in a lower percentage of its home games than road games. It has covered eight times in 16 games at home, and it has covered 12 times in 17 games when playing on the road.
+  * The Nets have gone over the over/under in a lower percentage of home games (50%) than road games (70.6%).
+  * Sacramento's winning percentage against the spread at home is .333 (6-12-0). On the road, it is .462 (6-7-0).
+  * Kings games have gone above the over/under 44.4% of the time at home (eight of 18), and 46.2% of the time away (six of 13).
 
 
 ## Nets Leaders
-  * Julius Randle's numbers on the season are 22.6 points, 6.7 boards and 4.2 assists per contest, shooting 48.1% from the field and 35.5% from downtown, with an average of 1.8 made treys.
-  * Day'Ron Sharpe averages 8.8 points, 8 boards and 4 assists.
-  * Trey Murphy III averages 16.7 points, 4.6 rebounds and 2.5 assists, shooting 45.3% from the floor and 38% from beyond the arc, with 2.6 made 3-pointers per contest.
+  * Julius Randle's numbers on the season are 22.6 points, 6.7 rebounds and 4.2 assists per game, shooting 48.1% from the field and 35.5% from beyond the arc, with an average of 1.8 made 3-pointers.
+  * Day'Ron Sharpe averages 8.8 points, 8.0 rebounds and 4.0 assists.
+  * Trey Murphy III is averaging 16.7 points, 2.5 assists and 4.6 boards.
   * Mikel Brown Jr. is averaging 14.9 points, 2.4 rebounds and 3.8 assists.
-  * Danny Wolf's numbers on the season are 8.9 points, 5.5 boards and 2.2 assists per game, shooting 42.1% from the field and 44.8% from downtown (sixth in league), with an average of 2 made 3-pointers.
+  * Danny Wolf is averaging 8.9 points, 5.5 rebounds and 2.2 assists.
 
 
 ## Kings Leaders
-  * Darius Acuff Jr. is averaging 24.6 points, 3.5 rebounds and 7.1 assists for the Kings.
-  * Domantas Sabonis averages 14.2 points, 12.6 boards and 4.4 assists. He is also sinking 59.9% of his shots from the floor (seventh in league).
-  * The Kings are getting 19.2 points, 3.8 boards and 2.5 assists per game from Zach LaVine.
-  * The Kings get 14.1 points per game from De'Andre Hunter, plus 4.6 rebounds and 2 assists.
-  * Precious Achiuwa's numbers on the season are 9.9 points, 5.7 rebounds and 1.1 assists per contest. He is making 49.8% of his shots from the field.
+  * Darius Acuff Jr.'s numbers on the season are 24.6 points, 3.5 boards and 7.1 assists per game. He is also sinking 40.3% of his shots from the field and 33.5% from 3-point range, with an average of 2.9 triples.
+  * The Kings are receiving 14.2 points, 12.6 boards and 4.4 assists per game from Domantas Sabonis.
+  * Zach LaVine's numbers on the season are 19.2 points, 3.8 rebounds and 2.5 assists per contest. He is draining 48.1% of his shots from the field and 39.1% from beyond the arc, with an average of 2.6 triples.
+  * The Kings get 9.9 points per game from Precious Achiuwa, plus 5.7 boards and 1.1 assists.
+  * Malik Monk's numbers on the season are 8.1 points, 1.4 rebounds and 3.1 assists per game. He is making 38.7% of his shots from the field and 32.6% from beyond the arc, with an average of 1.1 treys.
 
 
 For more NBA betting insights, check out [FanDuel Research's NBA home page](https://fanduel.com/research/nba).
