@@ -1,4 +1,4 @@
-<!-- source: https://www.fantasypros.com/nba/player-news.php | fetched: 2027-01-01 11:06 ET -->
+<!-- source: https://www.fantasypros.com/nba/player-news.php | fetched: 2027-01-01 16:06 ET -->
 
 # Fantasy Basketball News
 ##  Latest Player Updates 
@@ -7,6 +7,104 @@
 All News Breaking News Rumors NBA Draft Game Recaps Injuries Transactions
 Teams Atlanta Hawks Boston Celtics Brooklyn Nets Charlotte Hornets Chicago Bulls Cleveland Cavaliers Dallas Mavericks Denver Nuggets Detroit Pistons Golden State Warriors Houston Rockets Indiana Pacers Los Angeles Clippers Los Angeles Lakers Memphis Grizzlies Miami Heat Milwaukee Bucks Minnesota Timberwolves New Orleans Pelicans New York Knicks Oklahoma City Thunder Orlando Magic Philadelphia 76ers Phoenix Suns Portland Trail Blazers Sacramento Kings San Antonio Spurs Toronto Raptors Utah Jazz Washington Wizards
 Positions Guards Forwards Centers
+[![Donovan Mitchell](https://images.fantasypros.com/images/players/nba/3326/headshot/100x100.png)](https://www.fantasypros.com/nba/players/donovan-mitchell.php)
+G - CLE
+[» Rankings](https://www.fantasypros.com/nba/players/donovan-mitchell.php)  
+[» Stats](https://www.fantasypros.com/nba/stats/donovan-mitchell.php)  
+[» More News](https://www.fantasypros.com/nba/news/donovan-mitchell.php)
+[Donovan Mitchell fills stat sheet in Thursday's win over Clippers](https://www.fantasypros.com/nba/news/630421/donovan-mitchell-fills-stat-sheet-thursdays-win-over-clippers.php)  
+
+Fri, Jan 1st 3:55pm EST  
+By [Chris Schommer](https://www.fantasypros.com/news/correspondents/chris-schommer.php)
+Donovan Mitchell filled the stat sheet for the Cavaliers Thursday night, dishing out nine assists, recording two steals, grabbing three rebounds, and exploding for 42 points (16-26 FG, 3-9 3PT, 7-7 FT) in a 135-123 win over the Clippers.
+**_Fantasy Impact:_** Mitchell continues an impactful stretch on both ends of the floor, grabbing two or more rebounds, dishing out five or more assists and scoring 18 or more points in each of his last five games. The guard remains one of the more dynamic options as part of a versatile Cleveland starting five for head coach Kenny Atkinson, averaging 25.7 points, 1.6 steals, 4.2 rebounds, and 5.3 assists per game while carrying a usage rate of 29.2% so far this season.
+Category: [Game Recaps](https://www.fantasypros.com/nba/game-recaps.php)
+**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
+* * *
+[![Jayson Tatum](https://images.fantasypros.com/images/players/nba/3316/headshot/100x100.png)](https://www.fantasypros.com/nba/players/jayson-tatum.php)
+F - BOS
+[» Rankings](https://www.fantasypros.com/nba/players/jayson-tatum.php)  
+[» Stats](https://www.fantasypros.com/nba/stats/jayson-tatum.php)  
+[» More News](https://www.fantasypros.com/nba/news/jayson-tatum.php)
+[Jayson Tatum (rest) ruled out Friday ](https://www.fantasypros.com/nba/news/630410/jayson-tatum-rest-ruled-out-friday.php)  
+
+Fri, Jan 1st 2:49pm EST  
+By [Chris Schommer](https://www.fantasypros.com/news/correspondents/chris-schommer.php)
+Jayson Tatum (rest) has been ruled out for Friday’s matchup between the Boston Celtics and Utah Jazz the team announced. (Source: [Boston Celtics on Twitter](https://x.com/celtics/status/2139076249784058282?5F=Wi0HhbmmMlnJWg5NYUI&s=46))
+**_Fantasy Impact:_** Tatum will receive the night off after carrying a questionable designation originally, putting Sam Hauser, Hugo Gonzalez, and Baylor Scheierman in line for increased minutes against the Jazz Friday night.
+Category: [Injury Updates](https://www.fantasypros.com/nba/injury-news.php)
+**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
+* * *
+[![Baba Miller](https://images.fantasypros.com/images/players/nba/6545/headshot/100x100.png)](https://www.fantasypros.com/nba/players/baba-miller.php)
+F - LAC
+[» Rankings](https://www.fantasypros.com/nba/players/baba-miller.php)  
+[» Stats](https://www.fantasypros.com/nba/stats/baba-miller.php)  
+[» More News](https://www.fantasypros.com/nba/news/baba-miller.php)
+[Baba Miller (illness) ruled out Friday ](https://www.fantasypros.com/nba/news/630397/baba-miller-illness-ruled-out-friday.php)  
+
+Fri, Jan 1st 1:51pm EST  
+By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
+Baba Miller has been ruled out for Friday’s game against the Raptors.
+**_Fantasy Impact:_** Miller will miss another game, now due to an illness. Kobe Sanders will see another start for the Clippers. 
+Category: [Injury Updates](https://www.fantasypros.com/nba/injury-news.php)
+**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
+* * *
+[![Marcus Smart](https://images.fantasypros.com/images/players/nba/2901/headshot/100x100.png)](https://www.fantasypros.com/nba/players/marcus-smart.php)
+G - HOU
+[» Rankings](https://www.fantasypros.com/nba/players/marcus-smart.php)  
+[» Stats](https://www.fantasypros.com/nba/stats/marcus-smart.php)  
+[» More News](https://www.fantasypros.com/nba/news/marcus-smart.php)
+[Marcus Smart (illness) now questionable Friday ](https://www.fantasypros.com/nba/news/630396/marcus-smart-illness-now-questionable-friday.php)  
+
+Fri, Jan 1st 1:50pm EST  
+By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
+Marcus Smart is now questionable for Friday’s game against the Mavericks.
+**_Fantasy Impact:_** Smart is a late addition to the injury report due to an illness. He will need to be monitored closer to tip-off. 
+Category: [Injury Updates](https://www.fantasypros.com/nba/injury-news.php)
+**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
+* * *
+[![Darius Garland](https://images.fantasypros.com/images/players/nba/4478/headshot/100x100.png)](https://www.fantasypros.com/nba/players/darius-garland.php)
+G - LAC
+[» Rankings](https://www.fantasypros.com/nba/players/darius-garland.php)  
+[» Stats](https://www.fantasypros.com/nba/stats/darius-garland.php)  
+[» More News](https://www.fantasypros.com/nba/news/darius-garland.php)
+[Darius Garland (ankle) ruled out Friday](https://www.fantasypros.com/nba/news/630387/darius-garland-ankle-ruled-out-friday.php)  
+
+Fri, Jan 1st 1:05pm EST  
+By [Chris Schommer](https://www.fantasypros.com/news/correspondents/chris-schommer.php)
+Darius Garland (ankle) has been ruled out for Friday’s matchup between the Los Angeles Clippers and Toronto Raptors according to Ohm Youngmisuk. (Source: [Ohm Youngmisuk on Twitter](https://x.com/notoriousohm/status/2139057809438163400?wN=pbYs4XiQkuO4DuHrj2c&s=46))
+**_Fantasy Impact:_** Garland will sit out the second leg of a back-to-back for ankle injury management, with Keaton Wagler in line for increased minutes against the Raptors Friday.
+Category: [Injury Updates](https://www.fantasypros.com/nba/injury-news.php)
+**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
+* * *
+[![Stephon Castle](https://images.fantasypros.com/images/players/nba/6160/headshot/100x100.png)](https://www.fantasypros.com/nba/players/stephon-castle.php)
+G - SAS
+[» Rankings](https://www.fantasypros.com/nba/players/stephon-castle.php)  
+[» Stats](https://www.fantasypros.com/nba/stats/stephon-castle.php)  
+[» More News](https://www.fantasypros.com/nba/news/stephon-castle.php)
+[Stephon Castle (rest) ruled out Friday](https://www.fantasypros.com/nba/news/630386/stephon-castle-rest-ruled-out-friday.php)  
+
+Fri, Jan 1st 1:02pm EST  
+By [Chris Schommer](https://www.fantasypros.com/news/correspondents/chris-schommer.php)
+Stephon Castle (rest) has been ruled out for Friday’s matchup between the San Antonio Spurs against the Washington Wizards according to Matthew Tynan. (Source: [Matthew Tynan on Twitter](https://x.com/matthew_tynan/status/2139052051313119357?RO=6a5eQfau17XqsCydUM8&s=46))
+**_Fantasy Impact:_** Castle will receive the second leg of a back-to-back off for head coach Mitch Johnson, with Carter Bryant in line for increased minutes against the Wizards Friday.
+Category: [Injury Updates](https://www.fantasypros.com/nba/injury-news.php)
+**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
+* * *
+[![Julian Champagnie](https://images.fantasypros.com/images/players/nba/5498/headshot/100x100.png)](https://www.fantasypros.com/nba/players/julian-champagnie.php)
+F - SAS
+[» Rankings](https://www.fantasypros.com/nba/players/julian-champagnie.php)  
+[» Stats](https://www.fantasypros.com/nba/stats/julian-champagnie.php)  
+[» More News](https://www.fantasypros.com/nba/news/julian-champagnie.php)
+[Julian Champagnie (rest) ruled out Friday](https://www.fantasypros.com/nba/news/630385/julian-champagnie-rest-ruled-out-friday.php)  
+
+Fri, Jan 1st 12:58pm EST  
+By [Chris Schommer](https://www.fantasypros.com/news/correspondents/chris-schommer.php)
+Julian Champagnie (rest) has been ruled out for Friday’s contest between the San Antonio Spurs and Washington Wizards according to Matthew Tynan. (Source: [Matthew Tynan on Twitter](https://x.com/matthew_tynan/status/2139052051313119357?RO=6a5eQfau17XqsCydUM8&s=46))
+**_Fantasy Impact:_** Champagnie will sit out the second leg of a back-to-back for head coach Mitch Johnson, with Tobias Harris and Harrison Barnes in line for increased frontcourt minutes against the Wizards Friday.
+Category: [Injury Updates](https://www.fantasypros.com/nba/injury-news.php)
+**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
+* * *
 [![Kevin Porter Jr.](https://images.fantasypros.com/images/players/nba/4484/headshot/100x100.png)](https://www.fantasypros.com/nba/players/kevin-porter-jr.php)
 G - ORL
 [» Rankings](https://www.fantasypros.com/nba/players/kevin-porter-jr.php)  
@@ -189,104 +287,6 @@ Will Riley is listed as questionable for Friday's game against the San Antonio S
 Category: [Injury Updates](https://www.fantasypros.com/nba/injury-news.php)
 **Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
 * * *
-[![Alex Sarr](https://images.fantasypros.com/images/players/nba/6171/headshot/100x100.png)](https://www.fantasypros.com/nba/players/alex-sarr.php)
-C - WAS
-[» Rankings](https://www.fantasypros.com/nba/players/alex-sarr.php)  
-[» Stats](https://www.fantasypros.com/nba/stats/alex-sarr.php)  
-[» More News](https://www.fantasypros.com/nba/news/alex-sarr.php)
-[Alex Sarr (thumb) questionable Friday](https://www.fantasypros.com/nba/news/630353/alex-sarr-thumb-questionable-friday.php)  
-
-Fri, Jan 1st 6:36am EST  
-By [Nicholas Rodriguez](https://www.fantasypros.com/news/correspondents/nicholas-rodriguez.php)
-Alex Sarr is listed as questionable for Friday's game against the San Antonio Spurs. (Source: [NBA Injury Report](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2027-01-01_06_15AM.pdf))
-**_Fantasy Impact:_** Sarr played 32 minutes and scored 24 points in Wednesday's game against the Toronto Raptors, but he's battling a right thumb sprain that puts his availability for Friday's contest in question. If he's unable to suit up, Deandre Ayton, Bilal Coulibaly and Felix Okpara could see increased playing time.
-Category: [Injury Updates](https://www.fantasypros.com/nba/injury-news.php)
-**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
-* * *
-[![Dejounte Murray](https://images.fantasypros.com/images/players/nba/3199/headshot/100x100.png)](https://www.fantasypros.com/nba/players/dejounte-murray.php)
-G - PHO
-[» Rankings](https://www.fantasypros.com/nba/players/dejounte-murray.php)  
-[» Stats](https://www.fantasypros.com/nba/stats/dejounte-murray.php)  
-[» More News](https://www.fantasypros.com/nba/news/dejounte-murray.php)
-[Dejounte Murray (illness) ruled out Thursday ](https://www.fantasypros.com/nba/news/630352/dejounte-murray-illness-ruled-out-thursday.php)  
-
-Thu, Dec 31st 9:17pm EST  
-By [Chris Schommer](https://www.fantasypros.com/news/correspondents/chris-schommer.php)
-Dejounte Murray (illness) has been ruled out for Thursday’s contest between the Phoenix Suns and New York Knicks according to Duane Rankin. (Source: [Duane Rankin on Twitter](https://x.com/duanerankin/status/2138804889207931364?2N=nf16pA8ytF0wPPsxKQc&s=46))
-**_Fantasy Impact:_** Murray was a late addition to the injury report after picking up the illness Thursday, with Collin Gillespie sliding into the Phoenix starting five against the Knicks Thursday night.
-Category: [Injury Updates](https://www.fantasypros.com/nba/injury-news.php)
-**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
-* * *
-[![Jalen Brunson](https://images.fantasypros.com/images/players/nba/3514/headshot/100x100.png)](https://www.fantasypros.com/nba/players/jalen-brunson.php)
-G - NYK
-[» Rankings](https://www.fantasypros.com/nba/players/jalen-brunson.php)  
-[» Stats](https://www.fantasypros.com/nba/stats/jalen-brunson.php)  
-[» More News](https://www.fantasypros.com/nba/news/jalen-brunson.php)
-[Jalen Brunson (neck) available Thursday](https://www.fantasypros.com/nba/news/630344/jalen-brunson-neck-available-thursday.php)  
-
-Thu, Dec 31st 6:59pm EST  
-By [Chris Schommer](https://www.fantasypros.com/news/correspondents/chris-schommer.php)
-Jalen Brunson (neck) is available Thursday according to Stefan Bondy. (Source: [Stefan Bondy on Twitter](https://x.com/sbondynba/status/2138784670259290133?WB=XCtPWgy-iTigYgq6Phc&s=46))
-**_Fantasy Impact:_**
-Category: [Injury Updates](https://www.fantasypros.com/nba/injury-news.php)
-**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
-* * *
-[![Jalen Duren](https://images.fantasypros.com/images/players/nba/5487/headshot/100x100.png)](https://www.fantasypros.com/nba/players/jalen-duren.php)
-C - DET
-[» Rankings](https://www.fantasypros.com/nba/players/jalen-duren.php)  
-[» Stats](https://www.fantasypros.com/nba/stats/jalen-duren.php)  
-[» More News](https://www.fantasypros.com/nba/news/jalen-duren.php)
-[Jalen Duren (hamstring) off injury report Friday ](https://www.fantasypros.com/nba/news/630343/jalen-duren-hamstring-off-injury-report-friday.php)  
-
-Thu, Dec 31st 6:47pm EST  
-By [Chris Schommer](https://www.fantasypros.com/news/correspondents/chris-schommer.php)
-Jalen Duren (hamstring) is off of the injury report for Friday’s contest between the Detroit Pistons and Orlando Magic according to Omari Sankofa. (Source: [Omari Sankofa on Twitter ](https://x.com/omarisankofa/status/2138760382689013960?R5=EljaZdVKojg9_8O0c7o&s=46))
-**_Fantasy Impact:_** Duren will look to provide increased minutes after being held on a restriction in his return to the lineup Wednesday night, boosting a Detroit starting five still missing John Collins and Cade Cunningham against the Magic Friday night.
-Category: [Injury Updates](https://www.fantasypros.com/nba/injury-news.php)
-**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
-* * *
-[![Joel Embiid](https://images.fantasypros.com/images/players/nba/2905/headshot/100x100.png)](https://www.fantasypros.com/nba/players/joel-embiid.php)
-C - PHI
-[» Rankings](https://www.fantasypros.com/nba/players/joel-embiid.php)  
-[» Stats](https://www.fantasypros.com/nba/stats/joel-embiid.php)  
-[» More News](https://www.fantasypros.com/nba/news/joel-embiid.php)
-[Joel Embiid (ankle) available Friday](https://www.fantasypros.com/nba/news/630341/joel-embiid-ankle-available-friday.php)  
-
-Thu, Dec 31st 6:22pm EST  
-By [Chris Schommer](https://www.fantasypros.com/news/correspondents/chris-schommer.php)
-Joel Embiid (ankle) is off of the injury report for Friday’s contest between the Philadelphia 76ers and Milwaukee Bucks according to Adam Aaronson. (Source: [Adam Aaronson on Twitter ](https://x.com/sixersadam/status/2138772335146496257?Ow=jaQOYvD0VRUod8LGzNs&s=46))
-**_Fantasy Impact:_** Embiid is back after sitting out the second leg of a back-to-back for head coach Nick Nurse Wednesday night, boosting the Philadelphia frontcourt while relegating Adem Bona back to a reserve role against the Bucks Friday night.
-Category: [Injury Updates](https://www.fantasypros.com/nba/injury-news.php)
-**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
-* * *
-[![LeBron James](https://images.fantasypros.com/images/players/nba/2239/headshot/100x100.png)](https://www.fantasypros.com/nba/players/lebron-james.php)
-F - PHI
-[» Rankings](https://www.fantasypros.com/nba/players/lebron-james.php)  
-[» Stats](https://www.fantasypros.com/nba/stats/lebron-james.php)  
-[» More News](https://www.fantasypros.com/nba/news/lebron-james.php)
-[LeBron James (back) off injury report Friday](https://www.fantasypros.com/nba/news/630340/lebron-james-back-off-injury-report-friday.php)  
-
-Thu, Dec 31st 6:20pm EST  
-By [Chris Schommer](https://www.fantasypros.com/news/correspondents/chris-schommer.php)
-LeBron James (back) is off of the injury report for Friday’s matchup between the Philadelphia 76ers and Milwaukee Bucks according to Adam Aaronson. (Source: [Adam Aaronson on Twitter](https://x.com/sixersadam/status/2138772335146496257?Ow=jaQOYvD0VRUod8LGzNs&s=46))
-**_Fantasy Impact:_** James is good to go after receiving the second leg of a back-to-back off Wednesday night, boosting a Philadelphia starting five against the Bucks Friday night.
-Category: [Injury Updates](https://www.fantasypros.com/nba/injury-news.php)
-**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
-* * *
-[![Walker Kessler](https://images.fantasypros.com/images/players/nba/5537/headshot/100x100.png)](https://www.fantasypros.com/nba/players/walker-kessler.php)
-C - LAL
-[» Rankings](https://www.fantasypros.com/nba/players/walker-kessler.php)  
-[» Stats](https://www.fantasypros.com/nba/stats/walker-kessler.php)  
-[» More News](https://www.fantasypros.com/nba/news/walker-kessler.php)
-[Walker Kessler (illness) ruled out Thursday](https://www.fantasypros.com/nba/news/630339/walker-kessler-illness-ruled-out-thursday.php)  
-
-Thu, Dec 31st 6:15pm EST  
-By [Chris Schommer](https://www.fantasypros.com/news/correspondents/chris-schommer.php)
-Walker Kessler (illness) has been ruled out for Thursday’s contest between the Los Angeles Lakers and New Orleans Pelicans according to Trevor Lane. (Source: [Trevor Lane on Twitter ](https://x.com/trevorlane/status/2138773172325630358?P7=Z1kQI1knmcZdc8QrF98&s=46))
-**_Fantasy Impact:_** Kessler will receive the night off after being added to the injury report with the illness, with Sandro Mamukelashvili in line to start at center against the Pelicans Thursday night.
-Category: [Injury Updates](https://www.fantasypros.com/nba/injury-news.php)
-**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
-* * *
   * [Next »](https://www.fantasypros.com/nba/player-news.php?page=2)
 
 
@@ -297,5 +297,5 @@ By registering or logging in, you agree to our [Terms of Use](https://www.fantas
 [ Claim Offer ](https://secure.fantasypros.com/plans-free/?code=fpros_sidebar)
 ## Featured Links
 [ NBA Home Page ](https://www.fantasypros.com/nba)[ NBA Player Rater ](https://www.fantasypros.com/nba/player-rater.php)[ Articles ](https://www.fantasypros.com/nba/articles/)[ Recaps ](https://www.fantasypros.com/nba/articles/recaps.php)[ Waiver Wire Articles ](https://www.fantasypros.com/nba/articles/waiver-wire.php)[ DFS Games ](https://www.fantasypros.com/nba/dfs-games/)[ Draft Wizard Cheat Sheet Creator ](http://draftwizard.fantasypros.com/editor/?sport=nba)[ Live Draft Platform ](http://open.playdraft.com/fantasyprosmbg?draft_campaign=nba)[ Draft Wizard ](https://draftwizard.fantasypros.com/basketball/)
-![](https://ids.ad.gt/api/v1/halo_match?id=AU1D-0100-001791468024-LHL4GK29-5315&halo_id=060ixdaju6a65979b9e9c9897999d9e9d66uokewi0e0y626g6m6i6462666k6m6k)![](https://ids4.ad.gt/api/v1/ip_match?id=AU1D-0100-001791468024-LHL4GK29-5315)![](https://secure.adnxs.com/getuid?https://ids.ad.gt/api/v1/match?id=AU1D-0100-001791468024-LHL4GK29-5315&adnxs_id=$UID&gdpr=0)![](https://u.openx.net/w/1.0/cm?id=998eaf06-9905-4eae-9e26-9fac75960c53&r=https%3A%2F%2Fids.ad.gt%2Fapi%2Fv1%2Fopenx%3Fopenx_id%3D%7BOPENX_ID%7D%26id%3DAU1D-0100-001791468024-LHL4GK29-5315%26auid%3DAU1D-0100-001791468024-LHL4GK29-5315&gdpr=0)![](https://image2.pubmatic.com/AdServer/UCookieSetPug?rd=https%3A%2F%2Fids.ad.gt%2Fapi%2Fv1%2Fpbm_match%3Fpbm%3D%23PM_USER_ID%26id%3DAU1D-0100-001791468024-LHL4GK29-5315&gdpr=0)![](https://token.rubiconproject.com/token?pid=50242&puid=AU1D-0100-001791468024-LHL4GK29-5315&gdpr=0)![](https://match.adsrvr.org/track/cmf/generic?ttd_pid=8gkxb6n&ttd_tpi=1&ttd_puid=AU1D-0100-001791468024-LHL4GK29-5315&gdpr=0)![](https://pixel.tapad.com/idsync/ex/receive?partner_id=3185&partner_device_id=AU1D-0100-001791468024-LHL4GK29-5315&partner_url=https://ids.ad.gt%2Fapi%2Fv1%2Ftapad_match%3Fid%3DAU1D-0100-001791468024-LHL4GK29-5315%26tapad_id%3D%24%7BTA_DEVICE_ID%7D&gdpr=0)![](https://cm.g.doubleclick.net/pixel?google_cm&google_nid=audigent_dmp&google_hm=QVUxRC0wMTAwLTAwMTc5MTQ2ODAyNC1MSEw0R0syOS01MzE1&id=AU1D-0100-001791468024-LHL4GK29-5315&gdpr=0)![](https://d.turn.com/r/dd/id/L2NzaWQvMS9jaWQvMTc0ODI0MTY1OC90LzA/url/https%3A%2F%2Fids.ad.gt%2Fapi%2Fv1%2Famo_match%3Fturn_id%3D%24!{TURN_UUID}%26id%3DAU1D-0100-001791468024-LHL4GK29-5315)![](https://sync.go.sonobi.com/us?https://ids.ad.gt/api/v1/son_match?id=AU1D-0100-001791468024-LHL4GK29-5315&uid=\[UID\]&gdpr=0)![](https://ad.360yield.com/ux?&publisher_dmp_id=15&r=https%3A%2F%2Fids.ad.gt%2Fapi%2Fv1%2Fimpr_match%3Fid%3DAU1D-0100-001791468024-LHL4GK29-5315%26impr_uid%3D%7BPUB_USER_ID%7D&gdpr=0)
+![](https://ids.ad.gt/api/v1/halo_match?id=AU1D-0100-001791468024-LHL4GK29-5315&halo_id=060ixdaju6a65979b9e9c9897999d9e9d66uokewi0e0y626g6m6i6462666k6m6k)![](https://ids4.ad.gt/api/v1/ip_match?id=AU1D-0100-001791468024-LHL4GK29-5315)
 
