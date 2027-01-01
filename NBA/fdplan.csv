@@ -1,2 +1,168 @@
-TITLE	FanDuel NBA lineup plan - 12/31/2026  (built 6:51 PM)			
-READY	0 entries ready. No reserved NBA entries to fill - reserve your entries on FanDuel, then press Rebuild plan.			
+TITLE	FanDuel lineup plan - 01/01/2027  (built 5:01 PM)			
+READY	9 of 9 entries ready.   |   STACKS: none fired   |   PLAYING Sims Optimal in Bro Code (5 games). WHY: no switch fired, so the sim lineup plays. AI: Tournament switch did not fire (sim gap 12.3, needs 32; source edge 24.2, needs 25). Between the two sim lineups: Sims p80 adds no $9000+ player (highest add Immanuel Quickley $7300), so Sims Optimal plays. Sim run: 01/01 16:58.			
+ENTRY	WHY THESE LINEUPS ARE PLAYING			your entries start below this box
+HEAD	BRO CODE PLAYS: Sims Optimal			
+WHY	Reason: no switch fired, so the sim lineup plays. AI: Tournament switch did not fire (sim gap 12.3, needs 32; source edge 24.2, needs 25). Between the two sim			
+WHY	   lineups: Sims p80 adds no $9000+ player (highest add Immanuel Quickley $7300), so Sims Optimal plays. Sim run: 01/01 16:58.			
+WHY	No stack fired tonight, so the normal rules decided it.			
+HEAD	SALARY WATCH (tracking only)			
+WHY	   - AI: League needs a top salary of $9,700 or more (originally $9,300 or more); tonight it is LeBron James at $8,500. Salary is the ONLY rule it missed. Past wins: Cade			
+WHY	     Cunningham $9,900 (11/12), Alperen Sengun $9,400 (11/13), Alperen Sengun $9,800 (11/15), Scottie Barnes $9,300 (11/23), Cooper Flagg $11,500 (12/22).			
+WHY	   - SportsLine needs a top salary of $10,400 or more (originally $10,000 or more); tonight it is Alperen Sengun at $10,100. Salary is the ONLY rule it missed. Past wins:			
+WHY	     Jayson Tatum $10,000 (10/27), Nikola Jokic $11,900 (11/30), Victor Wembanyama $12,800 (12/02), Shai Gilgeous-Alexander $10,200 (12/25).			
+WHY	   - Max needs a top salary of $13,000 or more (originally $12,500 or more); tonight it is Keyonte George at $7,700. Salary is the ONLY rule it missed. Past wins: Luka			
+WHY	     Doncic $12,500 (11/17), Victor Wembanyama $12,700 (11/21), Victor Wembanyama $13,200 (12/20).			
+HEAD	TOP-SALARY LIMITS TONIGHT			
+WHY	market-adjusted. The 10 priciest players average $11,350 now (20 nights of prices). Top-salary limits tonight: FantasyLabs $12,300 or less (was $11,700 or less);			
+WHY	   Best 4 Avg $9,700 or more (was $9,300 or more); AI: League $9,700 or more (was $9,300 or more); SportsLine $10,400 or more (was $10,000 or more); AVG $9,800 or more			
+WHY	   (was $9,400 or more); AI: Tournament $12,000 or less (was $11,600 or less); Sims $12,200 or less (was $11,400 or less); My Projection $9,000 to $9,300 (was $8,500 to			
+WHY	   $9,000); Max $13,000 or more (was $12,500 or more); Weighted $9,800 or more (was $9,400 or more); DraftEdge $12,000 or less (was $11,600 or less).			
+WHY	How they move: each limit comes from the past wins, converted to tonight's prices with the average price of the 10 most expensive players in the league. One player			
+WHY	   getting pricier does not move them much; the whole market does.			
+HEAD	EVERYTHING ELSE			
+WHY	Leagues: ranked by sheet support (how many sheet lineups share the players). Tournaments: FantasyLabs (7+ games) and Max (4+ games) first, then highest projection			
+WHY	   (average of DFF, FantasyLabs, Best 4).			
+HEAD	WHY EACH ENTRY HAS ITS LINEUP			
+WHY	   - 26-27🏀 Spicy🌶️Friday (NBA Contest 11) (entry 3796163943): Sims Optimal. See above.			
+WHY	   - 100-Player Contest (entry 3796164098): Weighted = AVG. Leagues pool #1: Weighted = AVG (sheet support 63%)			
+WHY	   - 100-Player Contest (entry 3796164099): FantasyLabs. Leagues pool #2: FantasyLabs (sheet support 59%)			
+WHY	   - 100-Player Contest (entry 3796164100): SportsLine. Leagues pool #3: SportsLine (sheet support 48%)			
+WHY	   - $10K Fri NBA Pick 'N Roll (25 Entries Max) (entry 3796165007): Max. Tournaments pool #1: Max (projection 317.9)			
+WHY	   - $1.2K Fri NBA Dribbler (Single Entry) (entry 3796165079): AI: League. Tournaments pool #2: AI: League (projection 326.5)			
+WHY	   - $1K Fri NBA Swat (3 Entries Max) (entry 3796164168): AI: Tournament. Tournaments pool #3: AI: Tournament (projection 324.1)			
+WHY	   - $1K Fri NBA Swat (3 Entries Max) (entry 3796164169): Sims Optimal. Sims Optimal (Bro Code lineup) - replaced duplicate Ceiling, which plays in the fuller 100-Player			
+WHY	     Contest ($2 - Top 12 Win) (entry 3796164099)			
+WHY	   - $1K Fri NBA Swat (3 Entries Max) (entry 3796164171): DraftEdge. Tournaments pool #5: DraftEdge (projection 320.9)			
+END				
+ENTRY				
+END				
+ENTRY				
+END				
+ENTRY				
+END				
+ENTRY	26-27🏀 Spicy🌶️Friday (NBA Contest 11) ($25, 5/20 entered, LEAGUE)			entry 3796163943
+HEAD	Optimal Lineup - Sims Optimal	Pos	Salary	Projection
+WHY	PLAYING Sims Optimal in Bro Code (5 games). WHY: no switch fired, so the sim lineup plays. AI: Tournament switch did not fire (sim gap 12.3, needs 32; source edge 24.2, needs 25). Between the two sim lineups: Sims p80 adds no $9000+ player (highest add Immanuel Quickley $7300), so Sims Optimal plays. Sim run: 01/01 16:58.			
+ROW	Anthony Black	PG	6500	31.29
+ROW	Zaccharie Risacher	SG	4800	27.02
+ROW	Paul George	SF	7600	42.24
+ROW	Lauri Markkanen	PF	6900	34.83
+ROW	Alperen Sengun	C	10100	46.36
+ROW	Jaylen Brown	G/F	7400	36.19
+ROW	Joel Embiid	F/C	7900	40.21
+ROW	Kevin Porter	UTIL	4400	22.89
+ROW	Brice Sensabaugh	UTIL	4400	23.15
+TOTAL	Total		60000	304.19
+END				
+ENTRY	100-Player Contest ($2 - Top 12 Win) ($2, 100/100 entered - full, LEAGUE)			entry 3796164098
+HEAD	Optimal Lineup - Weighted = AVG	Pos	Salary	Projection
+WHY	Leagues pool #1: Weighted = AVG (sheet support 63%)			
+ROW	Immanuel Quickley	PG	7300	37.34
+ROW	RJ Barrett	SG	7300	38.94
+ROW	Paul George	SF	7600	42.24
+ROW	Lauri Markkanen	PF	6900	34.83
+ROW	Joel Embiid	C	7900	40.21
+ROW	Amen Thompson	G/F	6400	33.26
+ROW	Zaccharie Risacher	F/C	4800	27.02
+ROW	Derrick White	UTIL	6200	36.27
+ROW	Payton Pritchard	UTIL	5300	33.62
+TOTAL	Total		59700	323.75
+END				
+ENTRY	100-Player Contest ($2 - Top 12 Win) ($2, 100/100 entered - full, LEAGUE)			entry 3796164099
+HEAD	Optimal Lineup - FantasyLabs	Pos	Salary	Projection
+WHY	Leagues pool #2: FantasyLabs (sheet support 59%)			
+ROW	Keyonte George	PG	7700	37.85
+ROW	RJ Barrett	SG	7300	38.94
+ROW	Paul George	SF	7600	42.24
+ROW	Lauri Markkanen	PF	6900	34.83
+ROW	Joel Embiid	C	7900	40.21
+ROW	Immanuel Quickley	G/F	7300	37.34
+ROW	Sam Hauser	F/C	3700	20.73
+ROW	Derrick White	UTIL	6200	36.27
+ROW	Payton Pritchard	UTIL	5300	33.62
+TOTAL	Total		59900	322.04
+END				
+ENTRY	100-Player Contest ($2 - Top 12 Win) ($2, 100/100 entered - full, LEAGUE)			entry 3796164100
+HEAD	Optimal Lineup - SportsLine	Pos	Salary	Projection
+WHY	Leagues pool #3: SportsLine (sheet support 48%)			
+ROW	Immanuel Quickley	PG	7300	37.34
+ROW	Amen Thompson	SG	6400	33.26
+ROW	RJ Barrett	SF	7300	38.94
+ROW	Lauri Markkanen	PF	6900	34.83
+ROW	Alperen Sengun	C	10100	46.36
+ROW	Derrick White	G/F	6200	36.27
+ROW	Kevin Durant	F/C	6600	35.00
+ROW	Max Christie	UTIL	3900	23.00
+ROW	Payton Pritchard	UTIL	5300	33.62
+TOTAL	Total		60000	318.62
+END				
+ENTRY	$10K Fri NBA Pick 'N Roll (25 Entries Max) ($2.22, 5362/5362 entered - full, guaranteed, $10,000 prizes, TOURNAMENT)			entry 3796165007
+HEAD	Optimal Lineup - Max	Pos	Salary	Projection
+WHY	Tournaments pool #1: Max (projection 317.9)			
+ROW	Keyonte George	PG	7700	37.85
+ROW	Amen Thompson	SG	6400	33.26
+ROW	Paul George	SF	7600	42.24
+ROW	Morez Johnson	PF	5800	29.88
+ROW	Kel'el Ware	C	7000	36.99
+ROW	Immanuel Quickley	G/F	7300	37.34
+ROW	Kevin Durant	F/C	6600	35.00
+ROW	Derrick White	UTIL	6200	36.27
+ROW	Payton Pritchard	UTIL	5300	33.62
+TOTAL	Total		59900	322.46
+END				
+ENTRY	$1.2K Fri NBA Dribbler (Single Entry) ($1, 1428/1428 entered - full, guaranteed, $1,200 prizes, TOURNAMENT)			entry 3796165079
+HEAD	Optimal Lineup - AI: League	Pos	Salary	Projection
+WHY	Tournaments pool #2: AI: League (projection 326.5)			
+ROW	Immanuel Quickley	PG	7300	37.34
+ROW	RJ Barrett	SG	7300	38.94
+ROW	Kevin Durant	SF	6600	35.00
+ROW	LeBron James	PF	8500	39.30
+ROW	Kel'el Ware	C	7000	36.99
+ROW	Paul George	G/F	7600	42.24
+ROW	Santi Aldama	F/C	4200	31.08
+ROW	Payton Pritchard	UTIL	5300	33.62
+ROW	Derrick White	UTIL	6200	36.27
+TOTAL	Total		60000	330.78
+END				
+ENTRY	$1K Fri NBA Swat (3 Entries Max) ($1, 1190/1190 entered - full, guaranteed, $1,000 prizes, TOURNAMENT)			entry 3796164168
+HEAD	Optimal Lineup - AI: Tournament	Pos	Salary	Projection
+WHY	Tournaments pool #3: AI: Tournament (projection 324.1)			
+ROW	Immanuel Quickley	PG	7300	37.34
+ROW	Derrick White	SG	6200	36.27
+ROW	RJ Barrett	SF	7300	38.94
+ROW	LeBron James	PF	8500	39.30
+ROW	Santi Aldama	C	4200	31.08
+ROW	Morez Johnson	G/F	5800	29.88
+ROW	Paul George	F/C	7600	42.24
+ROW	Keyonte George	UTIL	7700	37.85
+ROW	Payton Pritchard	UTIL	5300	33.62
+TOTAL	Total		59900	326.53
+END				
+ENTRY	$1K Fri NBA Swat (3 Entries Max) ($1, 1190/1190 entered - full, guaranteed, $1,000 prizes, TOURNAMENT)			entry 3796164169
+HEAD	Optimal Lineup - Sims Optimal	Pos	Salary	Projection
+WHY	Sims Optimal (Bro Code lineup) - replaced duplicate Ceiling, which plays in the fuller 100-Player Contest ($2 - Top 12 Win) (entry 3796164099)			
+ROW	Anthony Black	PG	6500	31.29
+ROW	Zaccharie Risacher	SG	4800	27.02
+ROW	Paul George	SF	7600	42.24
+ROW	Lauri Markkanen	PF	6900	34.83
+ROW	Alperen Sengun	C	10100	46.36
+ROW	Jaylen Brown	G/F	7400	36.19
+ROW	Joel Embiid	F/C	7900	40.21
+ROW	Kevin Porter	UTIL	4400	22.89
+ROW	Brice Sensabaugh	UTIL	4400	23.15
+TOTAL	Total		60000	304.19
+END				
+ENTRY	$1K Fri NBA Swat (3 Entries Max) ($1, 1190/1190 entered - full, guaranteed, $1,000 prizes, TOURNAMENT)			entry 3796164171
+HEAD	Optimal Lineup - DraftEdge	Pos	Salary	Projection
+WHY	Tournaments pool #5: DraftEdge (projection 320.9)			
+ROW	Keyonte George	PG	7700	37.85
+ROW	RJ Barrett	SG	7300	38.94
+ROW	Paul George	SF	7600	42.24
+ROW	Morez Johnson	PF	5800	29.88
+ROW	Joel Embiid	C	7900	40.21
+ROW	Immanuel Quickley	G/F	7300	37.34
+ROW	Zaccharie Risacher	F/C	4800	27.02
+ROW	Derrick White	UTIL	6200	36.27
+ROW	Payton Pritchard	UTIL	5300	33.62
+TOTAL	Total		59900	323.39
+END				
