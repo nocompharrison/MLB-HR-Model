@@ -1,41 +1,56 @@
-# CBB transcripts | 2027-01-01 | updated 2027-01-01 11:21 ET
+# CBB transcripts | 2027-01-01 | updated 2027-01-01 17:06 ET
 # raw base: https://raw.githubusercontent.com/nocompharrison/MLB-HR-Model/main/
-# 10 files in CBB/transcripts/2027-01-01:
+# 22 files in CBB/transcripts/2027-01-01:
 CBB/transcripts/2027-01-01/0EwYtPekutY_TCE_College_Basketball_PICKS_ONLY_Friday_January_1st_TCE_Trims.txt
+CBB/transcripts/2027-01-01/0e5sOHH5tmA_WagerTalk_College_Basketball_Picks_Today_Friday_Best_Bets_Full_Court_Press_1_1.txt
+CBB/transcripts/2027-01-01/1PRA47NOWeg_FieldOf68_PREVIEW_Why_Florida_Texas_is_the_game_of_the_YEAR_in_the_SEC_FIELD_OF.txt
 CBB/transcripts/2027-01-01/Es1VQ9KnbI4_PickDawgz_College_Basketball_Picks_for_Today_1_1_27_Friday_Best_College_Basketba.txt
+CBB/transcripts/2027-01-01/GTztX1-8b9A_FieldOf68_PREVIEW_How_Kentucky_can_keep_their_momentum_ROLLING_against_Oklahoma.txt
+CBB/transcripts/2027-01-01/IFusS2vvT60_CBSCollegeBB_Purdue_has_5_straight_W_s_Braden_Frager_League_play_is_here_Florida_Te.txt
+CBB/transcripts/2027-01-01/MyJZEyAJ1Pk_FieldOf68_PREVIEW_How_Iowa_State_can_KNOCK_OFF_Arizona_in_a_HUGE_Big_12_battle_F.txt
+CBB/transcripts/2027-01-01/P7wysbJ49yM_FieldOf68_The_ONE_thing_Florida_needs_this_New_Year_s_to_cut_down_the_nets_in_Ap.txt
 CBB/transcripts/2027-01-01/RI84DoTP2jc_TCE_College_Basketball_Best_Bets_For_January_1st_Spread_Moneyline_Betting.txt
+CBB/transcripts/2027-01-01/S2WqXvGRQoY_FieldOf68_THIS_is_what_Texas_and_Sean_Miller_s_New_Year_s_resolution_should_be.txt
+CBB/transcripts/2027-01-01/SkOIOyeYjMU_FieldOf68_PREVIEW_Can_Indiana_stay_PERFECT_against_USC_This_is_a_HUGE_game_FIELD.txt
+CBB/transcripts/2027-01-01/UxRa81e5amc_WagerTalk_College_Basketball_Picks_BEST_BETS_Florida_Texas_Vanderbilt_Tennessee.txt
 CBB/transcripts/2027-01-01/_x1WgKN34n8_TCE_College_Basketball_Picks_For_January_1st_NCAA_Basketball_Banter_Best_B.txt
+CBB/transcripts/2027-01-01/aezbRMbzuok_CBSCollegeBB_UNDEFEATED_vs_Preseason_Title_Favorite_No_8_Florida_No_2_Texas_Preview.txt
 CBB/transcripts/2027-01-01/cj1a0IIglfI_FieldOf68_The_ONE_thing_that_LSU_and_Will_Wade_NEED_this_New_Year_s_FIELD_OF_68.txt
 CBB/transcripts/2027-01-01/dzrqWiUTc0w_PickDawgz_College_Basketball_Picks_Predictions_Today_1_1_27_Ron_s_Bank_Shot_Brea.txt
+CBB/transcripts/2027-01-01/ioQm7UFAB7U_CBSCollegeBB_Can_ANYONE_stop_Mo_Krivas_No_11_Arizona_Iowa_State_Preview_Predictions.txt
 CBB/transcripts/2027-01-01/j4PPmqUV6VM_PickDawgz_CANISIUS_VS_MARIST_1_1_27_FREE_NCAAB_PICK_PREDICTION_ELITE_HANDICAPPER.txt
 CBB/transcripts/2027-01-01/p8UB36c4mlc_FieldOf68_There_s_only_ONE_thing_Arizona_needs_this_New_Year_s_to_win_a_nationa.txt
 CBB/transcripts/2027-01-01/pVCl98keAWo_LockedOnCBB_PURDUE_IS_BACK_Boilermakers_Beat_No_15_USC_Providence_THROTTLES_St_Joh.txt
 CBB/transcripts/2027-01-01/qlAebjkII_k_LockedOnCBB_UPSET_ALERT_Can_Florida_END_Texas_Undefeated_Run_LOADED_College_Basket.txt
-# also filed this run under the slate their titles name: CBB/transcripts/2026-12-31
+CBB/transcripts/2027-01-01/uNcFycDRzK0_WagerTalk_How_Alan_Boston_Handicaps_College_Basketball_Unfiltered_Q_A_with_Krack.txt
+# also filed this run under the slate their titles name: CBB/transcripts/2027-01-02
 
 # this run:
-NEW     CBB/transcripts/2027-01-01/qlAebjkII_k_LockedOnCBB_UPSET_ALERT_Can_Florida_END_Texas_Undefeated_Run_LOADED_College_Basket.txt  (6,864 words)
-NEW     CBB/transcripts/2027-01-01/pVCl98keAWo_LockedOnCBB_PURDUE_IS_BACK_Boilermakers_Beat_No_15_USC_Providence_THROTTLES_St_Joh.txt  (4,437 words)
-NOCAPS  CBSCollegeBB IFusS2vvT60 Purdue has 5 straight W's! Braden Frager🔥; League play is he  (no captions; Groq: still live - audio not final yet)
-NEW     CBB/transcripts/2027-01-01/cj1a0IIglfI_FieldOf68_The_ONE_thing_that_LSU_and_Will_Wade_NEED_this_New_Year_s_FIELD_OF_68.txt  (2,084 words)
-NEW     CBB/transcripts/2027-01-01/p8UB36c4mlc_FieldOf68_There_s_only_ONE_thing_Arizona_needs_this_New_Year_s_to_win_a_nationa.txt  (867 words)
-NEW     CBB/transcripts/2026-12-31/RtmzZ2SM8zU_FieldOf68_FIELD_OF_68_NEW_YEAR_S_SPECIAL_What_resolution_will_your_team_receive.txt  (12,754 words)
-NEW     CBB/transcripts/2026-12-31/gPZ1iN5K9BQ_FieldOf68_Indiana_s_New_Year_s_resolution_that_can_WIN_them_the_Big_Ten_FIELD_O.txt  (1,335 words)
+NONE    channel LockedOnCBB: nothing new in the date window (or everything already saved)
+DEFER   CBSCollegeBB agl_NPXSE6o Ross Hodge details West Virginia's 12-2 start and previews K  (per-channel cap of 3 reached - raise it in the channel list or it comes next run)
+NEW     CBB/transcripts/2027-01-01/aezbRMbzuok_CBSCollegeBB_UNDEFEATED_vs_Preseason_Title_Favorite_No_8_Florida_No_2_Texas_Preview.txt  (1,202 words)
+NEW     CBB/transcripts/2027-01-01/ioQm7UFAB7U_CBSCollegeBB_Can_ANYONE_stop_Mo_Krivas_No_11_Arizona_Iowa_State_Preview_Predictions.txt  (1,516 words)
+NEW     CBB/transcripts/2027-01-01/IFusS2vvT60_CBSCollegeBB_Purdue_has_5_straight_W_s_Braden_Frager_League_play_is_here_Florida_Te.txt  (12,319 words)
+NOCAPS  FieldOf68 K64Jjat2OsE TOP DOGS! A winning streak, Junior County's breakout and a C  (no captions; Groq: live stream still processing - audio not final yet)
+NEW     CBB/transcripts/2027-01-01/GTztX1-8b9A_FieldOf68_PREVIEW_How_Kentucky_can_keep_their_momentum_ROLLING_against_Oklahoma.txt  (1,930 words)
+NEW     CBB/transcripts/2027-01-02/1uXkbpQs2vU_FieldOf68_PREVIEW_Who_has_the_EDGE_between_Vanderbilt_and_Tennessee_on_Saturday.txt  (1,430 words)
+NEW     CBB/transcripts/2027-01-01/1PRA47NOWeg_FieldOf68_PREVIEW_Why_Florida_Texas_is_the_game_of_the_YEAR_in_the_SEC_FIELD_OF.txt  (2,594 words)
+NEW     CBB/transcripts/2027-01-01/SkOIOyeYjMU_FieldOf68_PREVIEW_Can_Indiana_stay_PERFECT_against_USC_This_is_a_HUGE_game_FIELD.txt  (2,103 words)
+NEW     CBB/transcripts/2027-01-02/U2B8RG06_A0_FieldOf68_PREVIEW_How_West_Virginia_can_UPSET_Kansas_in_the_sneaky_BEST_matchup.txt  (2,452 words)
+NEW     CBB/transcripts/2027-01-01/MyJZEyAJ1Pk_FieldOf68_PREVIEW_How_Iowa_State_can_KNOCK_OFF_Arizona_in_a_HUGE_Big_12_battle_F.txt  (1,592 words)
+NEW     CBB/transcripts/2027-01-01/S2WqXvGRQoY_FieldOf68_THIS_is_what_Texas_and_Sean_Miller_s_New_Year_s_resolution_should_be.txt  (938 words)
+NEW     CBB/transcripts/2027-01-01/P7wysbJ49yM_FieldOf68_The_ONE_thing_Florida_needs_this_New_Year_s_to_cut_down_the_nets_in_Ap.txt  (1,514 words)
 NONE    channel VSiN: nothing new in the date window (or everything already saved)
-NEW     CBB/transcripts/2027-01-01/0EwYtPekutY_TCE_College_Basketball_PICKS_ONLY_Friday_January_1st_TCE_Trims.txt  (9,738 words)
-NEW     CBB/transcripts/2027-01-01/RI84DoTP2jc_TCE_College_Basketball_Best_Bets_For_January_1st_Spread_Moneyline_Betting.txt  (2,572 words)
+NONE    channel TCE: nothing new in the date window (or everything already saved)
 NONE    channel BBOC: nothing new in the date window (or everything already saved)
 NONE    channel SGPN: nothing new in the date window (or everything already saved)
 NONE    channel ActionNetwork: nothing new in the date window (or everything already saved)
-NEW     CBB/transcripts/2026-12-31/NE3esRS4ln8_WagerTalk_College_Basketball_Picks_Today_Thursday_Best_Bets_Full_Court_Press_12.txt  (11,510 words)
-NOCAPS  WagerTalk 0e5sOHH5tmA College Basketball Picks Today: Friday Best Bets | Full Cour  (no captions; Groq: live stream still processing - audio not final yet)
+NEW     CBB/transcripts/2027-01-01/UxRa81e5amc_WagerTalk_College_Basketball_Picks_BEST_BETS_Florida_Texas_Vanderbilt_Tennessee.txt  (7,450 words, via Groq)
+NEW     CBB/transcripts/2027-01-01/uNcFycDRzK0_WagerTalk_How_Alan_Boston_Handicaps_College_Basketball_Unfiltered_Q_A_with_Krack.txt  (12,265 words)
+NEW     CBB/transcripts/2027-01-01/0e5sOHH5tmA_WagerTalk_College_Basketball_Picks_Today_Friday_Best_Bets_Full_Court_Press_1_1.txt  (11,684 words)
 NOCAPS  WagerTalk lwJ6o15KqRo College Basketball Picks Today: Friday Best Bets | Full Cour  (no captions; Groq: live stream still processing - audio not final yet)
-NEW     CBB/transcripts/2026-12-31/dXnlgAg4gSM_WagerTalk_College_Basketball_Picks_Today_Cornell_vs_Gonzaga_WKU_vs_Kennesaw_Stat.txt  (1,655 words)
-NEW     CBB/transcripts/2026-12-31/Dm_8o10OXlo_WagerTalk_Marquee_Matchup_UConn_vs_Butler_Picks_Thursday_College_Basketball_Pred.txt  (1,189 words)
 NONE    channel SportsLine: nothing new in the date window (or everything already saved)
-NEW     CBB/transcripts/2027-01-01/j4PPmqUV6VM_PickDawgz_CANISIUS_VS_MARIST_1_1_27_FREE_NCAAB_PICK_PREDICTION_ELITE_HANDICAPPER.txt  (1,330 words)
-NEW     CBB/transcripts/2027-01-01/Es1VQ9KnbI4_PickDawgz_College_Basketball_Picks_for_Today_1_1_27_Friday_Best_College_Basketba.txt  (1,641 words)
-NEW     CBB/transcripts/2027-01-01/dzrqWiUTc0w_PickDawgz_College_Basketball_Picks_Predictions_Today_1_1_27_Ron_s_Bank_Shot_Brea.txt  (1,263 words)
+NONE    channel PickDawgz: nothing new in the date window (or everything already saved)
 NONE    channel LandYourBets: nothing new in the date window (or everything already saved)
 NONE    channel BettingPros: nothing new in the date window (or everything already saved)
 NONE    channel CallingOurShot: nothing new in the date window (or everything already saved)
@@ -43,5 +58,4 @@ NONE    channel CirclesOff: nothing new in the date window (or everything alread
 NONE    channel SlopRules: nothing new in the date window (or everything already saved)
 NONE    channel MattyChucks: nothing new in the date window (or everything already saved)
 NONE    channel KrisFDHelp: nothing new in the date window (or everything already saved)
-NEW     CBB/transcripts/2027-01-01/_x1WgKN34n8_TCE_College_Basketball_Picks_For_January_1st_NCAA_Basketball_Banter_Best_B.txt  (13,342 words, via Groq)
-NOTE    changed VPN IP 1 time(s) this run after YouTube rate limits
+NOTE    deferred videos are picked up automatically on the next scheduled run
