@@ -1,4 +1,4 @@
-<!-- source: https://www.rotowire.com/basketball/news.php | fetched: 2027-01-01 18:35 ET -->
+<!-- source: https://www.rotowire.com/basketball/news.php | fetched: 2027-01-01 18:51 ET -->
 
 News Filters
 [All](https://www.rotowire.com/basketball/news.php?view=all) [Latest](https://www.rotowire.com/basketball/news.php) [Injuries](https://www.rotowire.com/basketball/news.php?view=injuries) [Top](https://www.rotowire.com/basketball/news.php?view=top) [ATL](https://www.rotowire.com/basketball/news.php?team=ATL) [BKN](https://www.rotowire.com/basketball/news.php?team=BKN) [BOS](https://www.rotowire.com/basketball/news.php?team=BOS) [CHA](https://www.rotowire.com/basketball/news.php?team=CHA) [CHI](https://www.rotowire.com/basketball/news.php?team=CHI) [CLE](https://www.rotowire.com/basketball/news.php?team=CLE) [DET](https://www.rotowire.com/basketball/news.php?team=DET) [IND](https://www.rotowire.com/basketball/news.php?team=IND) [MIA](https://www.rotowire.com/basketball/news.php?team=MIA) [MIL](https://www.rotowire.com/basketball/news.php?team=MIL) [NYK](https://www.rotowire.com/basketball/news.php?team=NYK) [ORL](https://www.rotowire.com/basketball/news.php?team=ORL) [PHI](https://www.rotowire.com/basketball/news.php?team=PHI) [TOR](https://www.rotowire.com/basketball/news.php?team=TOR) [WAS](https://www.rotowire.com/basketball/news.php?team=WAS)
@@ -12,6 +12,22 @@ Positions
 News Display Mode
 Compact 
 Expanded 
+![PHI](https://assets.rotowire.com/images/teamlogo/basketball/100PHI.png?v=10)
+[Kentavious Caldwell-Pope](https://www.rotowire.com/basketball/player/kentavious-caldwell-pope-3450)[Sits out Friday](https://www.rotowire.com/basketball/headlines/kentavious-caldwell-pope-injury-sits-out-friday-546710)
+**G** Philadelphia 76ers
+Toe
+January 1, 2027
+Caldwell-Pope (toe) is out for Friday's game versus the Bucks, [Adam Aaronson of PhillyVoice.com](https://x.com/SixersAdam/status/2139142409741058167) reports.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![PHI](https://assets.rotowire.com/images/teamlogo/basketball/100PHI.png?v=10)
+[VJ Edgecombe](https://www.rotowire.com/basketball/player/vj-edgecombe-6550)[Ruled out Friday](https://www.rotowire.com/basketball/headlines/vj-edgecombe-injury-ruled-out-friday-546709)
+**G** Philadelphia 76ers
+Back
+January 1, 2027
+Edgecombe (back) is listed as [out](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2027-01-01_06_30PM.pdf) for Friday's game in Milwaukee.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
 ![LAC](https://assets.rotowire.com/images/teamlogo/basketball/100LAC.png?v=10)
 [Kobe Sanders](https://www.rotowire.com/basketball/player/kobe-sanders-6619)[Not starting Friday](https://www.rotowire.com/basketball/headlines/kobe-sanders-news-not-starting-friday-546708)
 **F** Los Angeles Clippers
@@ -184,20 +200,6 @@ Hyland (ankle) is [out](https://ak-static.cms.nba.com/referee/injury/Injury-Repo
 **C** Phoenix Suns
 January 1, 2027
 Ighodaro totaled 14 points (6-8 FG, 2-2 FT), eight rebounds and two assists across 26 minutes during Thursday's 121-102 win over the Knicks.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![PHO](https://assets.rotowire.com/images/teamlogo/basketball/100PHO.png?v=10)
-[Miles Bridges](https://www.rotowire.com/basketball/player/miles-bridges-4383)[Fills stat sheet despite poor shooting](https://www.rotowire.com/basketball/headlines/miles-bridges-news-fills-stat-sheet-despite-poor-shooting-546685)
-**F** Phoenix Suns
-January 1, 2027
-Bridges supplied 12 points (4-15 FG, 2-9 3Pt, 2-4 FT), five rebounds, five assists and two steals over 35 minutes during Thursday's 121-102 victory over New York.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![PHO](https://assets.rotowire.com/images/teamlogo/basketball/100PHO.png?v=10)
-[Devin Booker](https://www.rotowire.com/basketball/player/devin-booker-3711)[Torches Knicks for 37 points](https://www.rotowire.com/basketball/headlines/devin-booker-news-torches-knicks-for-37-points-546684)
-**G** Phoenix Suns
-January 1, 2027
-Booker supplied 37 points (12-24 FG, 2-7 3Pt, 11-12 FT), six rebounds and nine assists over 37 minutes during Thursday's 121-102 win over the Knicks.
 **ANALYSIS**  
 [Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
 [Get More News](https://www.rotowire.com/subscribe/)

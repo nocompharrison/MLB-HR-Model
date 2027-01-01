@@ -1,4 +1,4 @@
-<!-- source: https://www.rotowire.com/basketball/nba-dfs-picks-today.php | fetched: 2027-01-01 18:35 ET -->
+<!-- source: https://www.rotowire.com/basketball/nba-dfs-picks-today.php | fetched: 2027-01-01 18:51 ET -->
 
 # NBA DFS Picks Today
 ![Author Image](https://assets.rotowire.com/images/photos/Joe-Mayo.png)
@@ -21,6 +21,18 @@ Stay on top of the most important news impacting today's slate with our live new
 Friday, January 1 - Latest RotoWire player news for tonight's games
 All newsTop stories
 Teams playing today (12) All NBA news Boston Celtics (BOS @ UTA) Dallas Mavericks (DAL @ HOU) Detroit Pistons (ORL @ DET) Houston Rockets (DAL @ HOU) Los Angeles Clippers (LAC @ TOR) Milwaukee Bucks (PHI @ MIL) Orlando Magic (ORL @ DET) Philadelphia 76ers (PHI @ MIL) San Antonio Spurs (SAN @ WSH) Toronto Raptors (LAC @ TOR) Utah Jazz (BOS @ UTA) Washington Wizards (SAN @ WSH)
+Philadelphia 76ersPHI @ MIL - 8:00 PM ET
+**[Kentavious Caldwell-Pope](https://www.rotowire.com/basketball/player/kentavious-caldwell-pope-3450)** _G_ OUT6:37 PM ET
+#### Sits out Friday
+Caldwell-Pope (toe) is out for Friday's game versus the Bucks, Adam Aaronson of PhillyVoice.com reports.
+Analysis
+Caldwell-Pope is unavailable after previously being listed as questionable due to a sprained left toe, so Philadelphia loses a rotation guard and his games-played streak comes to an end. His first absence of the year should allow the likes of Dean Wade, Anfernee Simons and Jabari Walker to occupy meaningful roles off the bench for the 76ers on Friday.
+Philadelphia 76ersPHI @ MIL - 8:00 PM ET
+**[VJ Edgecombe](https://www.rotowire.com/basketball/player/vj-edgecombe-6550)** _G_ OUT _Top_ 6:36 PM ET
+#### Ruled out Friday
+Edgecombe (back) is listed as out for Friday's game in Milwaukee.
+Analysis
+Edgecombe exited Wednesday's 123-117 loss to Phoenix after taking a hard foul and didn't return. Since then, he has been diagnosed with a lumbar spine contusion and will miss his second game of the 2026-27 campaign Friday versus Milwaukee. With Kentavious Caldwell-Pope (toe) also sidelined, it should mean more minutes for Anfernee Simons.
 Los Angeles ClippersLAC @ TOR - 7:30 PM ET
 **[Kobe Sanders](https://www.rotowire.com/basketball/player/kobe-sanders-6619)** _F_ 6:22 PM ET
 #### Not starting Friday
@@ -39,19 +51,7 @@ Los Angeles ClippersLAC @ TOR - 7:30 PM ET
 Wagler will start Friday's game against the Clippers, Ohm Youngmisuk of ESPN.com reports.
 Analysis
 Wagler is back in the starting five after coming off the bench Thursday, and he should be in line for another short-term bump in minutes. The rookie first-round pick has scored at least 15 points in three straight games, so the lineup promotion is a welcome one for fantasy managers while Darius Garland is out for rest purposes.
-Milwaukee BucksPHI @ MIL - 8:00 PM ET
-**[Ryan Rollins](https://www.rotowire.com/basketball/player/ryan-rollins-5668)** _G_ OUT6:06 PM ET
-#### Sitting out Friday
-Rollins (lumbar spine spasm) is out for Friday's game against Philadelphia.
-Analysis
-With Rollins now officially unavailable after being listed as questionable earlier Friday, Milwaukee will be without a key backcourt option for a third straight game. His absence should keep extra guard minutes available, especially for rookie first-rounder Brayden Burries.
-Toronto RaptorsLAC @ TOR - 7:30 PM ET
-**[Jakob Poeltl](https://www.rotowire.com/basketball/player/jakob-poeltl-3870)** _C_ OUT5:54 PM ET
-#### Won't play Friday
-Poeltl (rib) is out for Friday's game against the Clippers, Michael Grange of Sportsnet.ca reports.
-Analysis
-Poeltl is unavailable Friday, so Toronto will be without its starting center against the Clippers. His absence should allow Collin Murray-Boyles to pivot to the starting center spot for the Raptors on Friday, while the door is open for Allen Graves to re-enter the first unit at power forward.
-Show 5 more (37 remaining)
+Show 5 more (39 remaining)
 Top = RotoWire's highest-priority updates. Injury tags: Q = Questionable, P = Probable, D = Doubtful, OUT = Out (hover for details). Updates every 5 minutes.News: RotoWire
 ## **NBA Starting Lineups**
 Know who is expected to start, with salaries and projected points for Draftkings and Fanduel. Bookmark our [NBA starting lineups](https://www.rotowire.com/basketball/nba-lineups.php) page to turn on alerts and view the next day's lineups.

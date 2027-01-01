@@ -1,4 +1,4 @@
-<!-- source: https://www.fantasypros.com/nba/player-news.php | fetched: 2027-01-01 18:35 ET -->
+<!-- source: https://www.fantasypros.com/nba/player-news.php | fetched: 2027-01-01 18:51 ET -->
 
 # Fantasy Basketball News
 ##  Latest Player Updates 
@@ -7,6 +7,34 @@
 All News Breaking News Rumors NBA Draft Game Recaps Injuries Transactions
 Teams Atlanta Hawks Boston Celtics Brooklyn Nets Charlotte Hornets Chicago Bulls Cleveland Cavaliers Dallas Mavericks Denver Nuggets Detroit Pistons Golden State Warriors Houston Rockets Indiana Pacers Los Angeles Clippers Los Angeles Lakers Memphis Grizzlies Miami Heat Milwaukee Bucks Minnesota Timberwolves New Orleans Pelicans New York Knicks Oklahoma City Thunder Orlando Magic Philadelphia 76ers Phoenix Suns Portland Trail Blazers Sacramento Kings San Antonio Spurs Toronto Raptors Utah Jazz Washington Wizards
 Positions Guards Forwards Centers
+[![Rudy Gobert](https://images.fantasypros.com/images/players/nba/2809/headshot/100x100.png)](https://www.fantasypros.com/nba/players/rudy-gobert.php)
+C - MIN
+[» Rankings](https://www.fantasypros.com/nba/players/rudy-gobert.php)  
+[» Stats](https://www.fantasypros.com/nba/stats/rudy-gobert.php)  
+[» More News](https://www.fantasypros.com/nba/news/rudy-gobert.php)
+[Rudy Gobert posts double-double in Thursday's loss to Nuggets](https://www.fantasypros.com/nba/news/630447/rudy-gobert-posts-double-double-thursdays-loss-to-nuggets.php)  
+
+Fri, Jan 1st 6:40pm EST  
+By [Chris Schommer](https://www.fantasypros.com/news/correspondents/chris-schommer.php)
+Rudy Gobert posted a double-double for the Timberwolves Thursday night, grabbing 16 rebounds and scoring 20 points (9-13 FG, 0-1 3PT, 2-6 FT) while also dishing out four assists and blocking four shots in a 123-114 loss to the Nuggets.
+**_Fantasy Impact:_** Gobert continues a steady stretch on both ends of the floor, grabbing 13 or more rebounds and scoring 10 or more points in each of his last five contests. The center has offered head coach Chris Finch impactful frontcourt minutes in the Minnesota starting five, averaging 10.2 points and 11.1 rebounds per game to go along with a usage rate of 14.2% so far this season.
+Category: [Game Recaps](https://www.fantasypros.com/nba/game-recaps.php)
+**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
+* * *
+[![Darius Acuff Jr.](https://images.fantasypros.com/images/players/nba/6614/headshot/100x100.png)](https://www.fantasypros.com/nba/players/darius-acuff.php)
+G - SAC
+[» Rankings](https://www.fantasypros.com/nba/players/darius-acuff.php)  
+[» Stats](https://www.fantasypros.com/nba/stats/darius-acuff.php)  
+[» More News](https://www.fantasypros.com/nba/news/darius-acuff.php)
+[Darius Acuff Jr. posts near double-double Thursday against Nets](https://www.fantasypros.com/nba/news/630446/darius-acuff-jr-posts-near-double-double-thursday-against-nets.php)  
+
+Fri, Jan 1st 6:23pm EST  
+By [Chris Schommer](https://www.fantasypros.com/news/correspondents/chris-schommer.php)
+Darius Acuff posted a near double-double for the Kings Thursday night, dishing out five assists and scoring 25 points (10-23 FG, 1-7 3PT, 4-6 FT) while also grabbing two rebounds in a 129-105 loss to the Nets.
+**_Fantasy Impact:_** Acuff Jr. continues a solid stretch on the offensive end of the floor, dishing out five or more assists and scoring 14 or more points in each of his last five games. The rookie remains one of the few explosive options in an underperforming Sacramento starting five for head coach Mike Woodson, averaging 24.7 points and 7.1 assists per game while carrying a usage rate of 31.4% so far this season.
+Category: [Game Recaps](https://www.fantasypros.com/nba/game-recaps.php)
+**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
+* * *
 [![Zach LaVine](https://images.fantasypros.com/images/players/nba/2912/headshot/100x100.png)](https://www.fantasypros.com/nba/players/zach-lavine.php)
 G - SAC
 [» Rankings](https://www.fantasypros.com/nba/players/zach-lavine.php)  
@@ -256,34 +284,6 @@ Fri, Jan 1st 1:51pm EST
 By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
 Baba Miller has been ruled out for Friday’s game against the Raptors.
 **_Fantasy Impact:_** Miller will miss another game, now due to an illness. Kobe Sanders will see another start for the Clippers. 
-Category: [Injury Updates](https://www.fantasypros.com/nba/injury-news.php)
-**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
-* * *
-[![Marcus Smart](https://images.fantasypros.com/images/players/nba/2901/headshot/100x100.png)](https://www.fantasypros.com/nba/players/marcus-smart.php)
-G - HOU
-[» Rankings](https://www.fantasypros.com/nba/players/marcus-smart.php)  
-[» Stats](https://www.fantasypros.com/nba/stats/marcus-smart.php)  
-[» More News](https://www.fantasypros.com/nba/news/marcus-smart.php)
-[Marcus Smart (illness) now questionable Friday ](https://www.fantasypros.com/nba/news/630396/marcus-smart-illness-now-questionable-friday.php)  
-
-Fri, Jan 1st 1:50pm EST  
-By [Ari Koslow](https://www.fantasypros.com/news/correspondents/ari-koslow.php)
-Marcus Smart is now questionable for Friday’s game against the Mavericks.
-**_Fantasy Impact:_** Smart is a late addition to the injury report due to an illness. He will need to be monitored closer to tip-off. 
-Category: [Injury Updates](https://www.fantasypros.com/nba/injury-news.php)
-**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
-* * *
-[![Darius Garland](https://images.fantasypros.com/images/players/nba/4478/headshot/100x100.png)](https://www.fantasypros.com/nba/players/darius-garland.php)
-G - LAC
-[» Rankings](https://www.fantasypros.com/nba/players/darius-garland.php)  
-[» Stats](https://www.fantasypros.com/nba/stats/darius-garland.php)  
-[» More News](https://www.fantasypros.com/nba/news/darius-garland.php)
-[Darius Garland (ankle) ruled out Friday](https://www.fantasypros.com/nba/news/630387/darius-garland-ankle-ruled-out-friday.php)  
-
-Fri, Jan 1st 1:05pm EST  
-By [Chris Schommer](https://www.fantasypros.com/news/correspondents/chris-schommer.php)
-Darius Garland (ankle) has been ruled out for Friday’s matchup between the Los Angeles Clippers and Toronto Raptors according to Ohm Youngmisuk. (Source: [Ohm Youngmisuk on Twitter](https://x.com/notoriousohm/status/2139057809438163400?wN=pbYs4XiQkuO4DuHrj2c&s=46))
-**_Fantasy Impact:_** Garland will sit out the second leg of a back-to-back for ankle injury management, with Keaton Wagler in line for increased minutes against the Raptors Friday.
 Category: [Injury Updates](https://www.fantasypros.com/nba/injury-news.php)
 **Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
 * * *
