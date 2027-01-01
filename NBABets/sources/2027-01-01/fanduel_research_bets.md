@@ -1,4 +1,4 @@
-<!-- source: https://www.fanduel.com/research/nba | fetched: 2027-01-01 18:38 ET -->
+<!-- source: https://www.fanduel.com/research/nba | fetched: 2027-01-01 18:54 ET -->
 
 
 ---
@@ -15,7 +15,7 @@ START YOUR OWN WINNING STREAK
 # NBA Props Today: 3 Best NBA Player Prop Bets for Friday, Jan. 1
 ![Austan Kas](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2F90d0adfd6cd21c2274fb981c471ab9b10a1f65a5-311x307.png%3Frect%3D3%2C0%2C307%2C307%26w%3D42%26h%3D42&w=100&q=100)
 [Austan Kas](https://www.fanduel.com/research/author/austan-kas)
-7h
+8h
 Link
 ![NBA Props Today: 3 Best NBA Player Prop Bets for Friday, Jan. 1](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2F89d09b2bc3cb5d38a68cf7dee1ce8d99c872726b-5811x3874.jpg%3Frect%3D0%2C86%2C5811%2C2875%26w%3D964%26h%3D477&w=1920&q=100)
 **Today’s Best NBA Prop Bets at a Glance**
@@ -35,7 +35,7 @@ _Please note: lines and projections are subject to change throughout the day aft
 76ers at Bucks — 8:00 p.m. ET
 3+ Threes
 [Tyrese Maxey](https://sportsbook.fanduel.com/teams/nba/roster/tyrese-maxey-2885)
--106
+-108
 * * *
 [View more odds in Sportsbook](https://sportsbook.fanduel.com/basketball/nba/philadelphia-76ers-@-milwaukee-bucks-36483907)
 Odds/lines subject to change
@@ -54,7 +54,7 @@ Celtics at Jazz — 9:30 p.m. ET
 Derrick White - Points
 Derrick White Under
 U 16.5
-+102
++100
 Jan 2 2:40am UTC[More odds in Sportsbook](https://sportsbook.fanduel.com/basketball/nba/boston-celtics-@-utah-jazz-36483908)
 Odds/lines subject to change
 [Derrick White](https://sportsbook.fanduel.com/teams/nba/roster/derrick-white-2540) is averaging fewer than 14 points per game for the [Boston Celtics](https://sportsbook.fanduel.com/teams/nba/boston-celtics/odds), and his usage rate through 29 appearances was just 20.0%. He has been operating with modest scoring volume, averaging 11.8 field goal attempts and 2.0 free throw attempts through his first 30 games. While the [Utah Jazz](https://sportsbook.fanduel.com/teams/nba/utah-jazz/roster) have struggled this season (9-25), a comfortable Boston win could limit White’s minutes, and he has scored five and 12 points in his two most recent outings. Monitor Boston’s injury report, however, as absences among its primary scorers could increase White’s offensive responsibilities.
@@ -95,7 +95,7 @@ Link
 ## More Articles You May Like
 [NBA](https://www.fanduel.com/research/nba)
 ## [NBA Props Today: 3 Best NBA Player Prop Bets for Friday, Jan. 1](https://www.fanduel.com/research/nba-props-today-friday-jan-1)
-7h
+8h
 NBA player prop bets for today. What are the best NBA props for Friday, Jan
 [](https://www.fanduel.com/research/nba-props-today-friday-jan-1)
 [NBA](https://www.fanduel.com/research/nba)
@@ -853,7 +853,7 @@ Link
   * **Coverage:**
 
 
-The Houston Rockets (22-11) are big, 13.5-point underdogs as they try to turn around a three-game losing streak when they host the Dallas Mavericks (20-11) on Friday, January 1, 2027 at Toyota Center. The matchup airs at 8:30 p.m. ET on Dallas Mavericks. The point total in the matchup is set at 219.5.
+The Houston Rockets (22-11) will attempt to break a three-game winning streak when they host the Dallas Mavericks (20-11) on Friday, January 1, 2027 at Toyota Center as big, 13.5-point favorites. The matchup airs at 8:30 p.m. ET on Dallas Mavericks. The matchup's point total is set at 219.5.
 ## Rockets vs. Mavericks Odds & Spread
 All [NBA betting lines, odds and prop bets](https://sportsbook.fanduel.com/navigation/nba) are from FanDuel Sportsbook.  
  |  
@@ -863,30 +863,30 @@ All [NBA betting lines, odds and prop bets](https://sportsbook.fanduel.com/navig
 _All NBA win probability predictions and picks are according to numberFire._  
 **Prediction:** Rockets win (74.6%)
 ## Rockets vs. Mavericks Betting Trends
-  * The Rockets have registered a 17-16-0 record against the spread this season.
-  * The Mavericks have played 31 games, with 20 wins against the spread.
-  * Rockets games have gone over the total 20 times out of 31 chances this season.
+  * The Rockets are 17-16-0 against the spread this season.
+  * The Mavericks have 20 wins against the spread in 31 games this year.
+  * This season, 20 of the Rockets' games have gone over the point total out of 31 chances.
   * Mavericks games this year have hit the over on 14 of 31 set point totals (45.2%).
-  * Houston has covered the spread in a higher percentage of its home games than away games. It has covered nine times in 17 opportunities at home, and it has covered eight times in 16 opportunities in road games.
-  * The Rockets have exceeded the total more often at home, hitting the over in 11 of 17 home matchups (64.7%). On the road, they have hit the over in nine of 16 games (56.2%).
-  * Dallas' winning percentage against the spread at home is .706 (12-5-0). Away, it is .571 (8-6-0).
-  * Looking at the over/under, Mavericks games have finished over six of 17 times at home (35.3%), and eight of 14 away (57.1%).
+  * Houston owns a better record against the spread in home games (9-8-0) than it does on the road (8-8-0).
+  * At home, the Rockets go over the over/under 64.7% of the time (11 of 17 games). They've hit the over in 56.2% of games on the road (nine of 16 contests).
+  * Dallas has performed better against the spread at home (12-5-0) than away (8-6-0) this year.
+  * In terms of the over/under, Mavericks games have finished over less frequently at home (six of 17, 35.3%) than on the road (eight of 14, 57.1%).
 
 
 ## Rockets Leaders
-  * Alperen Sengun is averaging 23 points, 9.2 boards and 7.3 assists. Defensively, he averages 0.9 steals and 0.8 blocked shots.
-  * Kevin Durant is averaging 21.3 points, 4.7 rebounds and 3.8 assists. At the other end, he averages 0.6 steals and 0.7 blocked shots.
-  * Amen Thompson's numbers on the season are 16.5 points, 7 boards and 3.3 assists per game, shooting 57.6% from the floor (ninth in league).
-  * Jabari Smith Jr. is averaging 15.3 points, 6.1 rebounds and 1.8 assists. Defensively, he averages 0.6 steals and 0.9 blocked shots.
-  * Tari Eason is averaging 10.8 points, 5.8 rebounds and 1.6 assists.
+  * Alperen Sengun averages 23.0 points, 9.2 boards and 7.3 assists.
+  * Kevin Durant averages 21.3 points, 4.7 boards and 3.8 assists.
+  * Amen Thompson's numbers on the season are 16.5 points, 7.0 rebounds and 3.3 assists per contest, shooting 57.6% from the floor (ninth in league).
+  * Jabari Smith Jr. is averaging 15.3 points, 1.8 assists and 6.1 boards.
+  * Tari Eason is averaging 10.8 points, 5.8 boards and 1.6 assists. At the other end, he averages 1.1 steals and 1.0 block.
 
 
 ## Mavericks Leaders
-  * Cooper Flagg averages 28 points for the Mavericks, plus 7 boards and 8.2 assists.
-  * Daniel Gafford averages 10.3 points, 6.3 boards and 2.1 assists. He is also draining 67.2% of his shots from the floor (first in league).
-  * Per game, Zaccharie Risacher gives the Mavericks 9.7 points, 4.3 boards and 1.1 assists, plus 1 steal and 0.8 blocks.
-  * The Mavericks get 10.3 points per game from Naji Marshall, plus 2.4 rebounds and 2.8 assists.
-  * Per game, Morez Johnson Jr. provides the Mavericks 7.4 points, 5.4 boards and 1.6 assists, plus 0.7 steals and 0.4 blocks.
+  * Cooper Flagg is averaging 28.0 points, 7.0 rebounds and 8.2 assists for the Mavericks.
+  * Daniel Gafford averages 10.3 points, 6.3 rebounds and 2.1 assists. He is also draining 67.2% of his shots from the floor (first in league).
+  * Zaccharie Risacher averages 9.7 points, 4.3 boards and 1.1 assists. He is draining 48.4% of his shots from the field and 29.6% from beyond the arc, with 1.0 triples per game.
+  * Naji Marshall averages 10.3 points, 2.4 boards and 2.8 assists. He is draining 45.9% of his shots from the floor and 31.0% from 3-point range, with 1.0 triples per contest.
+  * Morez Johnson Jr.'s numbers on the season are 7.4 points, 5.4 rebounds and 1.6 assists per contest. He is sinking 47.3% of his shots from the floor.
 
 
 For more NBA betting insights, check out [FanDuel Research's NBA home page](https://fanduel.com/research/nba).
@@ -896,7 +896,7 @@ Link
 ## More Articles You May Like
 [NBA](https://www.fanduel.com/research/nba)
 ## [NBA Props Today: 3 Best NBA Player Prop Bets for Friday, Jan. 1](https://www.fanduel.com/research/nba-props-today-friday-jan-1)
-7h
+8h
 NBA player prop bets for today. What are the best NBA props for Friday, Jan
 [](https://www.fanduel.com/research/nba-props-today-friday-jan-1)
 [NBA](https://www.fanduel.com/research/nba)
@@ -941,7 +941,7 @@ Link
   * **Coverage:** KJZZ, Jazz+, NBCS-BOS, and PCK-BOS
 
 
-The Boston Celtics (25-8) are 6.5-point favorites as they attempt to continue a five-game road winning streak when they take on the Utah Jazz (9-25) on Friday, January 1, 2027 at Delta Center. The matchup airs at 9:30 p.m. ET on KJZZ, Jazz+, NBCS-BOS, and PCK-BOS. The matchup has a point total of 223.5.
+The Boston Celtics (25-8) will look to continue a 14-game win streak when they visit the Utah Jazz (9-25) on Friday, January 1, 2027 at Delta Center as 8.5-point favorites. The contest airs at 9:30 p.m. ET on KJZZ, Jazz+, NBCS-BOS, and PCK-BOS. The matchup has an over/under of 223.5.
 ## Jazz vs. Celtics Odds & Spread
 All [NBA betting lines, odds and prop bets](https://sportsbook.fanduel.com/navigation/nba) are from FanDuel Sportsbook.  
  |  
@@ -952,28 +952,28 @@ _All NBA win probability predictions and picks are according to numberFire._
 **Prediction:** Celtics win (80.9%)
 ## Jazz vs. Celtics Betting Trends
   * The Celtics are 17-16-0 against the spread this season.
-  * Against the spread, the Jazz are 17-17-0 this season.
-  * Games involving the Celtics have hit the over 16 times out of 34 chances this season.
-  * Jazz games this year have gone over the point total 16 times in 34 opportunities (47.1%).
-  * Against the spread, Boston has played worse at home, covering seven times in 16 home games, and 10 times in 17 road games.
-  * At home, the Celtics go over the total 56.2% of the time (nine of 16 games). They've hit the over in 41.2% of games on the road (seven of 17 contests).
-  * Against the spread, Utah has had better results on the road (9-8-0) than at home (8-9-0).
-  * In 2026-27 a lower percentage of the Jazz's games have finished above the over/under at home (41.2%, seven of 17) compared to on the road (52.9%, nine of 17).
+  * The Jazz have 17 wins against the spread in 34 games this year.
+  * Celtics games have finished with a final combined score above the over/under 16 times out of 34 chances this season.
+  * Jazz games this season have gone over the point total 16 times in 34 opportunities (47.1%).
+  * Against the spread, Boston has played worse when playing at home, covering seven times in 16 home games, and 10 times in 17 road games.
+  * In terms of over/unders, the Celtics hit the over more consistently in home games, as they've gone over the total nine times in 16 opportunities this season (56.2%). In away games, they have hit the over seven times in 17 opportunities (41.2%).
+  * Utah's winning percentage against the spread at home is .471 (8-9-0). On the road, it is .529 (9-8-0).
+  * In terms of the over/under, Jazz games have gone over seven of 17 times at home (41.2%), and nine of 17 on the road (52.9%).
 
 
 ## Celtics Leaders
-  * Jayson Tatum averages 27.4 points, 6.9 rebounds and 7 assists, shooting 43.1% from the floor and 35.1% from downtown, with 3.1 made treys per game (ninth in NBA).
-  * Paul George's numbers on the season are 18.8 points, 4.9 boards and 3.7 assists per contest, shooting 44.6% from the floor and 40.1% from downtown, with an average of 3.1 made treys (ninth in NBA).
-  * Derrick White averages 13.5 points, 3.5 boards and 5.1 assists, shooting 41.4% from the floor and 33.2% from downtown, with 2 made 3-pointers per contest.
-  * Neemias Queta is averaging 11.3 points, 2.1 assists and 7.6 boards.
-  * Payton Pritchard's numbers on the season are 14.7 points, 2.9 boards and 4.2 assists per contest, shooting 43.5% from the floor and 36.6% from downtown, with an average of 2.5 made treys.
+  * Jayson Tatum is averaging 27.4 points, 6.9 boards and 7.0 assists. Defensively, he averages 1.1 steals and 0.7 blocked shots.
+  * Paul George is averaging 18.8 points, 3.7 assists and 4.9 rebounds.
+  * Derrick White is averaging 13.5 points, 5.1 assists and 3.5 boards.
+  * Neemias Queta's numbers on the season are 11.3 points, 7.6 boards and 2.1 assists per game, shooting 61.0% from the floor (fifth in NBA).
+  * Payton Pritchard's numbers on the season are 14.7 points, 2.9 rebounds and 4.2 assists per game, shooting 43.5% from the floor and 36.6% from downtown, with an average of 2.5 made treys.
 
 
 ## Jazz Leaders
-  * Per game, Keyonte George provides the Jazz 20.2 points, 3.7 rebounds and 7.4 assists. He also averages 1 steal and 0.2 blocks.
-  * Per game, Brice Sensabaugh gives the Jazz 11.7 points, 3.7 boards and 1.6 assists. He also averages 0.6 steals and 0.3 blocks.
-  * Lauri Markkanen averages 18.8 points, 6.2 boards and 1.8 assists. He is making 41.9% of his shots from the floor and 39.5% from beyond the arc, with 3.7 treys per contest.
-  * Per game, Svi Mykhailiuk gives the Jazz 7.4 points, 2.2 boards and 1.7 assists, plus 0.5 steals and 0.1 blocks.
+  * Keyonte George is averaging 20.2 points, 3.7 boards and 7.4 assists for the Jazz.
+  * The Jazz are getting 11.7 points, 3.7 boards and 1.6 assists per game from Brice Sensabaugh.
+  * Lauri Markkanen's numbers on the season are 18.8 points, 6.2 rebounds and 1.8 assists per contest. He is draining 41.9% of his shots from the field and 39.5% from 3-point range, with an average of 3.7 treys.
+  * Svi Mykhailiuk's numbers on the season are 7.4 points, 2.2 rebounds and 1.7 assists per game. He is making 41.5% of his shots from the floor and 41.7% from beyond the arc, with an average of 1.8 triples.
   * The Jazz are getting 6.6 points, 5.6 rebounds and 0.9 assists per game from Mo Bamba.
 
 
@@ -984,7 +984,7 @@ Link
 ## More Articles You May Like
 [NBA](https://www.fanduel.com/research/nba)
 ## [NBA Props Today: 3 Best NBA Player Prop Bets for Friday, Jan. 1](https://www.fanduel.com/research/nba-props-today-friday-jan-1)
-7h
+8h
 NBA player prop bets for today. What are the best NBA props for Friday, Jan
 [](https://www.fanduel.com/research/nba-props-today-friday-jan-1)
 [NBA](https://www.fanduel.com/research/nba)
@@ -1029,7 +1029,7 @@ Link
   * **Coverage:** WCGV, Bucks+, NBCS-PH, and PCK-PHI
 
 
-The Milwaukee Bucks (5-30) are heavy underdogs (+13.5) as they attempt to end a four-game home losing streak when they square off against the Philadelphia 76ers (22-12) on Friday, January 1, 2027 at Fiserv Forum. The matchup airs at 8 p.m. ET on WCGV, Bucks+, NBCS-PH, and PCK-PHI. The matchup's over/under is set at 229.5.
+The Milwaukee Bucks (5-30) are heavy underdogs (by 12.5 points) to stop a four-game home losing streak when they host the Philadelphia 76ers (22-12) on Friday, January 1, 2027 at 8 p.m. ET. The over/under is 229.5 for the matchup.
 ## Bucks vs. 76ers Odds & Spread
 All [NBA betting lines, odds and prop bets](https://sportsbook.fanduel.com/navigation/nba) are from FanDuel Sportsbook.  
  |  
@@ -1039,30 +1039,30 @@ All [NBA betting lines, odds and prop bets](https://sportsbook.fanduel.com/navig
 _All NBA win probability predictions and picks are according to numberFire._  
 **Prediction:** 76ers win (78.1%)
 ## Bucks vs. 76ers Betting Trends
-  * The 76ers have covered the spread in a game 15 times this season (15-19-0).
-  * In the Bucks' 35 games this year, they have 17 wins against the spread.
-  * This season, 76ers games have hit the over 16 times out of 35 chances.
-  * Bucks games this season have hit the over on 18 of 35 set point totals (51.4%).
-  * Philadelphia has covered the spread in a lower percentage of its home games than road games. It has covered seven times in 17 games when playing at home, and it has covered eight times in 17 games on the road.
-  * The 76ers have gone over the total less consistently when playing at home, hitting the over in seven of 17 home matchups (41.2%). In away games, they have hit the over in nine of 17 games (52.9%).
-  * This year, Milwaukee is 9-8-0 at home against the spread (.529 winning percentage). On the road, it is 8-10-0 ATS (.444).
-  * Looking at the over/under, Bucks games have gone over more often at home (nine of 17, 52.9%) than away (nine of 18, 50%).
+  * The 76ers have compiled a 15-19-0 record against the spread this season.
+  * The Bucks are 17-18-0 against the spread this season.
+  * 76ers games have gone over the total 16 times out of 35 chances this season.
+  * The Bucks have hit the over 51.4% of the time this year (18 of 35 games with a set point total).
+  * Philadelphia has done a better job covering the spread in road games (8-9-0) than it has at home (7-10-0).
+  * At home, the 76ers eclipse the total 41.2% of the time (seven of 17 games). They hit the over more often on the road, topping the total in 52.9% of games (nine of 17).
+  * Milwaukee has been better against the spread at home (9-8-0) than away (8-10-0) this season.
+  * In terms of the over/under, Bucks games have gone over more frequently at home (nine of 17, 52.9%) than on the road (nine of 18, 50%).
 
 
 ## 76ers Leaders
-  * Tyrese Maxey's numbers on the season are 24.8 points, 3.4 boards and 5.3 assists per contest, shooting 47% from the floor and 31.7% from downtown, with an average of 2.2 made treys.
-  * VJ Edgecombe's numbers on the season are 13.3 points, 5.5 rebounds and 4.4 assists per contest, shooting 44.9% from the floor and 34.4% from beyond the arc, with an average of 1.6 made treys.
-  * LeBron James averages 18 points, 6.8 rebounds and 6.7 assists.
-  * Joel Embiid is averaging 19.8 points, 4.2 assists and 9 boards.
-  * Jaylen Brown averages 20.6 points, 5.6 boards and 3.3 assists, shooting 47.6% from the field and 34.3% from downtown, with 1.5 made 3-pointers per contest.
+  * Tyrese Maxey averages 24.8 points, 3.4 rebounds and 5.3 assists, shooting 47.0% from the field and 31.7% from downtown, with 2.2 made treys per contest.
+  * VJ Edgecombe's numbers on the season are 13.3 points, 5.5 boards and 4.4 assists per game, shooting 44.9% from the floor and 34.4% from downtown, with an average of 1.6 made 3-pointers.
+  * LeBron James averages 18.0 points, 6.8 boards and 6.7 assists, shooting 51.7% from the floor and 42.3% from beyond the arc, with 1.9 made treys per game.
+  * Joel Embiid's numbers on the season are 19.8 points, 9.0 boards and 4.2 assists per contest, shooting 40.9% from the floor.
+  * Jaylen Brown is averaging 20.6 points, 3.3 assists and 5.6 boards.
 
 
 ## Bucks Leaders
-  * Kel'el Ware averages 12.4 points for the Bucks, plus 8.4 rebounds and 1.5 assists.
-  * Tyler Herro averages 20.4 points, 4.2 rebounds and 4.6 assists. He is also sinking 43.5% of his shots from the field and 39.5% from beyond the arc, with 2.9 treys per contest.
-  * Per game, Brayden Burries provides the Bucks 13.2 points, 5.4 rebounds and 2.9 assists, plus 1.2 steals and 0.2 blocks.
-  * Ryan Rollins' numbers on the season are 12.7 points, 4.2 rebounds and 4.4 assists per game. He is draining 41.6% of his shots from the field and 35% from 3-point range, with an average of 1.8 triples.
-  * Kyle Kuzma averages 13.1 points, 5 rebounds and 2.5 assists. He is sinking 45.2% of his shots from the floor and 33.3% from 3-point range, with 1.7 triples per contest.
+  * Per game, Kel'el Ware provides the Bucks 12.4 points, 8.4 rebounds and 1.5 assists. He also averages 0.8 steals and 1.2 blocks.
+  * Per game, Tyler Herro gives the Bucks 20.4 points, 4.2 boards and 4.6 assists. He also averages 0.8 steals and 0.2 blocks.
+  * Per game, Brayden Burries gives the Bucks 13.2 points, 5.4 boards and 2.9 assists, plus 1.2 steals and 0.2 blocks.
+  * The Bucks get 12.7 points per game from Ryan Rollins, plus 4.2 boards and 4.4 assists.
+  * The Bucks are getting 13.1 points, 5.0 rebounds and 2.5 assists per game from Kyle Kuzma.
 
 
 For more NBA betting insights, check out [FanDuel Research's NBA home page](https://fanduel.com/research/nba).
@@ -1072,7 +1072,7 @@ Link
 ## More Articles You May Like
 [NBA](https://www.fanduel.com/research/nba)
 ## [NBA Props Today: 3 Best NBA Player Prop Bets for Friday, Jan. 1](https://www.fanduel.com/research/nba-props-today-friday-jan-1)
-7h
+8h
 NBA player prop bets for today. What are the best NBA props for Friday, Jan
 [](https://www.fanduel.com/research/nba-props-today-friday-jan-1)
 [NBA](https://www.fanduel.com/research/nba)
@@ -1117,7 +1117,7 @@ Link
   * **Coverage:** TSN, TSN+, and ClipperVision
 
 
-The Los Angeles Clippers (6-27) will look to break a four-game losing streak when they visit the Toronto Raptors (14-19) on Friday, January 1, 2027 at Scotiabank Arena as 9.5-point underdogs. The contest airs at 7:30 p.m. ET on TSN, TSN+, and ClipperVision. The matchup has an over/under of 218.5 points.
+The Los Angeles Clippers (6-27) visit the Toronto Raptors (14-19) after losing six road games in a row. The Raptors are favored by 9.5 points in the matchup, which tips at 7:30 p.m. ET on Friday, January 1, 2027. The matchup's over/under is set at 218.5.
 ## Raptors vs. Clippers Odds & Spread
 All [NBA betting lines, odds and prop bets](https://sportsbook.fanduel.com/navigation/nba) are from FanDuel Sportsbook.  
  |  
@@ -1127,30 +1127,30 @@ All [NBA betting lines, odds and prop bets](https://sportsbook.fanduel.com/navig
 _All NBA win probability predictions and picks are according to numberFire._  
 **Prediction:** Raptors win (79.7%)
 ## Raptors vs. Clippers Betting Trends
-  * The Raptors have covered the spread 17 times over 33 games with a set spread.
-  * Against the spread, the Clippers are 17-16-0 this season.
+  * The Raptors are 17-16-0 against the spread this season.
+  * Against the spread, the Clippers are 17-16-0 this year.
   * This season, Raptors games have hit the over 16 times.
-  * Clippers games this year have eclipsed the over/under 16 times in 33 opportunities (48.5%).
-  * Against the spread, Toronto has performed better when playing at home, covering 10 times in 17 home games, and seven times in 16 road games.
-  * The Raptors have eclipsed the total less consistently at home, hitting the over in seven of 17 home matchups (41.2%). In away games, they have hit the over in nine of 16 games (56.2%).
-  * This year, Los Angeles is 8-8-0 at home against the spread (.500 winning percentage). On the road, it is 9-8-0 ATS (.529).
-  * Clippers games have finished above the over/under 56.2% of the time at home (nine of 16), and 41.2% of the time away (seven of 17).
+  * Clippers games this season have gone over the total in 16 of 33 opportunities (48.5%).
+  * Toronto owns a better record against the spread when playing at home (10-7-0) than it does on the road (7-9-0).
+  * The Raptors have exceeded the over/under in a lower percentage of home games (41.2%) than games on the road (56.2%).
+  * This year, Los Angeles is 8-8-0 at home against the spread (.500 winning percentage). Away, it is 9-8-0 ATS (.529).
+  * Clippers games have gone above the over/under 56.2% of the time at home (nine of 16), and 41.2% of the time on the road (seven of 17).
 
 
 ## Raptors Leaders
-  * Immanuel Quickley is averaging 18 points, 7.1 assists and 3.8 boards.
-  * RJ Barrett averages 20.6 points, 5.9 rebounds and 4.3 assists, shooting 46.8% from the floor and 27.4% from downtown, with 1.4 made 3-pointers per game.
-  * Collin Murray-Boyles is averaging 11.7 points, 6 boards and 2.2 assists. Defensively, he averages 1.8 steals (sixth in NBA) and 1.3 blocked shots (ninth in league).
-  * Jakob Poeltl is averaging 11 points, 1.8 assists and 7.4 rebounds.
-  * Ja'Kobe Walter is averaging 10.8 points, 3.6 boards and 2 assists. Defensively, he averages 1.1 steals and 0.2 blocked shots.
+  * Immanuel Quickley is averaging 18.0 points, 7.1 assists and 3.8 rebounds.
+  * RJ Barrett averages 20.6 points, 5.9 rebounds and 4.3 assists.
+  * Collin Murray-Boyles' numbers on the season are 11.7 points, 6.0 boards and 2.2 assists per game, shooting 49.1% from the floor.
+  * Jakob Poeltl is averaging 11.0 points, 7.4 boards and 1.8 assists. Defensively, he averages 1.0 steal and 0.9 blocked shots.
+  * Ja'Kobe Walter is averaging 10.8 points, 3.6 rebounds and 2.0 assists. Defensively, he averages 1.1 steals and 0.2 blocked shots.
 
 
 ## Clippers Leaders
-  * Darius Garland is averaging 19 points, 2 rebounds and 6.7 assists for the Clippers.
-  * Brook Lopez averages 13 points, 5 boards and 1.6 assists. He is also draining 50% of his shots from the field and 42.1% from 3-point range, with 1.8 treys per game.
-  * Per game, Aaron Gordon gets the Clippers 10.8 points, 5.3 rebounds and 2.6 assists, plus 0.7 steals and 0.4 blocks.
-  * Keaton Wagler averages 11.8 points, 3.4 rebounds and 2.5 assists. He is making 34.3% of his shots from the floor and 31.9% from beyond the arc, with 1.4 treys per contest.
-  * Max Strus averages 8.7 points, 4.5 boards and 2.7 assists. He is draining 37.4% of his shots from the field and 36.4% from beyond the arc, with 2.1 treys per contest.
+  * Darius Garland's numbers on the season are 19.0 points, 2.0 rebounds and 6.7 assists per game. He is also draining 47.1% of his shots from the field and 37.1% from beyond the arc, with an average of 2.3 triples.
+  * Brook Lopez's numbers on the season are 13.0 points, 5.0 boards and 1.6 assists per contest. He is draining 50.0% of his shots from the floor and 42.1% from beyond the arc, with an average of 1.8 treys.
+  * Per game, Aaron Gordon provides the Clippers 10.8 points, 5.3 rebounds and 2.6 assists, plus 0.7 steals and 0.4 blocks.
+  * Keaton Wagler averages 11.8 points, 3.4 rebounds and 2.5 assists. He is sinking 34.3% of his shots from the field and 31.9% from beyond the arc, with 1.4 treys per game.
+  * The Clippers are receiving 8.7 points, 4.5 rebounds and 2.7 assists per game from Max Strus.
 
 
 For more NBA betting insights, check out [FanDuel Research's NBA home page](https://fanduel.com/research/nba).
@@ -1160,7 +1160,7 @@ Link
 ## More Articles You May Like
 [NBA](https://www.fanduel.com/research/nba)
 ## [NBA Props Today: 3 Best NBA Player Prop Bets for Friday, Jan. 1](https://www.fanduel.com/research/nba-props-today-friday-jan-1)
-7h
+8h
 NBA player prop bets for today. What are the best NBA props for Friday, Jan
 [](https://www.fanduel.com/research/nba-props-today-friday-jan-1)
 [NBA](https://www.fanduel.com/research/nba)
@@ -1248,7 +1248,7 @@ Link
 ## More Articles You May Like
 [NBA](https://www.fanduel.com/research/nba)
 ## [NBA Props Today: 3 Best NBA Player Prop Bets for Friday, Jan. 1](https://www.fanduel.com/research/nba-props-today-friday-jan-1)
-7h
+8h
 NBA player prop bets for today. What are the best NBA props for Friday, Jan
 [](https://www.fanduel.com/research/nba-props-today-friday-jan-1)
 [NBA](https://www.fanduel.com/research/nba)
