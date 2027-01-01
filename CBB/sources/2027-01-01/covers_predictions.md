@@ -1,4 +1,4 @@
-<!-- source: https://www.covers.com/picks/ncaab | fetched: 2027-01-01 11:17 ET -->
+<!-- source: https://www.covers.com/picks/ncaab | fetched: 2027-01-01 17:03 ET -->
 
 Filters 
 Reset
@@ -37,229 +37,13 @@ New
 Click odds to add to your betslip
 Computer PicksTrends
 Predicted Score
-[ ![SPC logo](https://img.covers.com/covers/data/svg_logos/ncaab/spc.svg) SPC ](https://www.covers.com/sport/basketball/ncaab/teams/main/saint-peter-s-peacocks)
-64.30  @ 69.11 
-[ QUIN  ![QUIN logo](https://img.covers.com/covers/data/svg_logos/ncaab/quin.svg) ](https://www.covers.com/sport/basketball/ncaab/teams/main/quinnipiac-bobcats)  
-| Team  | Predicted Score  | Spread  | Total  | ML  |  
-| --- | --- | --- | --- | --- |  
-|  [ ![SPC logo](https://img.covers.com/covers/data/svg_logos/ncaab/spc.svg) SPC ](https://www.covers.com/sport/basketball/ncaab/teams/main/saint-peter-s-peacocks)  | 64.30  |  +3.5 -109 ![BetRivers sportsbook logo](https://img.covers.com/betting/sportsbooks/836/betrivers_icon.svg)  |  o130.5 -110 ![BetMGM sportsbook logo](https://img.covers.com/betting/sportsbooks/833/betmgm_icon.svg)  |  +150 ![Hard Rock Bet sportsbook logo](https://img.covers.com/betting/sportsbooks/696/hardrockbet_icon.svg)  |  
-|  [ ![QUIN logo](https://img.covers.com/covers/data/svg_logos/ncaab/quin.svg) QUIN ](https://www.covers.com/sport/basketball/ncaab/teams/main/quinnipiac-bobcats)  | 69.11  |  -3.5 -110 ![BetMGM sportsbook logo](https://img.covers.com/betting/sportsbooks/833/betmgm_icon.svg)  |  u131.5 -109 ![BetRivers sportsbook logo](https://img.covers.com/betting/sportsbooks/836/betrivers_icon.svg)  |  -160 ![FanDuel sportsbook logo](https://img.covers.com/betting/sportsbooks/818/fanduel_icon.svg)  |  
-![](https://img.covers.com/covers/data/svg_logos/ncaab/spc.svg) Saint Peter's![](https://img.covers.com/covers/data/svg_logos/ncaab/quin.svg) Quinnipiac
-![](https://img.covers.com/covers/data/svg_logos/ncaab/spc.svg) Saint Peter's 
-  * Under is 7-0 in Peacocks last 7 road games.
-  * Under is 5-0 in Peacocks last 5 vs. a team with a losing straight up record.
-  * Under is 4-0 in Peacocks last 4 games as a favorite.
-  * Under is 4-0 in Peacocks last 4 road games vs. a team with a winning home record.
-
-
-![](https://img.covers.com/covers/data/svg_logos/ncaab/quin.svg) Quinnipiac 
-  * Over is 8-0 in Bobcats last 8 home games vs. a team with a losing road record.
-  * Over is 7-0 in Bobcats last 7 home games vs. a team with a road winning % of less than .400.
-  * Under is 4-0 in Bobcats last 4 vs. a team with a losing straight up record.
-  * Over is 4-0 in Bobcats last 4 home games following three or more consecutive road games.
-
-
-Computer PicksTrends
-Predicted Score
-[ ![CAN logo](https://img.covers.com/covers/data/svg_logos/ncaab/can.svg) CAN ](https://www.covers.com/sport/basketball/ncaab/teams/main/canisius-golden-griffins)
-60.29  @ 71.57 
-[ MRST  ![MRST logo](https://img.covers.com/covers/data/svg_logos/ncaab/mrst.svg) ](https://www.covers.com/sport/basketball/ncaab/teams/main/marist-red-foxes)  
-| Team  | Predicted Score  | Spread  | Total  | ML  |  
-| --- | --- | --- | --- | --- |  
-|  [ ![CAN logo](https://img.covers.com/covers/data/svg_logos/ncaab/can.svg) CAN ](https://www.covers.com/sport/basketball/ncaab/teams/main/canisius-golden-griffins)  | 60.29  |  +14.5 -140 ![Caesars Odds sportsbook logo](https://img.covers.com/betting/sportsbooks/20/caesars_icon.svg)  |  o130.5 -115 ![FanDuel sportsbook logo](https://img.covers.com/betting/sportsbooks/818/fanduel_icon.svg)  |  +700 ![BetRivers sportsbook logo](https://img.covers.com/betting/sportsbooks/836/betrivers_icon.svg)  |  
-|  [ ![MRST logo](https://img.covers.com/covers/data/svg_logos/ncaab/mrst.svg) MRST ](https://www.covers.com/sport/basketball/ncaab/teams/main/marist-red-foxes)  | 71.57  |  -14.5 +110 ![Caesars Odds sportsbook logo](https://img.covers.com/betting/sportsbooks/20/caesars_icon.svg)  |  u131.5 -110 ![BetRivers sportsbook logo](https://img.covers.com/betting/sportsbooks/836/betrivers_icon.svg)  |  -930 ![DraftKings sportsbook logo](https://img.covers.com/betting/sportsbooks/811/draft_kings_icon.svg)  |  
-![](https://img.covers.com/covers/data/svg_logos/ncaab/can.svg) Canisius![](https://img.covers.com/covers/data/svg_logos/ncaab/mrst.svg) Marist
-![](https://img.covers.com/covers/data/svg_logos/ncaab/can.svg) Canisius 
-  * Over is 8-0 in Golden Griffins last 8 vs. a team with a losing straight up record.
-  * Under is 13-3 in Golden Griffins last 16 road games.
-  * Under is 4-1 in Golden Griffins last 5 games as a favorite.
-  * Under is 13-3 in Golden Griffins last 16 games as a road underdog.
-
-
-![](https://img.covers.com/covers/data/svg_logos/ncaab/mrst.svg) Marist 
-  * Red Foxes are 8-0 ATS in their last 8 games vs. a team with a winning % below .400.
-  * Under is 5-1 in Red Foxes last 6 home games.
-  * Under is 5-1 in Red Foxes last 6 games as a home favorite.
-  * Under is 4-1 in Red Foxes last 5 games as an underdog.
-
-
-Computer PicksTrends
-Predicted Score
-[ ![MW logo](https://img.covers.com/covers/data/svg_logos/ncaab/mw.svg) MW ](https://www.covers.com/sport/basketball/ncaab/teams/main/merrimack-warriors)
-69.84  @ 66.30 
-[ MAN  ![MAN logo](https://img.covers.com/covers/data/svg_logos/ncaab/man.svg) ](https://www.covers.com/sport/basketball/ncaab/teams/main/manhattan-jaspers)  
-| Team  | Predicted Score  | Spread  | Total  | ML  |  
-| --- | --- | --- | --- | --- |  
-|  [ ![MW logo](https://img.covers.com/covers/data/svg_logos/ncaab/mw.svg) MW ](https://www.covers.com/sport/basketball/ncaab/teams/main/merrimack-warriors)  | 69.84  |  -3.5 -115 ![BetMGM sportsbook logo](https://img.covers.com/betting/sportsbooks/833/betmgm_icon.svg)  |  o133.5 -105 ![theScore Bet sportsbook logo](https://img.covers.com/betting/sportsbooks/44/thescorebet_icon.svg)  |  -172 ![FanDuel sportsbook logo](https://img.covers.com/betting/sportsbooks/818/fanduel_icon.svg)  |  
-|  [ ![MAN logo](https://img.covers.com/covers/data/svg_logos/ncaab/man.svg) MAN ](https://www.covers.com/sport/basketball/ncaab/teams/main/manhattan-jaspers)  | 66.30  |  +3.5 +100 ![Fanatics Sportsbook sportsbook logo](https://img.covers.com/betting/sportsbooks/142/fanatics_icon.svg)  |  u134.0 -110 ![Caesars Odds sportsbook logo](https://img.covers.com/betting/sportsbooks/20/caesars_icon.svg)  |  +155 ![BetRivers sportsbook logo](https://img.covers.com/betting/sportsbooks/836/betrivers_icon.svg)  |  
-![](https://img.covers.com/covers/data/svg_logos/ncaab/mw.svg) Merrimack![](https://img.covers.com/covers/data/svg_logos/ncaab/man.svg) Manhattan
-![](https://img.covers.com/covers/data/svg_logos/ncaab/mw.svg) Merrimack 
-  * Under is 8-0 in Warriors last 8 overall.
-  * Under is 6-1 in Warriors last 7 road games.
-  * Warriors are 7-1 ATS in their last 8 games vs. a team with a losing straight up record.
-  * Warriors are 5-1 ATS in their last 6 games as an underdog.
-
-
-![](https://img.covers.com/covers/data/svg_logos/ncaab/man.svg) Manhattan 
-  * Under is 8-1 in Jaspers last 9 overall.
-  * Under is 7-1 in Jaspers last 8 games as an underdog.
-  * Under is 4-1 in Jaspers last 5 games as a favorite.
-  * Jaspers are 0-5 ATS in their last 5 home games.
-
-
-Computer PicksTrends
-Predicted Score
-[ ![NIAG logo](https://img.covers.com/covers/data/svg_logos/ncaab/niag.svg) NIAG ](https://www.covers.com/sport/basketball/ncaab/teams/main/niagara-purple-eagles)
-74.69  @ 79.60 
-[ SHU  ![SHU logo](https://img.covers.com/covers/data/svg_logos/ncaab/shu.svg) ](https://www.covers.com/sport/basketball/ncaab/teams/main/sacred-heart-pioneers)  
-| Team  | Predicted Score  | Spread  | Total  | ML  |  
-| --- | --- | --- | --- | --- |  
-|  [ ![NIAG logo](https://img.covers.com/covers/data/svg_logos/ncaab/niag.svg) NIAG ](https://www.covers.com/sport/basketball/ncaab/teams/main/niagara-purple-eagles)  | 74.69  |  +5.5 -105 ![theScore Bet sportsbook logo](https://img.covers.com/betting/sportsbooks/44/thescorebet_icon.svg)  |  o153.5 -110 ![Hard Rock Bet sportsbook logo](https://img.covers.com/betting/sportsbooks/696/hardrockbet_icon.svg)  |  +210 ![Hard Rock Bet sportsbook logo](https://img.covers.com/betting/sportsbooks/696/hardrockbet_icon.svg)  |  
-|  [ ![SHU logo](https://img.covers.com/covers/data/svg_logos/ncaab/shu.svg) SHU ](https://www.covers.com/sport/basketball/ncaab/teams/main/sacred-heart-pioneers)  | 79.60  |  -5.5 -110 ![BetMGM sportsbook logo](https://img.covers.com/betting/sportsbooks/833/betmgm_icon.svg)  |  u154.5 -110 ![FanDuel sportsbook logo](https://img.covers.com/betting/sportsbooks/818/fanduel_icon.svg)  |  -223 ![DraftKings sportsbook logo](https://img.covers.com/betting/sportsbooks/811/draft_kings_icon.svg)  |  
-![](https://img.covers.com/covers/data/svg_logos/ncaab/niag.svg) Niagara![](https://img.covers.com/covers/data/svg_logos/ncaab/shu.svg) Sacred Heart
-![](https://img.covers.com/covers/data/svg_logos/ncaab/niag.svg) Niagara 
-  * Under is 4-0 in Purple Eagles last 4 games as a favorite.
-  * Purple Eagles are 6-2 ATS in their last 8 games as a road underdog.
-  * Under is 19-7 in Purple Eagles last 26 games as a road favorite.
-  * Purple Eagles are 1-6 ATS in their last 7 games vs. a team with a winning % above .600.
-
-
-![](https://img.covers.com/covers/data/svg_logos/ncaab/shu.svg) Sacred Heart 
-  * Over is 5-0 in Pioneers last 5 games vs. a team with a winning % below .400.
-  * Over is 4-0 in Pioneers last 4 games as a home underdog.
-  * Over is 4-1 in Pioneers last 5 home games vs. a team with a losing road record.
-  * Over is 4-1 in Pioneers last 5 home games vs. a team with a road winning % of less than .400.
-
-
-Computer PicksTrends
-Predicted Score
-[ ![WEBB logo](https://img.covers.com/covers/data/svg_logos/ncaab/webb.svg) WEBB ](https://www.covers.com/sport/basketball/ncaab/teams/main/gardner-webb-runnin-bulldogs)
-76.14  @ 81.25 
-[ WIN  ![WIN logo](https://img.covers.com/covers/data/svg_logos/ncaab/win.svg) ](https://www.covers.com/sport/basketball/ncaab/teams/main/winthrop-eagles)  
-| Team  | Predicted Score  | Spread  | Total  | ML  |  
-| --- | --- | --- | --- | --- |  
-|  [ ![WEBB logo](https://img.covers.com/covers/data/svg_logos/ncaab/webb.svg) WEBB ](https://www.covers.com/sport/basketball/ncaab/teams/main/gardner-webb-runnin-bulldogs)  | 76.14  |  +5.5 -105 ![Hard Rock Bet sportsbook logo](https://img.covers.com/betting/sportsbooks/696/hardrockbet_icon.svg)  |  o156.5 -110 ![Hard Rock Bet sportsbook logo](https://img.covers.com/betting/sportsbooks/696/hardrockbet_icon.svg)  |  +220 ![Hard Rock Bet sportsbook logo](https://img.covers.com/betting/sportsbooks/696/hardrockbet_icon.svg)  |  
-|  [ ![WIN logo](https://img.covers.com/covers/data/svg_logos/ncaab/win.svg) WIN ](https://www.covers.com/sport/basketball/ncaab/teams/main/winthrop-eagles)  | 81.25  |  -5.5 -110 ![bet365 sportsbook logo](https://img.covers.com/betting/sportsbooks/2/bet365_icon.svg)  |  u157.5 -115 ![bet365 sportsbook logo](https://img.covers.com/betting/sportsbooks/2/bet365_icon.svg)  |  -230 ![FanDuel sportsbook logo](https://img.covers.com/betting/sportsbooks/818/fanduel_icon.svg)  |  
-![](https://img.covers.com/covers/data/svg_logos/ncaab/webb.svg) Gardner-Webb![](https://img.covers.com/covers/data/svg_logos/ncaab/win.svg) Winthrop
-![](https://img.covers.com/covers/data/svg_logos/ncaab/webb.svg) Gardner-Webb 
-  * Runnin' Bulldogs are 4-0 ATS in their last 4 games vs. a team with a losing straight up record.
-  * Over is 7-1 in Runnin' Bulldogs last 8 road games vs. a team with a losing home record.
-  * Over is 6-1 in Runnin' Bulldogs last 7 road games vs. a team with a home winning % of less than .400.
-  * Under is 9-1-1 in Runnin' Bulldogs last 11 road games.
-
-
-![](https://img.covers.com/covers/data/svg_logos/ncaab/win.svg) Winthrop 
-  * Over is 4-0 in Eagles last 4 vs. a team with a losing straight up record.
-  * Over is 6-1 in Eagles last 7 games as an underdog.
-  * Over is 4-1 in Eagles last 5 games vs. a team with a winning % below .400.
-  * Eagles are 0-4 ATS in their last 4 home games.
-
-
-Computer PicksTrends
-Predicted Score
-[ ![UNCA logo](https://img.covers.com/covers/data/svg_logos/ncaab/unca.svg) UNCA ](https://www.covers.com/sport/basketball/ncaab/teams/main/unc-asheville-bulldogs)
-71.62  @ 71.11 
-[ SCUS  ![SCUS logo](https://img.covers.com/covers/data/svg_logos/ncaab/scus.svg) ](https://www.covers.com/sport/basketball/ncaab/teams/main/usc-upstate-spartans)  
-| Team  | Predicted Score  | Spread  | Total  | ML  |  
-| --- | --- | --- | --- | --- |  
-|  [ ![UNCA logo](https://img.covers.com/covers/data/svg_logos/ncaab/unca.svg) UNCA ](https://www.covers.com/sport/basketball/ncaab/teams/main/unc-asheville-bulldogs)  | 71.62  |  +1.5 -120 ![bet365 sportsbook logo](https://img.covers.com/betting/sportsbooks/2/bet365_icon.svg)  |  o143.5 -115 ![bet365 sportsbook logo](https://img.covers.com/betting/sportsbooks/2/bet365_icon.svg)  |  -105 ![Fanatics Sportsbook sportsbook logo](https://img.covers.com/betting/sportsbooks/142/fanatics_icon.svg)  |  
-|  [ ![SCUS logo](https://img.covers.com/covers/data/svg_logos/ncaab/scus.svg) SCUS ](https://www.covers.com/sport/basketball/ncaab/teams/main/usc-upstate-spartans)  | 71.11  |  -1.5 +100 ![bet365 sportsbook logo](https://img.covers.com/betting/sportsbooks/2/bet365_icon.svg)  |  u144.5 -110 ![theScore Bet sportsbook logo](https://img.covers.com/betting/sportsbooks/44/thescorebet_icon.svg)  |  -102 ![BetMGM sportsbook logo](https://img.covers.com/betting/sportsbooks/833/betmgm_icon.svg)  |  
-![](https://img.covers.com/covers/data/svg_logos/ncaab/unca.svg) UNC Asheville![](https://img.covers.com/covers/data/svg_logos/ncaab/scus.svg) USC Upstate
-![](https://img.covers.com/covers/data/svg_logos/ncaab/unca.svg) UNC Asheville 
-  * Over is 5-0 in Bulldogs last 5 road games vs. a team with a losing home record.
-  * Over is 4-0 in Bulldogs last 4 road games vs. a team with a home winning % of less than .400.
-  * Over is 5-1 in Bulldogs last 6 vs. a team with a losing straight up record.
-  * Under is 4-1 in Bulldogs last 5 games as a road underdog.
-
-
-![](https://img.covers.com/covers/data/svg_logos/ncaab/scus.svg) USC Upstate 
-  * Under is 4-0 in Spartans last 4 home games.
-  * Under is 5-1 in Spartans last 6 games vs. a team with a winning % below .400.
-  * Under is 5-1 in Spartans last 6 games as a favorite.
-  * Under is 4-1 in Spartans last 5 home games vs. a team with a losing road record.
-
-
-Computer PicksTrends
-Predicted Score
-[ ![IONA logo](https://img.covers.com/covers/data/svg_logos/ncaab/iona.svg) IONA ](https://www.covers.com/sport/basketball/ncaab/teams/main/iona-gaels)
-77.48  @ 85.00 
-[ SIE  ![SIE logo](https://img.covers.com/covers/data/svg_logos/ncaab/sie.svg) ](https://www.covers.com/sport/basketball/ncaab/teams/main/siena-saints)  
-| Team  | Predicted Score  | Spread  | Total  | ML  |  
-| --- | --- | --- | --- | --- |  
-|  [ ![IONA logo](https://img.covers.com/covers/data/svg_logos/ncaab/iona.svg) IONA ](https://www.covers.com/sport/basketball/ncaab/teams/main/iona-gaels)  | 77.48  |  +8.5 -110 ![BetMGM sportsbook logo](https://img.covers.com/betting/sportsbooks/833/betmgm_icon.svg)  |  o164.5 -113 ![bet365 sportsbook logo](https://img.covers.com/betting/sportsbooks/2/bet365_icon.svg)  |  +330 ![BetRivers sportsbook logo](https://img.covers.com/betting/sportsbooks/836/betrivers_icon.svg)  |  
-|  [ ![SIE logo](https://img.covers.com/covers/data/svg_logos/ncaab/sie.svg) SIE ](https://www.covers.com/sport/basketball/ncaab/teams/main/siena-saints)  | 85.00  |  -8.5 +100 ![theScore Bet sportsbook logo](https://img.covers.com/betting/sportsbooks/44/thescorebet_icon.svg)  |  u165.5 -110 ![Caesars Odds sportsbook logo](https://img.covers.com/betting/sportsbooks/20/caesars_icon.svg)  |  -350 ![BetMGM sportsbook logo](https://img.covers.com/betting/sportsbooks/833/betmgm_icon.svg)  |  
-![](https://img.covers.com/covers/data/svg_logos/ncaab/iona.svg) Iona![](https://img.covers.com/covers/data/svg_logos/ncaab/sie.svg) Siena
-![](https://img.covers.com/covers/data/svg_logos/ncaab/iona.svg) Iona 
-  * Under is 7-0 in Gaels last 7 games vs. a team with a winning % below .400.
-  * Under is 7-1 in Gaels last 8 vs. a team with a winning straight up record.
-  * Over is 23-6 in Gaels last 29 games as a road underdog.
-  * Over is 12-3 in Gaels last 15 road games vs. a team with a home winning % of greater than .600.
-
-
-![](https://img.covers.com/covers/data/svg_logos/ncaab/sie.svg) Siena 
-  * Saints are 4-0 ATS in their last 4 home games vs. a team with a losing road record.
-  * Saints are 7-1 ATS in their last 8 home games.
-  * Saints are 7-1 ATS in their last 8 home games vs. a team with a road winning % of less than .400.
-  * Under is 5-0 in Saints last 5 games vs. a team with a winning % above .600.
-
-
-Computer PicksTrends
-Predicted Score
-[ ![DRKE logo](https://img.covers.com/covers/data/svg_logos/ncaab/drke.svg) DRKE ](https://www.covers.com/sport/basketball/ncaab/teams/main/drake-bulldogs)
-69.81  @ 85.46 
-[ MURR  ![MURR logo](https://img.covers.com/covers/data/svg_logos/ncaab/murr.svg) ](https://www.covers.com/sport/basketball/ncaab/teams/main/murray-state-racers)  
-| Team  | Predicted Score  | Spread  | Total  | ML  |  
-| --- | --- | --- | --- | --- |  
-|  [ ![DRKE logo](https://img.covers.com/covers/data/svg_logos/ncaab/drke.svg) DRKE ](https://www.covers.com/sport/basketball/ncaab/teams/main/drake-bulldogs)  | 69.81  |  +16.5 -105 ![Fanatics Sportsbook sportsbook logo](https://img.covers.com/betting/sportsbooks/142/fanatics_icon.svg)  |  o154.5 -115 ![Hard Rock Bet sportsbook logo](https://img.covers.com/betting/sportsbooks/696/hardrockbet_icon.svg)  |  +1160 ![DraftKings sportsbook logo](https://img.covers.com/betting/sportsbooks/811/draft_kings_icon.svg)  |  
-|  [ ![MURR logo](https://img.covers.com/covers/data/svg_logos/ncaab/murr.svg) MURR ](https://www.covers.com/sport/basketball/ncaab/teams/main/murray-state-racers)  | 85.46  |  -16.5 -110 ![BetMGM sportsbook logo](https://img.covers.com/betting/sportsbooks/833/betmgm_icon.svg)  |  u155.5 -110 ![BetMGM sportsbook logo](https://img.covers.com/betting/sportsbooks/833/betmgm_icon.svg)  |  -1900 ![DraftKings sportsbook logo](https://img.covers.com/betting/sportsbooks/811/draft_kings_icon.svg)  |  
-![](https://img.covers.com/covers/data/svg_logos/ncaab/drke.svg) Drake![](https://img.covers.com/covers/data/svg_logos/ncaab/murr.svg) Murray St.
-![](https://img.covers.com/covers/data/svg_logos/ncaab/drke.svg) Drake 
-  * Under is 5-1 in Bulldogs last 6 overall.
-  * Under is 4-1 in Bulldogs last 5 road games.
-  * Under is 4-1 in Bulldogs last 5 road games vs. a team with a winning home record.
-  * Under is 4-1 in Bulldogs last 5 games as a favorite.
-
-
-![](https://img.covers.com/covers/data/svg_logos/ncaab/murr.svg) Murray St. 
-  * Over is 5-1 in Racers last 6 home games vs. a team with a losing road record.
-  * Over is 5-1 in Racers last 6 games as a home favorite.
-  * Over is 5-1 in Racers last 6 games as an underdog.
-  * Over is 6-2 in Racers last 8 home games.
-
-
-Computer PicksTrends
-Predicted Score
-[ ![PRE logo](https://img.covers.com/covers/data/svg_logos/ncaab/pre.svg) PRE ](https://www.covers.com/sport/basketball/ncaab/teams/main/presbyterian-blue-hose)
-70.83  @ 73.13 
-[ RAD  ![RAD logo](https://img.covers.com/covers/data/svg_logos/ncaab/rad.svg) ](https://www.covers.com/sport/basketball/ncaab/teams/main/radford-highlanders)  
-| Team  | Predicted Score  | Spread  | Total  | ML  |  
-| --- | --- | --- | --- | --- |  
-|  [ ![PRE logo](https://img.covers.com/covers/data/svg_logos/ncaab/pre.svg) PRE ](https://www.covers.com/sport/basketball/ncaab/teams/main/presbyterian-blue-hose)  | 70.83  |  +1.5 -105 ![Fanatics Sportsbook sportsbook logo](https://img.covers.com/betting/sportsbooks/142/fanatics_icon.svg)  |  o139.5 -110 ![bet365 sportsbook logo](https://img.covers.com/betting/sportsbooks/2/bet365_icon.svg)  |  +105 ![BetMGM sportsbook logo](https://img.covers.com/betting/sportsbooks/833/betmgm_icon.svg)  |  
-|  [ ![RAD logo](https://img.covers.com/covers/data/svg_logos/ncaab/rad.svg) RAD ](https://www.covers.com/sport/basketball/ncaab/teams/main/radford-highlanders)  | 73.13  |  -1.5 -110 ![bet365 sportsbook logo](https://img.covers.com/betting/sportsbooks/2/bet365_icon.svg)  |  u141.5 -110 ![Caesars Odds sportsbook logo](https://img.covers.com/betting/sportsbooks/20/caesars_icon.svg)  |  -120 ![bet365 sportsbook logo](https://img.covers.com/betting/sportsbooks/2/bet365_icon.svg)  |  
-![](https://img.covers.com/covers/data/svg_logos/ncaab/pre.svg) Presbyterian![](https://img.covers.com/covers/data/svg_logos/ncaab/rad.svg) Radford
-![](https://img.covers.com/covers/data/svg_logos/ncaab/pre.svg) Presbyterian 
-  * Over is 4-0 in Blue Hose last 4 overall.
-  * Blue Hose are 4-0 ATS in their last 4 games as a favorite.
-  * Over is 5-1 in Blue Hose last 6 games as a favorite.
-  * Over is 7-2 in Blue Hose last 9 road games.
-
-
-![](https://img.covers.com/covers/data/svg_logos/ncaab/rad.svg) Radford 
-  * Under is 6-0 in Highlanders last 6 games as an underdog.
-  * Over is 5-0 in Highlanders last 5 vs. a team with a losing straight up record.
-  * Under is 4-0 in Highlanders last 4 overall.
-  * Over is 5-1 in Highlanders last 6 games vs. a team with a winning % below .400.
-
-
-Computer PicksTrends
-Predicted Score
 [ ![UIC logo](https://img.covers.com/covers/data/svg_logos/ncaab/uic.svg) UIC ](https://www.covers.com/sport/basketball/ncaab/teams/main/uic-flames)
-69.86  @ 67.13 
+69.99  @ 67.13 
 [ BEL  ![BEL logo](https://img.covers.com/covers/data/svg_logos/ncaab/bel.svg) ](https://www.covers.com/sport/basketball/ncaab/teams/main/belmont-bruins)  
 | Team  | Predicted Score  | Spread  | Total  | ML  |  
 | --- | --- | --- | --- | --- |  
-|  [ ![UIC logo](https://img.covers.com/covers/data/svg_logos/ncaab/uic.svg) UIC ](https://www.covers.com/sport/basketball/ncaab/teams/main/uic-flames)  | 69.86  |  -1.5 -105 ![BetMGM sportsbook logo](https://img.covers.com/betting/sportsbooks/833/betmgm_icon.svg)  |  o134.5 -115 ![FanDuel sportsbook logo](https://img.covers.com/betting/sportsbooks/818/fanduel_icon.svg)  |  -118 ![FanDuel sportsbook logo](https://img.covers.com/betting/sportsbooks/818/fanduel_icon.svg)  |  
-|  [ ![BEL logo](https://img.covers.com/covers/data/svg_logos/ncaab/bel.svg) BEL ](https://www.covers.com/sport/basketball/ncaab/teams/main/belmont-bruins)  | 67.13  |  +1.5 -108 ![BetRivers sportsbook logo](https://img.covers.com/betting/sportsbooks/836/betrivers_icon.svg)  |  u135.5 -110 ![theScore Bet sportsbook logo](https://img.covers.com/betting/sportsbooks/44/thescorebet_icon.svg)  |  +107 ![BetRivers sportsbook logo](https://img.covers.com/betting/sportsbooks/836/betrivers_icon.svg)  |  
+|  [ ![UIC logo](https://img.covers.com/covers/data/svg_logos/ncaab/uic.svg) UIC ](https://www.covers.com/sport/basketball/ncaab/teams/main/uic-flames)  | 69.99  |  -1.5 -108 ![FanDuel sportsbook logo](https://img.covers.com/betting/sportsbooks/818/fanduel_icon.svg)  |  o133.5 -114 ![DraftKings sportsbook logo](https://img.covers.com/betting/sportsbooks/811/draft_kings_icon.svg)  |  -115 ![FanDuel sportsbook logo](https://img.covers.com/betting/sportsbooks/818/fanduel_icon.svg)  |  
+|  [ ![BEL logo](https://img.covers.com/covers/data/svg_logos/ncaab/bel.svg) BEL ](https://www.covers.com/sport/basketball/ncaab/teams/main/belmont-bruins)  | 67.13  |  +1.5 -108 ![BetRivers sportsbook logo](https://img.covers.com/betting/sportsbooks/836/betrivers_icon.svg)  |  u134.5 -110 ![Fanatics Sportsbook sportsbook logo](https://img.covers.com/betting/sportsbooks/142/fanatics_icon.svg)  |  +107 ![BetRivers sportsbook logo](https://img.covers.com/betting/sportsbooks/836/betrivers_icon.svg)  |  
 ![](https://img.covers.com/covers/data/svg_logos/ncaab/uic.svg) Illinois-Chicago![](https://img.covers.com/covers/data/svg_logos/ncaab/bel.svg) Belmont
 ![](https://img.covers.com/covers/data/svg_logos/ncaab/uic.svg) Illinois-Chicago 
   * Over is 5-1 in Flames last 6 games as a road favorite.
@@ -282,8 +66,8 @@ Predicted Score
 [ LONG  ![LONG logo](https://img.covers.com/covers/data/svg_logos/ncaab/long.svg) ](https://www.covers.com/sport/basketball/ncaab/teams/main/longwood-lancers)  
 | Team  | Predicted Score  | Spread  | Total  | ML  |  
 | --- | --- | --- | --- | --- |  
-|  [ ![CHSO logo](https://img.covers.com/covers/data/svg_logos/ncaab/chso.svg) CHSO ](https://www.covers.com/sport/basketball/ncaab/teams/main/charleston-southern-buccaneers)  | 78.78  |  +5.5 -135 ![Caesars Odds sportsbook logo](https://img.covers.com/betting/sportsbooks/20/caesars_icon.svg)  |  o161.5 -110 ![bet365 sportsbook logo](https://img.covers.com/betting/sportsbooks/2/bet365_icon.svg)  |  +160 ![BetRivers sportsbook logo](https://img.covers.com/betting/sportsbooks/836/betrivers_icon.svg)  |  
-|  [ ![LONG logo](https://img.covers.com/covers/data/svg_logos/ncaab/long.svg) LONG ](https://www.covers.com/sport/basketball/ncaab/teams/main/longwood-lancers)  | 81.13  |  -5.5 +105 ![Caesars Odds sportsbook logo](https://img.covers.com/betting/sportsbooks/20/caesars_icon.svg)  |  u162.5 -110 ![Caesars Odds sportsbook logo](https://img.covers.com/betting/sportsbooks/20/caesars_icon.svg)  |  -176 ![DraftKings sportsbook logo](https://img.covers.com/betting/sportsbooks/811/draft_kings_icon.svg)  |  
+|  [ ![CHSO logo](https://img.covers.com/covers/data/svg_logos/ncaab/chso.svg) CHSO ](https://www.covers.com/sport/basketball/ncaab/teams/main/charleston-southern-buccaneers)  | 78.78  |  +4.5 -110 ![bet365 sportsbook logo](https://img.covers.com/betting/sportsbooks/2/bet365_icon.svg)  |  o162.0 -110 ![Caesars Odds sportsbook logo](https://img.covers.com/betting/sportsbooks/20/caesars_icon.svg)  |  +165 ![BetMGM sportsbook logo](https://img.covers.com/betting/sportsbooks/833/betmgm_icon.svg)  |  
+|  [ ![LONG logo](https://img.covers.com/covers/data/svg_logos/ncaab/long.svg) LONG ](https://www.covers.com/sport/basketball/ncaab/teams/main/longwood-lancers)  | 81.13  |  -4.5 -105 ![theScore Bet sportsbook logo](https://img.covers.com/betting/sportsbooks/44/thescorebet_icon.svg)  |  u163.5 -110 ![theScore Bet sportsbook logo](https://img.covers.com/betting/sportsbooks/44/thescorebet_icon.svg)  |  -190 ![bet365 sportsbook logo](https://img.covers.com/betting/sportsbooks/2/bet365_icon.svg)  |  
 ![](https://img.covers.com/covers/data/svg_logos/ncaab/chso.svg) Charleston So![](https://img.covers.com/covers/data/svg_logos/ncaab/long.svg) Longwood
 ![](https://img.covers.com/covers/data/svg_logos/ncaab/chso.svg) Charleston So 
   * Over is 6-0 in Buccaneers last 6 games as a road favorite.
@@ -302,12 +86,12 @@ Predicted Score
 Computer PicksTrends
 Predicted Score
 [ ![FAIR logo](https://img.covers.com/covers/data/svg_logos/ncaab/fair.svg) FAIR ](https://www.covers.com/sport/basketball/ncaab/teams/main/fairfield-stags)
-73.94  @ 64.81 
+73.56  @ 64.81 
 [ RID  ![RID logo](https://img.covers.com/covers/data/svg_logos/ncaab/rid.svg) ](https://www.covers.com/sport/basketball/ncaab/teams/main/rider-broncs)  
 | Team  | Predicted Score  | Spread  | Total  | ML  |  
 | --- | --- | --- | --- | --- |  
-|  [ ![FAIR logo](https://img.covers.com/covers/data/svg_logos/ncaab/fair.svg) FAIR ](https://www.covers.com/sport/basketball/ncaab/teams/main/fairfield-stags)  | 73.94  |  -8.5 -114 ![DraftKings sportsbook logo](https://img.covers.com/betting/sportsbooks/811/draft_kings_icon.svg)  |  o139.5 -105 ![theScore Bet sportsbook logo](https://img.covers.com/betting/sportsbooks/44/thescorebet_icon.svg)  |  -410 ![FanDuel sportsbook logo](https://img.covers.com/betting/sportsbooks/818/fanduel_icon.svg)  |  
-|  [ ![RID logo](https://img.covers.com/covers/data/svg_logos/ncaab/rid.svg) RID ](https://www.covers.com/sport/basketball/ncaab/teams/main/rider-broncs)  | 64.81  |  +8.5 -105 ![BetMGM sportsbook logo](https://img.covers.com/betting/sportsbooks/833/betmgm_icon.svg)  |  u139.5 -110 ![BetMGM sportsbook logo](https://img.covers.com/betting/sportsbooks/833/betmgm_icon.svg)  |  +360 ![Fanatics Sportsbook sportsbook logo](https://img.covers.com/betting/sportsbooks/142/fanatics_icon.svg)  |  
+|  [ ![FAIR logo](https://img.covers.com/covers/data/svg_logos/ncaab/fair.svg) FAIR ](https://www.covers.com/sport/basketball/ncaab/teams/main/fairfield-stags)  | 73.56  |  -8.5 -120 ![Hard Rock Bet sportsbook logo](https://img.covers.com/betting/sportsbooks/696/hardrockbet_icon.svg)  |  o138.5 -105 ![theScore Bet sportsbook logo](https://img.covers.com/betting/sportsbooks/44/thescorebet_icon.svg)  |  -450 ![DraftKings sportsbook logo](https://img.covers.com/betting/sportsbooks/811/draft_kings_icon.svg)  |  
+|  [ ![RID logo](https://img.covers.com/covers/data/svg_logos/ncaab/rid.svg) RID ](https://www.covers.com/sport/basketball/ncaab/teams/main/rider-broncs)  | 64.81  |  +8.5 +100 ![Hard Rock Bet sportsbook logo](https://img.covers.com/betting/sportsbooks/696/hardrockbet_icon.svg)  |  u139.0 -110 ![Fanatics Sportsbook sportsbook logo](https://img.covers.com/betting/sportsbooks/142/fanatics_icon.svg)  |  +370 ![Fanatics Sportsbook sportsbook logo](https://img.covers.com/betting/sportsbooks/142/fanatics_icon.svg)  |  
 ![](https://img.covers.com/covers/data/svg_logos/ncaab/fair.svg) Fairfield![](https://img.covers.com/covers/data/svg_logos/ncaab/rid.svg) Rider
 ![](https://img.covers.com/covers/data/svg_logos/ncaab/fair.svg) Fairfield 
   * Under is 8-0 in Stags last 8 games as a favorite.

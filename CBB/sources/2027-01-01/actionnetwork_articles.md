@@ -1,4 +1,4 @@
-<!-- source: https://www.actionnetwork.com/ncaab | fetched: 2027-01-01 11:17 ET -->
+<!-- source: https://www.actionnetwork.com/ncaab | fetched: 2027-01-01 17:03 ET -->
 
 
 ---
@@ -92,16 +92,16 @@ Drake vs. Murray State
 Right Arrow
 Illinois Chicago vs. Belmont
 ### Top Stories
-[![Drake vs Murray State Prediction, Pick, College Basketball Odds for Friday, Jan. 1](https://images.actionnetwork.com/blog/2027/01/ryan-miller.png)](https://www.actionnetwork.com/ncaab/drake-bulldogs-vs-murray-state-racers-prediction-pick-odds-college-basketball-friday-january-1)
-NCAAB
-[Drake vs Murray State Prediction, Pick, College Basketball Odds for Friday, Jan. 1](https://www.actionnetwork.com/ncaab/drake-bulldogs-vs-murray-state-racers-prediction-pick-odds-college-basketball-friday-january-1)
-Colby Marchio
-6 hours ago
 [ PRO ![College Basketball Odds: Betting Data for All 12 Games Today, Top Picks](https://images.actionnetwork.com/blog/2026/12/cocks.jpg) ](https://www.actionnetwork.com/ncaab/college-basketball-odds-picks-betting-data-1-1-2027)
 NCAAB
 [College Basketball Odds: Betting Data for All 12 Games Today, Top Picks](https://www.actionnetwork.com/ncaab/college-basketball-odds-picks-betting-data-1-1-2027)
 Alex Kolodziej
-2 hours ago
+8 hours ago
+[![Drake vs Murray State Prediction, Pick, College Basketball Odds for Friday, Jan. 1](https://images.actionnetwork.com/blog/2027/01/ryan-miller.png)](https://www.actionnetwork.com/ncaab/drake-bulldogs-vs-murray-state-racers-prediction-pick-odds-college-basketball-friday-january-1)
+NCAAB
+[Drake vs Murray State Prediction, Pick, College Basketball Odds for Friday, Jan. 1](https://www.actionnetwork.com/ncaab/drake-bulldogs-vs-murray-state-racers-prediction-pick-odds-college-basketball-friday-january-1)
+Colby Marchio
+TODAY / 5:00 AM EST
 [![Devils vs. Ducks, Flyers vs. Sharks: Underrated New Year’s Day Picks at Polymarket](https://images.actionnetwork.com/blog/2026/12/San-Jose-Sharks-center-Macklin-Celebrini.jpg)](https://www.actionnetwork.com/nhl/devils-ducks-flyers-sharks-new-years-day-picks)
 NHL
 [Devils vs. Ducks, Flyers vs. Sharks: Underrated New Year’s Day Picks at Polymarket](https://www.actionnetwork.com/nhl/devils-ducks-flyers-sharks-new-years-day-picks)
@@ -124,7 +124,76 @@ Carlos Avilan
 Dec 31, 2026 EST
 ### Follow Us On Social
 [](https://www.youtube.com/TheActionNetwork)[](https://discord.com/invite/actionnetwork)[](https://www.facebook.com/ActionNetworkHQ/)[](https://twitter.com/intent/follow?source=followbutton&variant=1.0&screen_name=ActionNetworkHQ)[](https://m.instagram.com/actionnetworkhq)[](https://www.tiktok.com/@actionnetworkhq)
-![](https://www.facebook.com/tr?id=1401052825563845&ev=PageView&noscript=1)![](https://t.co/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=ac50a2e5-a734-4c57-98d0-14e5fde573b4&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=cbabaf5d-c263-489f-9ce3-86aa3848911e&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fcollege-basketball-best-bets-3-ncaab-picks-friday-january-1&tw_engaged_ms=1&tw_iframe_status=0&tw_pid_src=2&tw_session_count=279&tw_session_id=1798819359213-555136273&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.15)![](https://analytics.twitter.com/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=ac50a2e5-a734-4c57-98d0-14e5fde573b4&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=cbabaf5d-c263-489f-9ce3-86aa3848911e&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fcollege-basketball-best-bets-3-ncaab-picks-friday-january-1&tw_engaged_ms=1&tw_iframe_status=0&tw_pid_src=2&tw_session_count=279&tw_session_id=1798819359213-555136273&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.15)![](https://t.co/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=dbea0919-b027-4031-a4cc-062b24a16fc8&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=cbabaf5d-c263-489f-9ce3-86aa3848911e&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fcollege-basketball-best-bets-3-ncaab-picks-friday-january-1&tw_engaged_ms=7597&tw_iframe_status=0&tw_pid_src=2&tw_session_count=279&tw_session_id=1798819359213-555136273&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.15)![](https://analytics.twitter.com/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=dbea0919-b027-4031-a4cc-062b24a16fc8&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=cbabaf5d-c263-489f-9ce3-86aa3848911e&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fcollege-basketball-best-bets-3-ncaab-picks-friday-january-1&tw_engaged_ms=7597&tw_iframe_status=0&tw_pid_src=2&tw_session_count=279&tw_session_id=1798819359213-555136273&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.15)
+![](https://www.facebook.com/tr?id=1401052825563845&ev=PageView&noscript=1)![](https://t.co/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=cd513fa9-336e-46d2-bf0a-e8393300343b&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=74be2d63-7306-4770-a932-dcc5cddaa08d&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fcollege-basketball-best-bets-3-ncaab-picks-friday-january-1&tw_engaged_ms=1&tw_iframe_status=0&tw_pid_src=2&tw_session_count=281&tw_session_id=1798840857920-942574064&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.15)![](https://analytics.twitter.com/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=cd513fa9-336e-46d2-bf0a-e8393300343b&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=74be2d63-7306-4770-a932-dcc5cddaa08d&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fcollege-basketball-best-bets-3-ncaab-picks-friday-january-1&tw_engaged_ms=1&tw_iframe_status=0&tw_pid_src=2&tw_session_count=281&tw_session_id=1798840857920-942574064&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.15)![](https://t.co/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=6d34c817-0ed1-4ca0-a859-5244038c4681&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=74be2d63-7306-4770-a932-dcc5cddaa08d&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fcollege-basketball-best-bets-3-ncaab-picks-friday-january-1&tw_engaged_ms=7595&tw_iframe_status=0&tw_pid_src=2&tw_session_count=281&tw_session_id=1798840857920-942574064&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.15)![](https://analytics.twitter.com/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=6d34c817-0ed1-4ca0-a859-5244038c4681&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=74be2d63-7306-4770-a932-dcc5cddaa08d&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fcollege-basketball-best-bets-3-ncaab-picks-friday-january-1&tw_engaged_ms=7595&tw_iframe_status=0&tw_pid_src=2&tw_session_count=281&tw_session_id=1798840857920-942574064&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.15)
+
+
+
+---
+## SOURCE: https://www.actionnetwork.com/ncaab/college-basketball-odds-picks-betting-data-1-1-2027
+
+Table of Contents
+[Home](https://www.actionnetwork.com/)Right Arrow[NCAAB](https://www.actionnetwork.com/ncaab)
+# College Basketball Odds: Betting Data for All 12 Games Today, Top Picks
+![Author Profile](https://images.actionnetwork.com/blog/2024/08/801146_Alex-Kolodziej-headshot-150x150.png)
+[Alex Kolodziej](https://www.actionnetwork.com/article/author/alex-kolodziej)
+Senior News Editor
+[Download App](https://action.onelink.me/qhpb/f46fa531)
+Updated:
+Jan 01, 2027, 08:36 AM EST
+Updated:
+Jan 01, 2027, 08:36 AM EST
+Credit:
+The St. Peter’s Peacocks mascot Peacock. Credit: Bill Streicher-USA TODAY Sports-Reuters Connect
+_If you want more Action Network content, be sure to[add us as a preferred source on Google](https://www.google.com/preferences/source?q=actionnetwork.com)._
+The new year opens with 12 lined college hoops games on Friday. PRO subscribers can view public betting data below to track how tickets and money are picking today's matchups.
+For the smartest picks, signals are aligned on three matchups: one spread, one moneyline and a total. Projections found a wrong team favored and a game with 160+ points expected (take the over). Sharp money also guides another over/under prediction.
+Here's your first [PRO](https://www.actionnetwork.com/ncaab/sharp-report) hoops betting primer for the calendar year.
+### College Basketball Betting Data for All 12 Games Today, Top Picks
+Friday's college basketball slate opens with five games at 2 p.m. ET and finishes with a 7 p.m. ET tip. Readers will find visual graphics of Friday's tickets vs. money data for every college hoops game we can track, just like you'd find in the Action App or on the web, plus the best picks from PRO Report.
+### Merrimack vs. Manhattan Betting Splits
+### Niagara vs. Sacred Heart Betting Splits
+Bettors can gain a nice edge by taking today's 
+### On This Page
+Right Arrow
+College Basketball Betting Data for All 12 Games Today, Top Picks
+Right Arrow
+Merrimack vs. Manhattan Betting Splits
+Right Arrow
+Niagara vs. Sacred Heart Betting Splits
+### Top Stories
+[![College Basketball Best Bets: 3 NCAAB Picks for Friday, January 1](https://images.actionnetwork.com/blog/2026/12/Evan-Bradds.png)](https://www.actionnetwork.com/ncaab/college-basketball-best-bets-3-ncaab-picks-friday-january-1)
+NCAAB
+[College Basketball Best Bets: 3 NCAAB Picks for Friday, January 1](https://www.actionnetwork.com/ncaab/college-basketball-best-bets-3-ncaab-picks-friday-january-1)
+Carter Elliott
+Dec 31, 2026 EST
+[![Drake vs Murray State Prediction, Pick, College Basketball Odds for Friday, Jan. 1](https://images.actionnetwork.com/blog/2027/01/ryan-miller.png)](https://www.actionnetwork.com/ncaab/drake-bulldogs-vs-murray-state-racers-prediction-pick-odds-college-basketball-friday-january-1)
+NCAAB
+[Drake vs Murray State Prediction, Pick, College Basketball Odds for Friday, Jan. 1](https://www.actionnetwork.com/ncaab/drake-bulldogs-vs-murray-state-racers-prediction-pick-odds-college-basketball-friday-january-1)
+Colby Marchio
+TODAY / 5:00 AM EST
+[![Devils vs. Ducks, Flyers vs. Sharks: Underrated New Year’s Day Picks at Polymarket](https://images.actionnetwork.com/blog/2026/12/San-Jose-Sharks-center-Macklin-Celebrini.jpg)](https://www.actionnetwork.com/nhl/devils-ducks-flyers-sharks-new-years-day-picks)
+NHL
+[Devils vs. Ducks, Flyers vs. Sharks: Underrated New Year’s Day Picks at Polymarket](https://www.actionnetwork.com/nhl/devils-ducks-flyers-sharks-new-years-day-picks)
+Pablo Planovsky
+Dec 31, 2026 EST
+[![2026 Betting Superlatives: The Year’s Most, Least Profitable Teams](https://images.actionnetwork.com/blog/2026/12/Most-profitable-team.png)](https://www.actionnetwork.com/nfl/2026-betting-superlatives-the-years-most-least-profitable-teams)
+NFL
+[2026 Betting Superlatives: The Year’s Most, Least Profitable Teams](https://www.actionnetwork.com/nfl/2026-betting-superlatives-the-years-most-least-profitable-teams)
+Evan Abrams
+Dec 31, 2026 EST
+[ PRO ![New Year’s Eve College Basketball Picks, Betting Data, Parlay Tonight](https://images.actionnetwork.com/blog/2026/12/zaga.jpg) ](https://www.actionnetwork.com/ncaab/new-years-eve-college-basketball-picks-betting-data-parlay-tonight)
+NCAAB
+[New Year’s Eve College Basketball Picks, Betting Data, Parlay Tonight](https://www.actionnetwork.com/ncaab/new-years-eve-college-basketball-picks-betting-data-parlay-tonight)
+Alex Kolodziej
+Dec 31, 2026 EST
+[ PRO ![College Basketball Odds: Sharp Picks, Betting Data for New Year’s Eve Early Slate \(Dec. 31\)](https://images.actionnetwork.com/blog/2026/12/PRO-College-Basketball-Early-Slate-12_31_26.jpg) ](https://www.actionnetwork.com/ncaab/college-basketball-odds-sharp-picks-and-betting-data-thursday-december-31)
+NCAAB
+[College Basketball Odds: Sharp Picks, Betting Data for New Year’s Eve Early Slate (Dec. 31)](https://www.actionnetwork.com/ncaab/college-basketball-odds-sharp-picks-and-betting-data-thursday-december-31)
+Carlos Avilan
+Dec 31, 2026 EST
+### Follow Us On Social
+[](https://www.youtube.com/TheActionNetwork)[](https://discord.com/invite/actionnetwork)[](https://www.facebook.com/ActionNetworkHQ/)[](https://twitter.com/intent/follow?source=followbutton&variant=1.0&screen_name=ActionNetworkHQ)[](https://m.instagram.com/actionnetworkhq)[](https://www.tiktok.com/@actionnetworkhq)
+![](https://www.facebook.com/tr?id=1401052825563845&ev=PageView&noscript=1)![](https://t.co/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=a9d33852-544c-47fc-8909-3fbfe86268ea&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=3cb6d62c-93b2-414d-a321-0f678dcc3689&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fcollege-basketball-odds-picks-betting-data-1-1-2027&tw_engaged_ms=1&tw_iframe_status=0&tw_pid_src=2&tw_session_count=281&tw_session_id=1798840857920-942574064&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.15)![](https://analytics.twitter.com/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=a9d33852-544c-47fc-8909-3fbfe86268ea&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=3cb6d62c-93b2-414d-a321-0f678dcc3689&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fcollege-basketball-odds-picks-betting-data-1-1-2027&tw_engaged_ms=1&tw_iframe_status=0&tw_pid_src=2&tw_session_count=281&tw_session_id=1798840857920-942574064&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.15)![](https://t.co/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=31ad2f32-2a20-4bfc-b0f8-b946905dd0ed&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=3cb6d62c-93b2-414d-a321-0f678dcc3689&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fcollege-basketball-odds-picks-betting-data-1-1-2027&tw_engaged_ms=7689&tw_iframe_status=0&tw_pid_src=2&tw_session_count=281&tw_session_id=1798840857920-942574064&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.15)![](https://analytics.twitter.com/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=31ad2f32-2a20-4bfc-b0f8-b946905dd0ed&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=3cb6d62c-93b2-414d-a321-0f678dcc3689&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fcollege-basketball-odds-picks-betting-data-1-1-2027&tw_engaged_ms=7689&tw_iframe_status=0&tw_pid_src=2&tw_session_count=281&tw_session_id=1798840857920-942574064&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.15)
 
 
 
@@ -237,12 +306,12 @@ How To Watch Drake vs Murray State
 NCAAB
 [College Basketball Best Bets: 3 NCAAB Picks for Friday, January 1](https://www.actionnetwork.com/ncaab/college-basketball-best-bets-3-ncaab-picks-friday-january-1)
 Carter Elliott
-11 hours ago
+Dec 31, 2026 EST
 [ PRO ![College Basketball Odds: Betting Data for All 12 Games Today, Top Picks](https://images.actionnetwork.com/blog/2026/12/cocks.jpg) ](https://www.actionnetwork.com/ncaab/college-basketball-odds-picks-betting-data-1-1-2027)
 NCAAB
 [College Basketball Odds: Betting Data for All 12 Games Today, Top Picks](https://www.actionnetwork.com/ncaab/college-basketball-odds-picks-betting-data-1-1-2027)
 Alex Kolodziej
-2 hours ago
+8 hours ago
 [![Devils vs. Ducks, Flyers vs. Sharks: Underrated New Year’s Day Picks at Polymarket](https://images.actionnetwork.com/blog/2026/12/San-Jose-Sharks-center-Macklin-Celebrini.jpg)](https://www.actionnetwork.com/nhl/devils-ducks-flyers-sharks-new-years-day-picks)
 NHL
 [Devils vs. Ducks, Flyers vs. Sharks: Underrated New Year’s Day Picks at Polymarket](https://www.actionnetwork.com/nhl/devils-ducks-flyers-sharks-new-years-day-picks)
@@ -265,74 +334,5 @@ Carlos Avilan
 Dec 31, 2026 EST
 ### Follow Us On Social
 [](https://www.youtube.com/TheActionNetwork)[](https://discord.com/invite/actionnetwork)[](https://www.facebook.com/ActionNetworkHQ/)[](https://twitter.com/intent/follow?source=followbutton&variant=1.0&screen_name=ActionNetworkHQ)[](https://m.instagram.com/actionnetworkhq)[](https://www.tiktok.com/@actionnetworkhq)
-![](https://www.facebook.com/tr?id=1401052825563845&ev=PageView&noscript=1)![](https://t.co/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=ad708c25-1886-464b-b092-0a799c14f123&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=f2c0764a-98a9-4b5c-9b84-876f88894cc5&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fdrake-bulldogs-vs-murray-state-racers-prediction-pick-odds-college-basketball-friday-january-1&tw_engaged_ms=1&tw_iframe_status=0&tw_pid_src=2&tw_session_count=279&tw_session_id=1798819359213-555136273&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.15)![](https://analytics.twitter.com/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=ad708c25-1886-464b-b092-0a799c14f123&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=f2c0764a-98a9-4b5c-9b84-876f88894cc5&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fdrake-bulldogs-vs-murray-state-racers-prediction-pick-odds-college-basketball-friday-january-1&tw_engaged_ms=1&tw_iframe_status=0&tw_pid_src=2&tw_session_count=279&tw_session_id=1798819359213-555136273&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.15)![](https://t.co/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=9cde6b21-7a00-450e-9d92-f9e44d60e810&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=f2c0764a-98a9-4b5c-9b84-876f88894cc5&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fdrake-bulldogs-vs-murray-state-racers-prediction-pick-odds-college-basketball-friday-january-1&tw_engaged_ms=7620&tw_iframe_status=0&tw_pid_src=2&tw_session_count=279&tw_session_id=1798819359213-555136273&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.15)![](https://analytics.twitter.com/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=9cde6b21-7a00-450e-9d92-f9e44d60e810&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=f2c0764a-98a9-4b5c-9b84-876f88894cc5&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fdrake-bulldogs-vs-murray-state-racers-prediction-pick-odds-college-basketball-friday-january-1&tw_engaged_ms=7620&tw_iframe_status=0&tw_pid_src=2&tw_session_count=279&tw_session_id=1798819359213-555136273&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.15)
-
-
-
----
-## SOURCE: https://www.actionnetwork.com/ncaab/college-basketball-odds-picks-betting-data-1-1-2027
-
-Table of Contents
-[Home](https://www.actionnetwork.com/)Right Arrow[NCAAB](https://www.actionnetwork.com/ncaab)
-# College Basketball Odds: Betting Data for All 12 Games Today, Top Picks
-![Author Profile](https://images.actionnetwork.com/blog/2024/08/801146_Alex-Kolodziej-headshot-150x150.png)
-[Alex Kolodziej](https://www.actionnetwork.com/article/author/alex-kolodziej)
-Senior News Editor
-[Download App](https://action.onelink.me/qhpb/f46fa531)
-Updated:
-Jan 01, 2027, 08:36 AM EST
-Updated:
-Jan 01, 2027, 08:36 AM EST
-Credit:
-The St. Peter’s Peacocks mascot Peacock. Credit: Bill Streicher-USA TODAY Sports-Reuters Connect
-_If you want more Action Network content, be sure to[add us as a preferred source on Google](https://www.google.com/preferences/source?q=actionnetwork.com)._
-The new year opens with 12 lined college hoops games on Friday. PRO subscribers can view public betting data below to track how tickets and money are picking today's matchups.
-For the smartest picks, signals are aligned on three matchups: one spread, one moneyline and a total. Projections found a wrong team favored and a game with 160+ points expected (take the over). Sharp money also guides another over/under prediction.
-Here's your first [PRO](https://www.actionnetwork.com/ncaab/sharp-report) hoops betting primer for the calendar year.
-### College Basketball Betting Data for All 12 Games Today, Top Picks
-Friday's college basketball slate opens with five games at 2 p.m. ET and finishes with a 7 p.m. ET tip. Readers will find visual graphics of Friday's tickets vs. money data for every college hoops game we can track, just like you'd find in the Action App or on the web, plus the best picks from PRO Report.
-### Merrimack vs. Manhattan Betting Splits
-### Niagara vs. Sacred Heart Betting Splits
-Bettors can gain a nice edge by taking today's 
-### On This Page
-Right Arrow
-College Basketball Betting Data for All 12 Games Today, Top Picks
-Right Arrow
-Merrimack vs. Manhattan Betting Splits
-Right Arrow
-Niagara vs. Sacred Heart Betting Splits
-### Top Stories
-[![College Basketball Best Bets: 3 NCAAB Picks for Friday, January 1](https://images.actionnetwork.com/blog/2026/12/Evan-Bradds.png)](https://www.actionnetwork.com/ncaab/college-basketball-best-bets-3-ncaab-picks-friday-january-1)
-NCAAB
-[College Basketball Best Bets: 3 NCAAB Picks for Friday, January 1](https://www.actionnetwork.com/ncaab/college-basketball-best-bets-3-ncaab-picks-friday-january-1)
-Carter Elliott
-11 hours ago
-[![Drake vs Murray State Prediction, Pick, College Basketball Odds for Friday, Jan. 1](https://images.actionnetwork.com/blog/2027/01/ryan-miller.png)](https://www.actionnetwork.com/ncaab/drake-bulldogs-vs-murray-state-racers-prediction-pick-odds-college-basketball-friday-january-1)
-NCAAB
-[Drake vs Murray State Prediction, Pick, College Basketball Odds for Friday, Jan. 1](https://www.actionnetwork.com/ncaab/drake-bulldogs-vs-murray-state-racers-prediction-pick-odds-college-basketball-friday-january-1)
-Colby Marchio
-6 hours ago
-[![Devils vs. Ducks, Flyers vs. Sharks: Underrated New Year’s Day Picks at Polymarket](https://images.actionnetwork.com/blog/2026/12/San-Jose-Sharks-center-Macklin-Celebrini.jpg)](https://www.actionnetwork.com/nhl/devils-ducks-flyers-sharks-new-years-day-picks)
-NHL
-[Devils vs. Ducks, Flyers vs. Sharks: Underrated New Year’s Day Picks at Polymarket](https://www.actionnetwork.com/nhl/devils-ducks-flyers-sharks-new-years-day-picks)
-Pablo Planovsky
-Dec 31, 2026 EST
-[![2026 Betting Superlatives: The Year’s Most, Least Profitable Teams](https://images.actionnetwork.com/blog/2026/12/Most-profitable-team.png)](https://www.actionnetwork.com/nfl/2026-betting-superlatives-the-years-most-least-profitable-teams)
-NFL
-[2026 Betting Superlatives: The Year’s Most, Least Profitable Teams](https://www.actionnetwork.com/nfl/2026-betting-superlatives-the-years-most-least-profitable-teams)
-Evan Abrams
-Dec 31, 2026 EST
-[ PRO ![New Year’s Eve College Basketball Picks, Betting Data, Parlay Tonight](https://images.actionnetwork.com/blog/2026/12/zaga.jpg) ](https://www.actionnetwork.com/ncaab/new-years-eve-college-basketball-picks-betting-data-parlay-tonight)
-NCAAB
-[New Year’s Eve College Basketball Picks, Betting Data, Parlay Tonight](https://www.actionnetwork.com/ncaab/new-years-eve-college-basketball-picks-betting-data-parlay-tonight)
-Alex Kolodziej
-Dec 31, 2026 EST
-[ PRO ![College Basketball Odds: Sharp Picks, Betting Data for New Year’s Eve Early Slate \(Dec. 31\)](https://images.actionnetwork.com/blog/2026/12/PRO-College-Basketball-Early-Slate-12_31_26.jpg) ](https://www.actionnetwork.com/ncaab/college-basketball-odds-sharp-picks-and-betting-data-thursday-december-31)
-NCAAB
-[College Basketball Odds: Sharp Picks, Betting Data for New Year’s Eve Early Slate (Dec. 31)](https://www.actionnetwork.com/ncaab/college-basketball-odds-sharp-picks-and-betting-data-thursday-december-31)
-Carlos Avilan
-Dec 31, 2026 EST
-### Follow Us On Social
-[](https://www.youtube.com/TheActionNetwork)[](https://discord.com/invite/actionnetwork)[](https://www.facebook.com/ActionNetworkHQ/)[](https://twitter.com/intent/follow?source=followbutton&variant=1.0&screen_name=ActionNetworkHQ)[](https://m.instagram.com/actionnetworkhq)[](https://www.tiktok.com/@actionnetworkhq)
-![](https://www.facebook.com/tr?id=1401052825563845&ev=PageView&noscript=1)![](https://t.co/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=da0ac7ee-6631-4d4d-8bea-6c7750db1d95&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=035e2514-7505-4c71-9fe4-70047b0c1476&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fcollege-basketball-odds-picks-betting-data-1-1-2027&tw_engaged_ms=1&tw_iframe_status=0&tw_pid_src=2&tw_session_count=279&tw_session_id=1798819359213-555136273&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.15)![](https://analytics.twitter.com/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=da0ac7ee-6631-4d4d-8bea-6c7750db1d95&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=035e2514-7505-4c71-9fe4-70047b0c1476&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fcollege-basketball-odds-picks-betting-data-1-1-2027&tw_engaged_ms=1&tw_iframe_status=0&tw_pid_src=2&tw_session_count=279&tw_session_id=1798819359213-555136273&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.15)![](https://t.co/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=2ca8c46d-30c9-4af8-b9e7-0cfcb47b8dab&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=035e2514-7505-4c71-9fe4-70047b0c1476&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fcollege-basketball-odds-picks-betting-data-1-1-2027&tw_engaged_ms=7656&tw_iframe_status=0&tw_pid_src=2&tw_session_count=279&tw_session_id=1798819359213-555136273&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.15)![](https://analytics.twitter.com/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=2ca8c46d-30c9-4af8-b9e7-0cfcb47b8dab&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=035e2514-7505-4c71-9fe4-70047b0c1476&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fcollege-basketball-odds-picks-betting-data-1-1-2027&tw_engaged_ms=7656&tw_iframe_status=0&tw_pid_src=2&tw_session_count=279&tw_session_id=1798819359213-555136273&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.15)
+![](https://www.facebook.com/tr?id=1401052825563845&ev=PageView&noscript=1)![](https://t.co/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=ad6d597f-e3c1-4b82-bf8a-a81dd120ce3d&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=e6eb8c7d-9db5-41d3-9e3b-a4b351f1ecb2&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fdrake-bulldogs-vs-murray-state-racers-prediction-pick-odds-college-basketball-friday-january-1&tw_engaged_ms=1&tw_iframe_status=0&tw_pid_src=2&tw_session_count=281&tw_session_id=1798840857920-942574064&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.15)![](https://analytics.twitter.com/1/i/adsct?bci=4&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=3&event=%7B%7D&event_id=ad6d597f-e3c1-4b82-bf8a-a81dd120ce3d&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=e6eb8c7d-9db5-41d3-9e3b-a4b351f1ecb2&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fdrake-bulldogs-vs-murray-state-racers-prediction-pick-odds-college-basketball-friday-january-1&tw_engaged_ms=1&tw_iframe_status=0&tw_pid_src=2&tw_session_count=281&tw_session_id=1798840857920-942574064&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.15)![](https://t.co/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=dd8a0466-470c-417d-a9e1-581892ae9313&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=e6eb8c7d-9db5-41d3-9e3b-a4b351f1ecb2&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fdrake-bulldogs-vs-murray-state-racers-prediction-pick-odds-college-basketball-friday-january-1&tw_engaged_ms=7474&tw_iframe_status=0&tw_pid_src=2&tw_session_count=281&tw_session_id=1798840857920-942574064&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.15)![](https://analytics.twitter.com/i/adsct?bci=4&cv=100%261&dv=America%2FNew_York%26en-US%26Google%20Inc.%26Win32%26255%261080%26600%2616%2624%261080%26600%260%26na%261&eci=2&event_id=dd8a0466-470c-417d-a9e1-581892ae9313&events=%5B%5B%22autobuttonclick%22%2C%7B%22value%22%3A%22Confirm%20My%20Choices%22%7D%5D%5D&integration=advertiser&p_id=Twitter&p_user_id=0&pl_id=e6eb8c7d-9db5-41d3-9e3b-a4b351f1ecb2&tw_ch_fvl=HeadlessChrome%2F153.0.8010.12%2CNot_A%20Brand%2F8.0.0.0%2CChromium%2F153.0.8010.12&tw_document_href=https%3A%2F%2Fwww.actionnetwork.com%2Fncaab%2Fdrake-bulldogs-vs-murray-state-racers-prediction-pick-odds-college-basketball-friday-january-1&tw_engaged_ms=7474&tw_iframe_status=0&tw_pid_src=2&tw_session_count=281&tw_session_id=1798840857920-942574064&twpid=tw.1792525054149.458603079303181779&txn_id=o403j&type=javascript&version=2.4.15)
 

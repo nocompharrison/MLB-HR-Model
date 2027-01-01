@@ -1,4 +1,4 @@
-<!-- source: https://www.rotowire.com/cbasketball/news.php | fetched: 2027-01-01 11:17 ET -->
+<!-- source: https://www.rotowire.com/cbasketball/news.php | fetched: 2027-01-01 17:03 ET -->
 
 News Filters
 [Latest](https://www.rotowire.com/cbasketball/news.php) [Top](https://www.rotowire.com/cbasketball/news.php?view=top) [Injuries](https://www.rotowire.com/cbasketball/news.php?view=injuries) [AAC](https://www.rotowire.com/cbasketball/news.php?conf=201) [ACC](https://www.rotowire.com/cbasketball/news.php?conf=6) [Big Ten](https://www.rotowire.com/cbasketball/news.php?conf=3) [Big 12](https://www.rotowire.com/cbasketball/news.php?conf=103) [Big East](https://www.rotowire.com/cbasketball/news.php?conf=102) [MVC](https://www.rotowire.com/cbasketball/news.php?conf=21) [Mtn West](https://www.rotowire.com/cbasketball/news.php?conf=112) [SEC](https://www.rotowire.com/cbasketball/news.php?conf=10) [WCC](https://www.rotowire.com/cbasketball/news.php?conf=110)
@@ -6,6 +6,105 @@ Conference
 News Display Mode
 Compact 
 Expanded 
+![Utah State](https://assets.rotowire.com/images/teamlogo/cbasketball/Utah-State.png?v=16)
+[Connor Turnbull](https://www.rotowire.com/cbasketball/player/connor-turnbull-20514)
+Sits out again Friday
+**F** Utah State
+Foot
+January 1, 2027
+Turnbull (foot) will not play in Friday's game against Westminster, [Carson Frost of The Herald Journal](https://x.com/carsonfrostutah/status/2139102123023572997) reports.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![DePaul](https://assets.rotowire.com/images/teamlogo/cbasketball/DePaul.png?v=16)
+[Kahmare Holmes](https://www.rotowire.com/cbasketball/player/kahmare-holmes-27830)
+Game-time decision Saturday
+**G** DePaul
+Ankle
+January 1, 2027
+Holmes (ankle) is a game-time decision for Saturday's matchup versus Providence, per [247Sports.com](https://x.com/WeAreDePaul/status/2139095206792253533).
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![Alabama](https://assets.rotowire.com/images/teamlogo/cbasketball/Alabama.png?v=16)
+[Tarris Bouie](https://www.rotowire.com/cbasketball/player/tarris-bouie-28312)
+Ruled out again
+**F** Alabama
+Lower Leg
+January 1, 2027
+Bouie (lower leg) won't play in Saturday's matchup versus Mississippi State, per [Blake Byler of On3.com](https://www.on3.com/teams/alabama-crimson-tide/news/amari-allen-injury-update-latest-on-alabama-guard-before-mississippi-state-game/).
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![Alabama](https://assets.rotowire.com/images/teamlogo/cbasketball/Alabama.png?v=16)
+[Keitenn Bristow](https://www.rotowire.com/cbasketball/player/keitenn-bristow-24195)
+Could play Saturday
+**F** Alabama
+Hip
+January 1, 2027
+Bristow is trending in the right direction in recovering from his hip injury, per [Blake Byler of On3.com](https://www.on3.com/teams/alabama-crimson-tide/news/amari-allen-injury-update-latest-on-alabama-guard-before-mississippi-state-game/).
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![Alabama](https://assets.rotowire.com/images/teamlogo/cbasketball/Alabama.png?v=16)
+[Amari Allen](https://www.rotowire.com/cbasketball/player/amari-allen-25990)
+Trending in right direction
+**G** Alabama
+Ankle
+January 1, 2027
+Allen is trending in the right direction in recovering from his ankle injury, per [Blake Byler of On3.com](https://www.on3.com/teams/alabama-crimson-tide/news/amari-allen-injury-update-latest-on-alabama-guard-before-mississippi-state-game/).
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![High Point](https://assets.rotowire.com/images/teamlogo/cbasketball/High-Point.png?v=16)
+[Zach Keller](https://www.rotowire.com/cbasketball/player/zach-keller-20512)
+Signs with High Point
+**F** High Point
+Not Injury Related
+January 1, 2027
+Keller signed with High Point but will only be eligible to play once the Protect College Sports Act is signed, [Jon Rothstein of CBS Sports](https://x.com/JonRothstein/status/2139057681151176782) reports.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![Kennesaw State](https://assets.rotowire.com/images/teamlogo/cbasketball/Kennesaw-State.png?v=16)
+[Amir Taylor](https://www.rotowire.com/cbasketball/player/amir-taylor-26892)
+Dealing with undisclosed injury
+**F** Kennesaw State
+Undisclosed
+January 1, 2027
+Taylor didn't play in Thursday's loss to Western Kentucky due to an undisclosed injury.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![Jacksonville State](https://assets.rotowire.com/images/teamlogo/cbasketball/Jacksonville-State.png?v=16)
+[Leon Horner](https://www.rotowire.com/cbasketball/player/leon-horner-23498)
+Doesn't play Thursday
+**G** Jacksonville State
+Undisclosed
+January 1, 2027
+Horner (undisclosed) didn't play in Thursday's win over Middle Tennessee State.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![Rice](https://assets.rotowire.com/images/teamlogo/cbasketball/Rice.png?v=16)
+[Jarne Elouna Eyenga](https://www.rotowire.com/cbasketball/player/jarne-elouna-eyenga-27593)
+Doesn't play in last game
+**F** Rice
+Undisclosed
+January 1, 2027
+Elouna Eyenga didn't play in Wednesday's 60-59 win over Temple.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![Illinois-Chicago](https://assets.rotowire.com/images/teamlogo/cbasketball/Illinois-Chicago.png?v=16)
+[Andy Johnson](https://www.rotowire.com/cbasketball/player/andy-johnson-26827)
+Won't face Belmont
+**G** Illinois-Chicago
+Undisclosed
+January 1, 2027
+Johnson (undisclosed) is out for Friday's game against Belmont, per the [MVC Availability Report](https://mvc-sports.com/sports/2025/12/27/MBB_1227251036.aspx).
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![Illinois-Chicago](https://assets.rotowire.com/images/teamlogo/cbasketball/Illinois-Chicago.png?v=16)
+[Asa Thomas](https://www.rotowire.com/cbasketball/player/asa-thomas-22343)
+Sidelined Friday
+**F** Illinois-Chicago
+Undisclosed
+January 1, 2027
+Thomas (hip) is out for Friday's game against Belmont, per the [MVC Availability Report](https://mvc-sports.com/sports/2025/12/27/MBB_1227251036.aspx).
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
 ![North Texas](https://assets.rotowire.com/images/teamlogo/cbasketball/North-Texas.png?v=16)
 [Mitchell Holmes](https://www.rotowire.com/cbasketball/player/mitchell-holmes-23608)
 Available moving forward
@@ -118,96 +217,6 @@ Enjoys breakout scoring performance
 **C** California
 January 1, 2027
 Daubaris registered 15 points (6-9 FG, 0-1 3Pt, 3-4 FT), five rebounds and two blocks across 23 minutes in Wednesday's 79-62 loss to UNC
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![Notre Dame](https://assets.rotowire.com/images/teamlogo/cbasketball/Notre-Dame.png?v=16)
-[Brady Koehler](https://www.rotowire.com/cbasketball/player/brady-koehler-26108)
-Flirts with double-double
-**F** Notre Dame
-January 1, 2027
-Koehler provided 17 points (7-15 FG, 2-6 3Pt, 1-2 FT), nine rebounds, two assists and one steal in 31 minutes during Wednesday's 60-49 win over Stanford.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![Illinois](https://assets.rotowire.com/images/teamlogo/cbasketball/Illinois.png?v=16)
-[Jake Davis](https://www.rotowire.com/cbasketball/player/jake-davis-22865)
-No timetable for return
-**F** Illinois
-Shoulder
-January 1, 2027
-Davis (shoulder) is doing shooting in practice but remain months away from returning to the hardwood, [Jon Rothstein of CBS Sports](https://x.com/JonRothstein/status/2139009196863488121) reports.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![SMU](https://assets.rotowire.com/images/teamlogo/cbasketball/SMU.png?v=16)
-[Jaylin Stewart](https://www.rotowire.com/cbasketball/player/jaylin-stewart-22334)
-Will miss rest of season
-**F** SMU
-Undisclosed
-January 1, 2027
-Stewart (knee) underwent successful knee surgery and is expected to miss the rest of the 2026-27 season, [Jon Rothstein of CBS Sports](https://x.com/JonRothstein/status/2139008862703202802) reports.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![Notre Dame](https://assets.rotowire.com/images/teamlogo/cbasketball/Notre-Dame.png?v=16)
-[Braeden Shrewsberry](https://www.rotowire.com/cbasketball/player/braeden-shrewsberry-22275)
-Continues impressive scoring run
-**G** Notre Dame
-January 1, 2027
-Shrewsberry had 19 points (7-15 FG, 3-7 3Pt, 2-2 FT), six rebounds, one assist and two steals across 33 minutes during Wednesday's 60-49 win over Stanford.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![Stanford](https://assets.rotowire.com/images/teamlogo/cbasketball/Stanford.png?v=16)
-[Evan Stinson](https://www.rotowire.com/cbasketball/player/evan-stinson-23611)
-Scores career-high 14 points
-**F** Stanford
-January 1, 2027
-Stinson closed with 14 points (7-14 FG, 0-4 3Pt), two rebounds and three assists over 26 minutes during Wednesday's 60-49 loss to Notre Dame.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![Gonzaga](https://assets.rotowire.com/images/teamlogo/cbasketball/Gonzaga.png?v=16)
-[Braden Huff](https://www.rotowire.com/cbasketball/player/braden-huff-20591)
-Equals season high with 21 points
-**F** Gonzaga
-December 31, 2026
-Huff racked up 21 points (8-11 FG, 5-7 FT), seven rebounds, one assist, three blocks and two steals in 26 minutes during Thursday's 112-66 win over Cornell.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![Gonzaga](https://assets.rotowire.com/images/teamlogo/cbasketball/Gonzaga.png?v=16)
-[Davis Fogle](https://www.rotowire.com/cbasketball/player/davis-fogle-25829)
-Puts up 20 points, seven boards
-**G** Gonzaga
-December 31, 2026
-Fogle logged 20 points (8-11 FG, 3-4 3Pt, 1-5 FT), seven rebounds, four assists and one steal over 28 minutes during Thursday's 112-66 win over Cornell.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![Gonzaga](https://assets.rotowire.com/images/teamlogo/cbasketball/Gonzaga.png?v=16)
-[Javon Bennett](https://www.rotowire.com/cbasketball/player/javon-bennett-21732)
-Returns with 10 points
-**G** Gonzaga
-December 31, 2026
-Bennett (knee) racked up 10 points (3-5 FG, 1-3 3Pt, 3-3 FT), one rebound, three assists and two steals over 14 minutes during Thursday's 112-66 victory over Cornell.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![San Diego State](https://assets.rotowire.com/images/teamlogo/cbasketball/San-Diego-State.png?v=16)
-[Bear Cherry](https://www.rotowire.com/cbasketball/player/bear-cherry-23727)
-Puts up 23 points, nine boards
-**F** San Diego State
-December 31, 2026
-Cherry contributed a season-high 23 points (8-12 FG, 7-9 FT), nine rebounds and one assist over 17 minutes during Thursday's 99-67 victory over Life Pacific.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![Wichita State](https://assets.rotowire.com/images/teamlogo/cbasketball/Wichita-State.png?v=16)
-[Will Berg](https://www.rotowire.com/cbasketball/player/will-berg-20446)
-Starting Thursday
-**C** Wichita State
-December 31, 2026
-Berg (foot) is in the starting lineup for Thursday's game against North Texas, [Taylor Eldridge of The Wichita Eagle](https://x.com/tayloreldridge/status/2138799803899298282) reports.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![San Diego State](https://assets.rotowire.com/images/teamlogo/cbasketball/San-Diego-State.png?v=16)
-[Luka Skoric](https://www.rotowire.com/cbasketball/player/luka-skoric-27901)
-Starts, scores five
-**F** San Diego State
-December 31, 2026
-Skoric chipped in five points (1-2 FG, 3-3 FT) and five rebounds across 22 minutes during Thursday's 99-67 win over Life Pacific.
 **ANALYSIS**  
 [Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
 [Get More News](https://www.rotowire.com/subscribe/)
