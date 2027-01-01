@@ -1,4 +1,4 @@
-<!-- source: https://www.fanduel.com/research/nba | fetched: 2027-01-01 16:12 ET -->
+<!-- source: https://www.fanduel.com/research/nba | fetched: 2027-01-01 18:10 ET -->
 
 
 ---
@@ -15,7 +15,7 @@ START YOUR OWN WINNING STREAK
 # NBA Props Today: 3 Best NBA Player Prop Bets for Friday, Jan. 1
 ![Austan Kas](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2F90d0adfd6cd21c2274fb981c471ab9b10a1f65a5-311x307.png%3Frect%3D3%2C0%2C307%2C307%26w%3D42%26h%3D42&w=100&q=100)
 [Austan Kas](https://www.fanduel.com/research/author/austan-kas)
-5h
+7h
 Link
 ![NBA Props Today: 3 Best NBA Player Prop Bets for Friday, Jan. 1](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2F89d09b2bc3cb5d38a68cf7dee1ce8d99c872726b-5811x3874.jpg%3Frect%3D0%2C86%2C5811%2C2875%26w%3D964%26h%3D477&w=1920&q=100)
 **Today’s Best NBA Prop Bets at a Glance**
@@ -35,7 +35,7 @@ _Please note: lines and projections are subject to change throughout the day aft
 76ers at Bucks — 8:00 p.m. ET
 3+ Threes
 [Tyrese Maxey](https://sportsbook.fanduel.com/teams/nba/roster/tyrese-maxey-2885)
-+102
++100
 * * *
 [View more odds in Sportsbook](https://sportsbook.fanduel.com/basketball/nba/philadelphia-76ers-@-milwaukee-bucks-36483907)
 Odds/lines subject to change
@@ -45,7 +45,7 @@ Mavericks at Rockets — 8:30 p.m. ET
 Kevin Durant - Points
 Kevin Durant Under
 U 20.5
--118
+-115
 Jan 2 1:40am UTC[More odds in Sportsbook](https://sportsbook.fanduel.com/basketball/nba/dallas-mavericks-@-houston-rockets-36483905)
 Odds/lines subject to change
 [Kevin Durant](https://sportsbook.fanduel.com/teams/nba/roster/kevin-durant-77) is averaging 21.3 points per game for the [Houston Rockets](https://sportsbook.fanduel.com/teams/nba/houston-rockets/roster), but he scored 18 and 16 points in his two most recent appearances, attempting just 14 and 13 field goals, respectively. The veteran had a 24.6% usage rate through his first 31 appearances, and the [Dallas Mavericks](https://sportsbook.fanduel.com/teams/nba/dallas-mavericks/odds) enter Friday with a 114.3 defensive rating. With Cooper Flagg doubtful, Houston is a 13.5-point favorite, creating some risk of reduced fourth-quarter minutes for Durant. He is also listed as day-to-day for rest, so his availability and workload are worth monitoring.
@@ -54,7 +54,7 @@ Celtics at Jazz — 9:30 p.m. ET
 Derrick White - Points
 Derrick White Under
 U 16.5
--102
++100
 Jan 2 2:40am UTC[More odds in Sportsbook](https://sportsbook.fanduel.com/basketball/nba/boston-celtics-@-utah-jazz-36483908)
 Odds/lines subject to change
 [Derrick White](https://sportsbook.fanduel.com/teams/nba/roster/derrick-white-2540) is averaging fewer than 14 points per game for the [Boston Celtics](https://sportsbook.fanduel.com/teams/nba/boston-celtics/odds), and his usage rate through 29 appearances was just 20.0%. He has been operating with modest scoring volume, averaging 11.8 field goal attempts and 2.0 free throw attempts through his first 30 games. While the [Utah Jazz](https://sportsbook.fanduel.com/teams/nba/utah-jazz/roster) have struggled this season (9-25), a comfortable Boston win could limit White’s minutes, and he has scored five and 12 points in his two most recent outings. Monitor Boston’s injury report, however, as absences among its primary scorers could increase White’s offensive responsibilities.
@@ -95,22 +95,22 @@ Link
 ## More Articles You May Like
 [NBA](https://www.fanduel.com/research/nba)
 ## [NBA Props Today: 3 Best NBA Player Prop Bets for Friday, Jan. 1](https://www.fanduel.com/research/nba-props-today-friday-jan-1)
-5h
+7h
 NBA player prop bets for today. What are the best NBA props for Friday, Jan
 [](https://www.fanduel.com/research/nba-props-today-friday-jan-1)
 [NBA](https://www.fanduel.com/research/nba)
 ## [Pistons vs. Magic Prediction, Odds, Picks, Best Bets for Jan. 1](https://www.fanduel.com/research/pistons-vs-magic-prediction-nba-odds-spread-best-bets-for-1-1-2027)
-13h
+15h
 Find Pistons vs. Magic predictions, betting odds, moneyline, spread, over/under and more for the Jan. 1 NBA matchup.
 [](https://www.fanduel.com/research/pistons-vs-magic-prediction-nba-odds-spread-best-bets-for-1-1-2027)
 [NBA](https://www.fanduel.com/research/nba)
 ## [Raptors vs. Clippers Prediction, Odds, Picks, Best Bets for Jan. 1](https://www.fanduel.com/research/raptors-vs-clippers-prediction-nba-odds-spread-best-bets-for-1-1-2027)
-13h
+15h
 Find Raptors vs. Clippers predictions, betting odds, moneyline, spread, over/under and more for the Jan. 1 NBA matchup.
 [](https://www.fanduel.com/research/raptors-vs-clippers-prediction-nba-odds-spread-best-bets-for-1-1-2027)
 [NBA](https://www.fanduel.com/research/nba)
 ## [Wizards vs. Spurs Prediction, Odds, Picks, Best Bets for Jan. 1](https://www.fanduel.com/research/wizards-vs-spurs-prediction-nba-odds-spread-best-bets-for-1-1-2027)
-13h
+15h
 Find Wizards vs. Spurs predictions, betting odds, moneyline, spread, over/under and more for the Jan. 1 NBA matchup.
 [](https://www.fanduel.com/research/wizards-vs-spurs-prediction-nba-odds-spread-best-bets-for-1-1-2027)
 
@@ -130,7 +130,7 @@ START YOUR OWN WINNING STREAK
 # NBA Predictions, Odds and Betting Lines - January 1
 ![Data Skrive](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2F5bf66359537e46d3f0bcc0cc0296fab977a47316-800x800.png%3Fw%3D42%26h%3D42&w=100&q=100)
 [Data Skrive](https://www.fanduel.com/research/author/data-skrive)
-19h
+21h
 Link
 ![NBA Predictions, Odds and Betting Lines - January 1](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2F141db6574a7629a6dafd1a5814874cbb181e6a99-6276x4186.jpg%3Frect%3D0%2C541%2C6276%2C3105%26w%3D964%26h%3D477&w=1920&q=100)
 In one of the many exciting matchups on the NBA schedule today, the Orlando Magic and the Detroit Pistons take the floor at Little Caesars Arena.
@@ -203,22 +203,22 @@ Link
 ## More Articles You May Like
 [NBA](https://www.fanduel.com/research/nba)
 ## [NBA Props Today: 3 Best NBA Player Prop Bets for Friday, Jan. 1](https://www.fanduel.com/research/nba-props-today-friday-jan-1)
-5h
+7h
 NBA player prop bets for today. What are the best NBA props for Friday, Jan
 [](https://www.fanduel.com/research/nba-props-today-friday-jan-1)
 [NBA](https://www.fanduel.com/research/nba)
 ## [Pistons vs. Magic Prediction, Odds, Picks, Best Bets for Jan. 1](https://www.fanduel.com/research/pistons-vs-magic-prediction-nba-odds-spread-best-bets-for-1-1-2027)
-13h
+15h
 Find Pistons vs. Magic predictions, betting odds, moneyline, spread, over/under and more for the Jan. 1 NBA matchup.
 [](https://www.fanduel.com/research/pistons-vs-magic-prediction-nba-odds-spread-best-bets-for-1-1-2027)
 [NBA](https://www.fanduel.com/research/nba)
 ## [Raptors vs. Clippers Prediction, Odds, Picks, Best Bets for Jan. 1](https://www.fanduel.com/research/raptors-vs-clippers-prediction-nba-odds-spread-best-bets-for-1-1-2027)
-13h
+15h
 Find Raptors vs. Clippers predictions, betting odds, moneyline, spread, over/under and more for the Jan. 1 NBA matchup.
 [](https://www.fanduel.com/research/raptors-vs-clippers-prediction-nba-odds-spread-best-bets-for-1-1-2027)
 [NBA](https://www.fanduel.com/research/nba)
 ## [Wizards vs. Spurs Prediction, Odds, Picks, Best Bets for Jan. 1](https://www.fanduel.com/research/wizards-vs-spurs-prediction-nba-odds-spread-best-bets-for-1-1-2027)
-13h
+15h
 Find Wizards vs. Spurs predictions, betting odds, moneyline, spread, over/under and more for the Jan. 1 NBA matchup.
 [](https://www.fanduel.com/research/wizards-vs-spurs-prediction-nba-odds-spread-best-bets-for-1-1-2027)
 
@@ -238,7 +238,7 @@ START YOUR OWN WINNING STREAK
 # Rockets vs. Mavericks Prediction, Odds, Picks, Best Bets for Jan. 1
 ![Data Skrive](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2F5bf66359537e46d3f0bcc0cc0296fab977a47316-800x800.png%3Fw%3D42%26h%3D42&w=100&q=100)
 [Data Skrive](https://www.fanduel.com/research/author/data-skrive)
-17h
+19h
 Link
 ![Rockets vs. Mavericks Prediction, Odds, Picks, Best Bets for Jan. 1](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2F04038201a25fde7bff2d2abc729717fb5723bfcd-4479x2986.jpg%3Frect%3D0%2C385%2C4479%2C2216%26w%3D964%26h%3D477&w=1920&q=100)
 ## Rockets vs. Mavericks Game Info
@@ -291,22 +291,22 @@ Link
 ## More Articles You May Like
 [NBA](https://www.fanduel.com/research/nba)
 ## [NBA Props Today: 3 Best NBA Player Prop Bets for Friday, Jan. 1](https://www.fanduel.com/research/nba-props-today-friday-jan-1)
-5h
+7h
 NBA player prop bets for today. What are the best NBA props for Friday, Jan
 [](https://www.fanduel.com/research/nba-props-today-friday-jan-1)
 [NBA](https://www.fanduel.com/research/nba)
 ## [Pistons vs. Magic Prediction, Odds, Picks, Best Bets for Jan. 1](https://www.fanduel.com/research/pistons-vs-magic-prediction-nba-odds-spread-best-bets-for-1-1-2027)
-13h
+15h
 Find Pistons vs. Magic predictions, betting odds, moneyline, spread, over/under and more for the Jan. 1 NBA matchup.
 [](https://www.fanduel.com/research/pistons-vs-magic-prediction-nba-odds-spread-best-bets-for-1-1-2027)
 [NBA](https://www.fanduel.com/research/nba)
 ## [Raptors vs. Clippers Prediction, Odds, Picks, Best Bets for Jan. 1](https://www.fanduel.com/research/raptors-vs-clippers-prediction-nba-odds-spread-best-bets-for-1-1-2027)
-13h
+15h
 Find Raptors vs. Clippers predictions, betting odds, moneyline, spread, over/under and more for the Jan. 1 NBA matchup.
 [](https://www.fanduel.com/research/raptors-vs-clippers-prediction-nba-odds-spread-best-bets-for-1-1-2027)
 [NBA](https://www.fanduel.com/research/nba)
 ## [Wizards vs. Spurs Prediction, Odds, Picks, Best Bets for Jan. 1](https://www.fanduel.com/research/wizards-vs-spurs-prediction-nba-odds-spread-best-bets-for-1-1-2027)
-13h
+15h
 Find Wizards vs. Spurs predictions, betting odds, moneyline, spread, over/under and more for the Jan. 1 NBA matchup.
 [](https://www.fanduel.com/research/wizards-vs-spurs-prediction-nba-odds-spread-best-bets-for-1-1-2027)
 
@@ -326,7 +326,7 @@ START YOUR OWN WINNING STREAK
 # Jazz vs. Celtics Prediction, Odds, Picks, Best Bets for Jan. 1
 ![Data Skrive](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2F5bf66359537e46d3f0bcc0cc0296fab977a47316-800x800.png%3Fw%3D42%26h%3D42&w=100&q=100)
 [Data Skrive](https://www.fanduel.com/research/author/data-skrive)
-17h
+19h
 Link
 ![Jazz vs. Celtics Prediction, Odds, Picks, Best Bets for Jan. 1](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2F342fbcd4a77c13afa9eedb8bdfa1c248f9be221d-7466x4977.jpg%3Frect%3D0%2C642%2C7466%2C3694%26w%3D964%26h%3D477&w=1920&q=100)
 ## Jazz vs. Celtics Game Info
@@ -379,22 +379,22 @@ Link
 ## More Articles You May Like
 [NBA](https://www.fanduel.com/research/nba)
 ## [NBA Props Today: 3 Best NBA Player Prop Bets for Friday, Jan. 1](https://www.fanduel.com/research/nba-props-today-friday-jan-1)
-5h
+7h
 NBA player prop bets for today. What are the best NBA props for Friday, Jan
 [](https://www.fanduel.com/research/nba-props-today-friday-jan-1)
 [NBA](https://www.fanduel.com/research/nba)
 ## [Pistons vs. Magic Prediction, Odds, Picks, Best Bets for Jan. 1](https://www.fanduel.com/research/pistons-vs-magic-prediction-nba-odds-spread-best-bets-for-1-1-2027)
-13h
+15h
 Find Pistons vs. Magic predictions, betting odds, moneyline, spread, over/under and more for the Jan. 1 NBA matchup.
 [](https://www.fanduel.com/research/pistons-vs-magic-prediction-nba-odds-spread-best-bets-for-1-1-2027)
 [NBA](https://www.fanduel.com/research/nba)
 ## [Raptors vs. Clippers Prediction, Odds, Picks, Best Bets for Jan. 1](https://www.fanduel.com/research/raptors-vs-clippers-prediction-nba-odds-spread-best-bets-for-1-1-2027)
-13h
+15h
 Find Raptors vs. Clippers predictions, betting odds, moneyline, spread, over/under and more for the Jan. 1 NBA matchup.
 [](https://www.fanduel.com/research/raptors-vs-clippers-prediction-nba-odds-spread-best-bets-for-1-1-2027)
 [NBA](https://www.fanduel.com/research/nba)
 ## [Wizards vs. Spurs Prediction, Odds, Picks, Best Bets for Jan. 1](https://www.fanduel.com/research/wizards-vs-spurs-prediction-nba-odds-spread-best-bets-for-1-1-2027)
-13h
+15h
 Find Wizards vs. Spurs predictions, betting odds, moneyline, spread, over/under and more for the Jan. 1 NBA matchup.
 [](https://www.fanduel.com/research/wizards-vs-spurs-prediction-nba-odds-spread-best-bets-for-1-1-2027)
 
@@ -414,7 +414,7 @@ START YOUR OWN WINNING STREAK
 # Bucks vs. 76ers Prediction, Odds, Picks, Best Bets for Jan. 1
 ![Data Skrive](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2F5bf66359537e46d3f0bcc0cc0296fab977a47316-800x800.png%3Fw%3D42%26h%3D42&w=100&q=100)
 [Data Skrive](https://www.fanduel.com/research/author/data-skrive)
-17h
+19h
 Link
 ![Bucks vs. 76ers Prediction, Odds, Picks, Best Bets for Jan. 1](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2F333bade3b6696d3838fa7646ac1490ea08ef02b4-3927x2209.jpg%3Frect%3D0%2C134%2C3927%2C1943%26w%3D964%26h%3D477&w=1920&q=100)
 ## Bucks vs. 76ers Game Info
@@ -467,22 +467,22 @@ Link
 ## More Articles You May Like
 [NBA](https://www.fanduel.com/research/nba)
 ## [NBA Props Today: 3 Best NBA Player Prop Bets for Friday, Jan. 1](https://www.fanduel.com/research/nba-props-today-friday-jan-1)
-5h
+7h
 NBA player prop bets for today. What are the best NBA props for Friday, Jan
 [](https://www.fanduel.com/research/nba-props-today-friday-jan-1)
 [NBA](https://www.fanduel.com/research/nba)
 ## [Pistons vs. Magic Prediction, Odds, Picks, Best Bets for Jan. 1](https://www.fanduel.com/research/pistons-vs-magic-prediction-nba-odds-spread-best-bets-for-1-1-2027)
-13h
+15h
 Find Pistons vs. Magic predictions, betting odds, moneyline, spread, over/under and more for the Jan. 1 NBA matchup.
 [](https://www.fanduel.com/research/pistons-vs-magic-prediction-nba-odds-spread-best-bets-for-1-1-2027)
 [NBA](https://www.fanduel.com/research/nba)
 ## [Raptors vs. Clippers Prediction, Odds, Picks, Best Bets for Jan. 1](https://www.fanduel.com/research/raptors-vs-clippers-prediction-nba-odds-spread-best-bets-for-1-1-2027)
-13h
+15h
 Find Raptors vs. Clippers predictions, betting odds, moneyline, spread, over/under and more for the Jan. 1 NBA matchup.
 [](https://www.fanduel.com/research/raptors-vs-clippers-prediction-nba-odds-spread-best-bets-for-1-1-2027)
 [NBA](https://www.fanduel.com/research/nba)
 ## [Wizards vs. Spurs Prediction, Odds, Picks, Best Bets for Jan. 1](https://www.fanduel.com/research/wizards-vs-spurs-prediction-nba-odds-spread-best-bets-for-1-1-2027)
-13h
+15h
 Find Wizards vs. Spurs predictions, betting odds, moneyline, spread, over/under and more for the Jan. 1 NBA matchup.
 [](https://www.fanduel.com/research/wizards-vs-spurs-prediction-nba-odds-spread-best-bets-for-1-1-2027)
 
@@ -502,7 +502,7 @@ START YOUR OWN WINNING STREAK
 # Raptors vs. Clippers Prediction, Odds, Picks, Best Bets for Jan. 1
 ![Data Skrive](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2F5bf66359537e46d3f0bcc0cc0296fab977a47316-800x800.png%3Fw%3D42%26h%3D42&w=100&q=100)
 [Data Skrive](https://www.fanduel.com/research/author/data-skrive)
-13h
+15h
 Link
 ![Raptors vs. Clippers Prediction, Odds, Picks, Best Bets for Jan. 1](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2F6b5597bdbb4a8891379c3e076952aad29980b593-6377x4252.jpg%3Frect%3D0%2C549%2C6377%2C3155%26w%3D964%26h%3D477&w=1920&q=100)
 ## Raptors vs. Clippers Game Info
@@ -555,22 +555,22 @@ Link
 ## More Articles You May Like
 [NBA](https://www.fanduel.com/research/nba)
 ## [NBA Props Today: 3 Best NBA Player Prop Bets for Friday, Jan. 1](https://www.fanduel.com/research/nba-props-today-friday-jan-1)
-5h
+7h
 NBA player prop bets for today. What are the best NBA props for Friday, Jan
 [](https://www.fanduel.com/research/nba-props-today-friday-jan-1)
 [NBA](https://www.fanduel.com/research/nba)
 ## [Pistons vs. Magic Prediction, Odds, Picks, Best Bets for Jan. 1](https://www.fanduel.com/research/pistons-vs-magic-prediction-nba-odds-spread-best-bets-for-1-1-2027)
-13h
+15h
 Find Pistons vs. Magic predictions, betting odds, moneyline, spread, over/under and more for the Jan. 1 NBA matchup.
 [](https://www.fanduel.com/research/pistons-vs-magic-prediction-nba-odds-spread-best-bets-for-1-1-2027)
 [NBA](https://www.fanduel.com/research/nba)
 ## [Raptors vs. Clippers Prediction, Odds, Picks, Best Bets for Jan. 1](https://www.fanduel.com/research/raptors-vs-clippers-prediction-nba-odds-spread-best-bets-for-1-1-2027)
-13h
+15h
 Find Raptors vs. Clippers predictions, betting odds, moneyline, spread, over/under and more for the Jan. 1 NBA matchup.
 [](https://www.fanduel.com/research/raptors-vs-clippers-prediction-nba-odds-spread-best-bets-for-1-1-2027)
 [NBA](https://www.fanduel.com/research/nba)
 ## [Wizards vs. Spurs Prediction, Odds, Picks, Best Bets for Jan. 1](https://www.fanduel.com/research/wizards-vs-spurs-prediction-nba-odds-spread-best-bets-for-1-1-2027)
-13h
+15h
 Find Wizards vs. Spurs predictions, betting odds, moneyline, spread, over/under and more for the Jan. 1 NBA matchup.
 [](https://www.fanduel.com/research/wizards-vs-spurs-prediction-nba-odds-spread-best-bets-for-1-1-2027)
 
@@ -590,7 +590,7 @@ START YOUR OWN WINNING STREAK
 # Wizards vs. Spurs Prediction, Odds, Picks, Best Bets for Jan. 1
 ![Data Skrive](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2F5bf66359537e46d3f0bcc0cc0296fab977a47316-800x800.png%3Fw%3D42%26h%3D42&w=100&q=100)
 [Data Skrive](https://www.fanduel.com/research/author/data-skrive)
-13h
+15h
 Link
 ![Wizards vs. Spurs Prediction, Odds, Picks, Best Bets for Jan. 1](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2Fd1f9e560976bf62c2f250bd398290ce7d274b303-8256x5504.jpg%3Frect%3D0%2C710%2C8256%2C4085%26w%3D964%26h%3D477&w=1920&q=100)
 ## Wizards vs. Spurs Game Info
@@ -643,22 +643,22 @@ Link
 ## More Articles You May Like
 [NBA](https://www.fanduel.com/research/nba)
 ## [NBA Props Today: 3 Best NBA Player Prop Bets for Friday, Jan. 1](https://www.fanduel.com/research/nba-props-today-friday-jan-1)
-5h
+7h
 NBA player prop bets for today. What are the best NBA props for Friday, Jan
 [](https://www.fanduel.com/research/nba-props-today-friday-jan-1)
 [NBA](https://www.fanduel.com/research/nba)
 ## [Pistons vs. Magic Prediction, Odds, Picks, Best Bets for Jan. 1](https://www.fanduel.com/research/pistons-vs-magic-prediction-nba-odds-spread-best-bets-for-1-1-2027)
-13h
+15h
 Find Pistons vs. Magic predictions, betting odds, moneyline, spread, over/under and more for the Jan. 1 NBA matchup.
 [](https://www.fanduel.com/research/pistons-vs-magic-prediction-nba-odds-spread-best-bets-for-1-1-2027)
 [NBA](https://www.fanduel.com/research/nba)
 ## [Raptors vs. Clippers Prediction, Odds, Picks, Best Bets for Jan. 1](https://www.fanduel.com/research/raptors-vs-clippers-prediction-nba-odds-spread-best-bets-for-1-1-2027)
-13h
+15h
 Find Raptors vs. Clippers predictions, betting odds, moneyline, spread, over/under and more for the Jan. 1 NBA matchup.
 [](https://www.fanduel.com/research/raptors-vs-clippers-prediction-nba-odds-spread-best-bets-for-1-1-2027)
 [NBA](https://www.fanduel.com/research/nba)
 ## [Wizards vs. Spurs Prediction, Odds, Picks, Best Bets for Jan. 1](https://www.fanduel.com/research/wizards-vs-spurs-prediction-nba-odds-spread-best-bets-for-1-1-2027)
-13h
+15h
 Find Wizards vs. Spurs predictions, betting odds, moneyline, spread, over/under and more for the Jan. 1 NBA matchup.
 [](https://www.fanduel.com/research/wizards-vs-spurs-prediction-nba-odds-spread-best-bets-for-1-1-2027)
 

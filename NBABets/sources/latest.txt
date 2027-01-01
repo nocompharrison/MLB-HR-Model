@@ -1,8 +1,8 @@
-# NBA betting sources | Fri 01/01/2027 | updated 2027-01-01 16:12 ET
+# NBA betting sources | Fri 01/01/2027 | updated 2027-01-01 18:10 ET
 # raw base: https://raw.githubusercontent.com/nocompharrison/MLB-HR-Model/main/
 # STATUS  PATH  DETAIL  SOURCE-URL
-OK      NBABets/sources/2027-01-01/covers_top_picks.md       25,626 chars                       https://www.covers.com/nba/top-picks-jan-1-2027
-OK      NBABets/sources/2027-01-01/covers_ats_picks.md       23,491 chars                       https://www.covers.com/nba/against-the-spread-predictions-picks-jan-1-2027
-OK      NBABets/sources/2027-01-01/rotowire_bets.md          8,299 chars [today's 1 article(s)] https://www.rotowire.com/basketball/article/best-nba-bets-player-props-picks-friday-jan-1-155381
-OK      NBABets/sources/2027-01-01/fanduel_research_bets.md  UPDATED (changed since 2027-01-01 11:11) 61,703 chars [7 of 7 articles combined] https://www.fanduel.com/research/nba
-OK      NBABets/sources/2027-01-01/bettingpros_bets.md       UPDATED (changed since 2027-01-01 11:11) 166,284 chars [3 of 3 articles combined] https://www.bettingpros.com/articles/sports/nba/
+OK      NBABets/sources/2027-01-01/covers_top_picks.md       UPDATED (changed since 2027-01-01 16:12) 25,240 chars https://www.covers.com/nba/top-picks-jan-1-2027
+OK      NBABets/sources/2027-01-01/covers_ats_picks.md       UPDATED (changed since 2027-01-01 16:12) 23,105 chars https://www.covers.com/nba/against-the-spread-predictions-picks-jan-1-2027
+OK      NBABets/sources/2027-01-01/rotowire_bets.md          UPDATED (changed since 2027-01-01 16:12) 8,275 chars [today's 1 article(s)] https://www.rotowire.com/basketball/article/best-nba-bets-player-props-picks-friday-jan-1-155381
+OK      NBABets/sources/2027-01-01/fanduel_research_bets.md  UPDATED (changed since 2027-01-01 16:12) 61,703 chars [7 of 7 articles combined] https://www.fanduel.com/research/nba
+OK      NBABets/sources/2027-01-01/bettingpros_bets.md       UPDATED (changed since 2027-01-01 16:12) 168,196 chars [3 of 3 articles combined] https://www.bettingpros.com/articles/sports/nba/
