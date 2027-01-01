@@ -1,7 +1,7 @@
-# NBA stats | updated 2026-12-31 18:54 local
+# NBA stats | updated 2027-01-01 11:12 local
 OK  MLB-HR-Model\NBA\stats\team_advanced_2026-27.csv  rows=30
 OK  MLB-HR-Model\NBA\stats\team_advanced_last10_2026-27.csv  rows=30
 OK  MLB-HR-Model\NBA\stats\team_opponent_2026-27.csv  rows=30
-OK  MLB-HR-Model\NBA\stats\player_advanced_2026-27.csv  rows=506
-OK  MLB-HR-Model\NBA\stats\games\2026-12-30_team.csv  rows=12
-OK  MLB-HR-Model\NBA\stats\games\2026-12-30_player.csv  rows=153
+OK  MLB-HR-Model\NBA\stats\player_advanced_2026-27.csv  rows=507
+OK  MLB-HR-Model\NBA\stats\games\2026-12-31_team.csv  rows=18
+OK  MLB-HR-Model\NBA\stats\games\2026-12-31_player.csv  rows=229
