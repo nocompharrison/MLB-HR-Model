@@ -1,4 +1,4 @@
-<!-- source: https://www.fanduel.com/research/nba | fetched: 2027-01-01 18:10 ET -->
+<!-- source: https://www.fanduel.com/research/nba | fetched: 2027-01-01 18:38 ET -->
 
 
 ---
@@ -35,7 +35,7 @@ _Please note: lines and projections are subject to change throughout the day aft
 76ers at Bucks — 8:00 p.m. ET
 3+ Threes
 [Tyrese Maxey](https://sportsbook.fanduel.com/teams/nba/roster/tyrese-maxey-2885)
-+100
+-106
 * * *
 [View more odds in Sportsbook](https://sportsbook.fanduel.com/basketball/nba/philadelphia-76ers-@-milwaukee-bucks-36483907)
 Odds/lines subject to change
@@ -54,7 +54,7 @@ Celtics at Jazz — 9:30 p.m. ET
 Derrick White - Points
 Derrick White Under
 U 16.5
-+100
++102
 Jan 2 2:40am UTC[More odds in Sportsbook](https://sportsbook.fanduel.com/basketball/nba/boston-celtics-@-utah-jazz-36483908)
 Odds/lines subject to change
 [Derrick White](https://sportsbook.fanduel.com/teams/nba/roster/derrick-white-2540) is averaging fewer than 14 points per game for the [Boston Celtics](https://sportsbook.fanduel.com/teams/nba/boston-celtics/odds), and his usage rate through 29 appearances was just 20.0%. He has been operating with modest scoring volume, averaging 11.8 field goal attempts and 2.0 free throw attempts through his first 30 games. While the [Utah Jazz](https://sportsbook.fanduel.com/teams/nba/utah-jazz/roster) have struggled this season (9-25), a comfortable Boston win could limit White’s minutes, and he has scored five and 12 points in his two most recent outings. Monitor Boston’s injury report, however, as absences among its primary scorers could increase White’s offensive responsibilities.
@@ -100,17 +100,17 @@ NBA player prop bets for today. What are the best NBA props for Friday, Jan
 [](https://www.fanduel.com/research/nba-props-today-friday-jan-1)
 [NBA](https://www.fanduel.com/research/nba)
 ## [Pistons vs. Magic Prediction, Odds, Picks, Best Bets for Jan. 1](https://www.fanduel.com/research/pistons-vs-magic-prediction-nba-odds-spread-best-bets-for-1-1-2027)
-15h
+16h
 Find Pistons vs. Magic predictions, betting odds, moneyline, spread, over/under and more for the Jan. 1 NBA matchup.
 [](https://www.fanduel.com/research/pistons-vs-magic-prediction-nba-odds-spread-best-bets-for-1-1-2027)
 [NBA](https://www.fanduel.com/research/nba)
 ## [Raptors vs. Clippers Prediction, Odds, Picks, Best Bets for Jan. 1](https://www.fanduel.com/research/raptors-vs-clippers-prediction-nba-odds-spread-best-bets-for-1-1-2027)
-15h
+16h
 Find Raptors vs. Clippers predictions, betting odds, moneyline, spread, over/under and more for the Jan. 1 NBA matchup.
 [](https://www.fanduel.com/research/raptors-vs-clippers-prediction-nba-odds-spread-best-bets-for-1-1-2027)
 [NBA](https://www.fanduel.com/research/nba)
 ## [Wizards vs. Spurs Prediction, Odds, Picks, Best Bets for Jan. 1](https://www.fanduel.com/research/wizards-vs-spurs-prediction-nba-odds-spread-best-bets-for-1-1-2027)
-15h
+16h
 Find Wizards vs. Spurs predictions, betting odds, moneyline, spread, over/under and more for the Jan. 1 NBA matchup.
 [](https://www.fanduel.com/research/wizards-vs-spurs-prediction-nba-odds-spread-best-bets-for-1-1-2027)
 
@@ -119,108 +119,713 @@ Find Wizards vs. Spurs predictions, betting odds, moneyline, spread, over/under 
 ---
 ## SOURCE: https://www.fanduel.com/research/nba-predictions-odds-1-1-2027
 
-![NBA icon](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2F7a762c8a748288841c3b50792c8f8079ab49f44a-16x16.svg&w=100&q=100)NBA NewsChevronDown
-[Home](https://www.fanduel.com/research/nba)[News](https://www.fanduel.com/research/nba/news)[Teams](https://sportsbook.fanduel.com/teams/nba/teams%20)[Odds](https://sportsbook.fanduel.com/navigation/nba%20)[Player Prop Bets](https://www.fanduel.com/research/nba/best-prop-bets-today)[NBA DFS](https://www.fanduel.com/contests/nba)[Projections](https://www.fanduel.com/research/nba/fantasy/dfs-projections)[Player News](https://www.fanduel.com/research/nba/player-news)[Game Updates](https://www.fanduel.com/research/nba/player-news/game-updates)[Injuries](https://www.fanduel.com/research/nba/player-news/injuries)[Lineups](https://www.fanduel.com/research/nba/player-news/lineups)[Transactions](https://www.fanduel.com/research/nba/player-news/transactions)[Predictions](http://www.fanduel.com/research/nba/predictions)[Playoff Predictions](https://www.fanduel.com/research/nba/playoff-predictions)[How to Bet on the NBA](https://www.fanduel.com/sports-betting-guide/how-to-bet-on-nba) 
+Title: NBA Predictions, Odds and Betting Lines - January 1
+
+URL Source: https://www.fanduel.com/research/nba-predictions-odds-1-1-2027
+
+Published Time: 2027-01-01T02:19:57Z
+
+Markdown Content:
+[FanDuel Research](https://www.fanduel.com/research)[Sportsbook](https://sportsbook.fanduel.com/)[Fantasy](https://www.fanduel.com/contests)[Casino](https://casino.fanduel.com/)[Racing](https://racing.fanduel.com/)[Free2Play](https://www.fanduel.com/free/hub)
+
+[![Image 1: Logo](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2Fc8e986e90721bd1b9f283a76ac2c19d25ce745b3-105x30.svg&w=256&q=100)](https://www.fanduel.com/research/)
+
+[![Image 2: NFL icon](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2Fa069bfa0ecd0625b6a556d1ba26df853987ebc40-16x16.svg&w=100&q=100)NFL](https://www.fanduel.com/research/nfl)
+
+Explore NFL
+
+*   [Home](https://www.fanduel.com/research/nfl)
+*   [NFL News](https://www.fanduel.com/research/nfl/news)
+*   [NFL Odds](https://sportsbook.fanduel.com/navigation/nfl)
+*   [NFL Picks](https://www.fanduel.com/research/nfl/picks)
+*   [Player Prop Bets](https://www.fanduel.com/research/nfl/best-prop-bets-today)
+*   [Fantasy Football News](https://www.fanduel.com/research/nfl/fantasy-football)
+*   [Fantasy Football Projections](https://www.fanduel.com/research/nfl/fantasy/dfs-projections)
+*   [Player News](https://www.fanduel.com/research/nfl/player-news)
+*   [Scores/Schedule](https://www.fanduel.com/research/nfl/scores)
+*   [NFL DFS](https://www.fanduel.com/contests/nfl)
+*   [DFS Picks](https://www.fanduel.com/research/nfl/dfs-picks)
+*   [Teams](https://sportsbook.fanduel.com/teams/nfl/teams)
+*   [Super Bowl Odds](https://sportsbook.fanduel.com/navigation/nfl?tab=super-bowl)
+*   [Super Bowl Predictions](https://www.fanduel.com/research/nfl/super-bowl-predictions-best-nfl-bets-picks-nfl-player-props-and-odds)
+*   [Player Fantasy Rankings](https://www.fanduel.com/fantasy/nfl/rankings)
+*   [Injuries](https://www.fanduel.com/research/nfl/player-news/injuries)
+*   [Fantasy Football Predictions](https://www.fanduel.com/research/nfl/fantasy-football-projections)
+*   [NFL Predictions](https://www.fanduel.com/research/nfl/predictions)
+*   [NFL Draft](https://www.fanduel.com/research/nfl/nfl-draft)
+*   [How to Bet on the NFL](https://www.fanduel.com/sports-betting-guide/how-to-bet-on-nfl)
+
+[![Image 3: NBA icon](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2F7a762c8a748288841c3b50792c8f8079ab49f44a-16x16.svg&w=100&q=100)NBA](https://www.fanduel.com/research/nba)
+
+Explore NBA
+
+*   [Home](https://www.fanduel.com/research/nba)
+*   [News](https://www.fanduel.com/research/nba/news)
+*   [Teams](https://sportsbook.fanduel.com/teams/nba/teams)
+*   [Odds](https://sportsbook.fanduel.com/navigation/nba)
+*   [Player Prop Bets](https://www.fanduel.com/research/nba/best-prop-bets-today)
+*   [NBA DFS](https://www.fanduel.com/contests/nba)
+*   [![Image 4: Projections icon](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2Fbd37cbf9686e5bcafc9d2592bf7db20e4ddd7432-800x800.svg&w=100&q=100)Projections](https://www.fanduel.com/research/nba/fantasy/dfs-projections)
+*   [Player News](https://www.fanduel.com/research/nba/player-news)
+*   [Game Updates](https://www.fanduel.com/research/nba/player-news/game-updates)
+*   [Injuries](https://www.fanduel.com/research/nba/player-news/injuries)
+*   [Lineups](https://www.fanduel.com/research/nba/player-news/lineups)
+*   [Transactions](https://www.fanduel.com/research/nba/player-news/transactions)
+*   [NBA Predictions](https://www.fanduel.com/research/nba/predictions)
+*   [Playoff Predictions](https://www.fanduel.com/research/nba/playoff-predictions)
+*   [How to Bet on NBA](https://www.fanduel.com/sports-betting-guide/how-to-bet-on-nba)
+
+[![Image 5: NCAAF icon](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2Fcc02f7f279882dc06f1fd902dd3a77a344e20f64-16x16.svg&w=100&q=100)NCAAF](https://fanduel.com/research/ncaaf)
+
+Explore NCAAF
+
+*   [Home](https://fanduel.com/research/ncaaf)
+*   [News](https://fanduel.com/research/ncaaf/news)
+*   [Odds](https://sportsbook.fanduel.com/navigation/ncaaf)
+*   [College Football Picks](https://fanduel.com/research/ncaaf/news)
+*   [College Football Predictions](https://www.fanduel.com/research/ncaaf/predictions)
+*   [National Championship Odds](https://sportsbook.fanduel.com/navigation/ncaaf?tab=national-championship)
+*   [Heisman Odds](https://sportsbook.fanduel.com/navigation/ncaaf?tab=heisman)
+*   [Fantasy College Football](https://www.fanduel.com/contests/cfb)
+*   [How to Bet on CFB](https://www.fanduel.com/sports-betting-guide/how-to-bet-on-college-football)
+
+[![Image 6: NHL icon](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2F4566ff77ec9db49428f58a78f5b78320df5b2fd2-16x16.svg&w=100&q=100)NHL](https://www.fanduel.com/research/nhl)
+
+Explore NHL
+
+*   [Home](https://www.fanduel.com/research/nhl)
+*   [News](https://www.fanduel.com/research/nhl/news)
+*   [Odds](https://sportsbook.fanduel.com/navigation/nhl)
+*   [Fantasy](https://www.fanduel.com/contests/nhl)
+*   [Projections](https://www.fanduel.com/research/nhl/fantasy/dfs-projections)
+*   [NHL Predictions](https://www.fanduel.com/research/nhl/predictions)
+*   [Player Prop Bets](https://www.fanduel.com/research/nhl/best-prop-bets-today)
+*   [Player News](https://www.fanduel.com/research/nhl/player-news)
+*   [Game Updates](https://www.fanduel.com/research/nhl/player-news/game-updates)
+*   [Injuries](https://www.fanduel.com/research/nhl/player-news/injuries)
+*   [Lineups](https://www.fanduel.com/research/nhl/player-news/lineups)
+*   [Transactions](https://www.fanduel.com/research/nhl/player-news/transactions)
+*   [How to Bet on NHL](https://www.fanduel.com/sports-betting-guide/how-to-bet-on-nhl)
+
+[![Image 7: MLB icon](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2F0a08a27ef1fd102c0ebad9e8857a610c47b1320f-16x17.svg&w=100&q=100)MLB](https://www.fanduel.com/research/mlb)
+
+Explore MLB
+
+*   [Home](https://www.fanduel.com/research/mlb)
+*   [MLB Betting Advice](https://www.fanduel.com/research/mlb/news)
+*   [Player Prop Bets](https://www.fanduel.com/research/mlb/best-prop-bets-today)
+*   [MLB Predictions](https://www.fanduel.com/research/mlb/predictions)
+*   [MLB Odds](https://sportsbook.fanduel.com/navigation/mlb)
+*   [Player News](https://www.fanduel.com/research/mlb/player-news)
+*   [DFS Projections](https://www.fanduel.com/research/mlb/fantasy/dfs-projections/batters)
+*   [Daily Fantasy](https://www.fanduel.com/contests/mlb)
+*   [Teams](https://sportsbook.fanduel.com/teams/mlb/teams)
+*   [Game Updates](https://www.fanduel.com/research/mlb/player-news/game-updates)
+*   [Injuries](https://www.fanduel.com/research/mlb/player-news/injuries)
+*   [Lineups](https://www.fanduel.com/research/mlb/player-news/lineups)
+*   [Transactions](https://www.fanduel.com/research/mlb/player-news/transactions)
+*   [World Series](https://www.fanduel.com/research/mlb/world-series-odds-picks-predictions)
+*   [How to Bet on MLB](https://www.fanduel.com/sports-betting-guide/how-to-bet-on-mlb)
+
+[![Image 8: FanDuel Promos icon](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2F688006ab926bd037ed68e90b283fbc751779f6d3-20x20.svg&w=100&q=100)FanDuel Promos](https://www.fanduel.com/research/fanduel-sportsbook-promo-codes)
+
+Explore FanDuel Promos
+
+*   [FanDuel Sportsbook Promos](https://sportsbook.fanduel.com/promotions)
+*   [FanDuel Sportsbook Welcome Offer](https://sportsbook.fanduel.com/promotions)
+
+[![Image 9: Email Sign-Up icon](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2Fbb432338dc019a5b340dcd4e6b32304461204979-18x17.svg&w=100&q=100)Email Sign-Up](https://www.fanduel.com/research/newsletter-signup)
+
+Explore Email Sign-Up
+
+*   [![Image 10: Sign up for the FanDuel Research daily email newsletter! icon](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2F7033eb2883d22c04b94a355c8bbbfefdb9e2afad-272x94.png&w=100&q=100)Sign up for the FanDuel Research daily email newsletter!](https://www.fanduel.com/research/newsletter-signup)
+
+More
+
+More
+
+*   [![Image 11: Horse Racing icon](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2Fc147e7f3b7b4fedf0818f8bcd88f4e1be013670e-16x16.svg&w=100&q=100)Horse Racing](https://www.fanduel.com/research/horse-racing)
+*   [![Image 12: NCAAB icon](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2F8877645a457f4b548a131eb1f11f968fe53e066c-16x16.svg&w=100&q=100)NCAAB](https://fanduel.com/research/ncaab)
+*   [![Image 13: Soccer icon](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2F7dd539f495a7e02df1d876060b973d8a08ebf2ca-16x16.svg&w=100&q=100)Soccer](https://www.fanduel.com/research/soccer)
+*   [![Image 14: WNBA icon](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2F833939938473d0fad0e0e0a06779dbfc986f8fde-25x24.svg&w=100&q=100)WNBA](https://www.fanduel.com/research/wnba)
+*   [![Image 15: F1 icon](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2F06dc95bb1e2f6c29d9c9f8be7418325edd448dec-16x15.svg&w=100&q=100)NASCAR](https://www.fanduel.com/research/nascar)
+*   [![Image 16: MMA icon](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2Fdc4e26e254ceaf47e7cbcf9126b2edbcf717f512-16x16.svg&w=100&q=100)UFC](https://www.fanduel.com/research/ufc)
+*   [![Image 17: Golf icon](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2F88f6a22891a4f2cd5ad1cbf673da2dcda3732ffc-16x17.svg&w=100&q=100)Golf](https://www.fanduel.com/research/pga)
+*   [![Image 18: Tennis icon](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2Fd859eb3ff31df350a48b8cfb91c2ebcffc789701-17x17.svg&w=100&q=100)Tennis](https://www.fanduel.com/research/tennis)
+*   [![Image 19: F1 icon](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2F06dc95bb1e2f6c29d9c9f8be7418325edd448dec-16x15.svg&w=100&q=100)F1](https://www.fanduel.com/research/f1)
+*   [![Image 20: Boxing icon](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2Fbf2a41cd360cab07861295459b78adf9d2cc2772-14x16.svg&w=100&q=100)Boxing](https://www.fanduel.com/research/boxing)
+*   [![Image 21: Casino icon](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2Fbd16b5afbebb4d2a620e3be364d885330956912f-17x17.svg&w=100&q=100)Casino](https://www.fanduel.com/research/casino)
+*   [![Image 22: Canada icon](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2Ffa6c559f40eec39c15081965a05f4f3a73d3523a-400x400.jpg&w=100&q=100)Canada](https://www.fanduel.com/research/canada)
+*   [![Image 23: Sports Betting 101 icon](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2F0e128bf71a553d180c9d3a9f6c75aa2f083eae58-835x835.svg&w=100&q=100)Sports Betting 101](https://www.fanduel.com/research/sports-betting-101)
+
+[![Image 24: Logo](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2Fc8e986e90721bd1b9f283a76ac2c19d25ce745b3-105x30.svg&w=256&q=100)](https://www.fanduel.com/research/)
+
+*   ![Image 25: NFL icon](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2Fa069bfa0ecd0625b6a556d1ba26df853987ebc40-16x16.svg&w=100&q=100)NFL  
+    *   [Home](https://www.fanduel.com/research/nfl)
+    *   [NFL News](https://www.fanduel.com/research/nfl/news)
+    *   [NFL Odds](https://sportsbook.fanduel.com/navigation/nfl)
+    *   [Fantasy Football News](https://www.fanduel.com/research/nfl/fantasy-football)
+    *   [Fantasy Football Projections](https://www.fanduel.com/research/nfl/fantasy/dfs-projections)
+    *   [NFL Player News](https://www.fanduel.com/research/nfl/player-news)
+    *   [Player Prop Bets](https://www.fanduel.com/research/nfl/best-prop-bets-today)
+    *   [NFL Picks](https://www.fanduel.com/research/nfl/picks)
+    *   [Scores/Schedule](https://www.fanduel.com/research/nfl/scores)
+    *   [NFL DFS](https://www.fanduel.com/contests/nfl)
+    *   [DFS Picks](https://www.fanduel.com/research/nfl/dfs-picks)
+    *   [Teams](https://sportsbook.fanduel.com/teams/nfl/teams)
+    *   [Super Bowl Predictions](https://www.fanduel.com/research/nfl/super-bowl-predictions-best-nfl-bets-picks-nfl-player-props-and-odds)
+    *   [Super Bowl Odds](https://sportsbook.fanduel.com/navigation/nfl?tab=super-bowl)
+    *   [Fantasy Rankings](https://fanduel.com/fantasy/nfl/rankings)
+    *   [Injuries](https://www.fanduel.com/research/nfl/player-news/injuries)
+    *   [Fantasy Football Predictions](https://www.fanduel.com/research/nfl/fantasy-football-projections)
+    *   [NFL Predictions](https://www.fanduel.com/research/nfl/predictions)
+    *   [NFL Draft](https://www.fanduel.com/research/nfl/nfl-draft)
+    *   [How to Bet on NFL](https://www.fanduel.com/sports-betting-guide/how-to-bet-on-nfl)
+
+*   ![Image 26: NBA icon](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2F7a762c8a748288841c3b50792c8f8079ab49f44a-16x16.svg&w=100&q=100)NBA  
+    *   [Home](https://www.fanduel.com/research/nba)
+    *   [News](https://www.fanduel.com/research/nba/news)
+    *   [Teams](https://sportsbook.fanduel.com/teams/nba/teams)
+    *   [Odds](https://sportsbook.fanduel.com/navigation/nba)
+    *   [Player Prop Bets](https://www.fanduel.com/research/nba/best-prop-bets-today)
+    *   [NBA DFS](https://www.fanduel.com/contests/nba)
+    *   [Projections](https://www.fanduel.com/research/nba/fantasy/dfs-projections)
+    *   [Player News](https://www.fanduel.com/research/nba/player-news)
+    *   [Game Updates](https://www.fanduel.com/research/nba/player-news/game-updates)
+    *   [Injuries](https://www.fanduel.com/research/nba/player-news/injuries)
+    *   [Lineups](https://www.fanduel.com/research/nba/player-news/lineups)
+    *   [Transactions](https://www.fanduel.com/research/nba/player-news/transactions)
+    *   [Predictions](http://www.fanduel.com/research/nba/predictions)
+    *   [Playoff Predictions](https://www.fanduel.com/research/nba/playoff-predictions)
+    *   [How to Bet on the NBA](https://www.fanduel.com/sports-betting-guide/how-to-bet-on-nba)
+
+*   ![Image 27: NCAAF icon](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2F4159595107263658b591fe45d40e716a68cec367-16x16.svg&w=100&q=100)NCAAF  
+    *   [Home](https://www.fanduel.com/research/ncaaf)
+    *   [News](https://fanduel.com/research/ncaaf/news)
+    *   [Odds](https://sportsbook.fanduel.com/navigation/ncaaf)
+    *   [College Football Picks](https://www.fanduel.com/research/ncaaf/college-football-picks)
+    *   [College Football Predictions](https://www.fanduel.com/research/ncaaf/predictions)
+    *   [National Championship Odds](https://sportsbook.fanduel.com/navigation/ncaaf?tab=national-championship)
+    *   [Heisman Odds](https://sportsbook.fanduel.com/navigation/ncaaf?tab=heisman)
+    *   [Fantasy College Football](https://www.fanduel.com/contests/cfb)
+    *   [How to Bet on CFB](https://www.fanduel.com/sports-betting-guide/how-to-bet-on-college-football)
+
+*   ![Image 28: NHL icon](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2F4566ff77ec9db49428f58a78f5b78320df5b2fd2-16x16.svg&w=100&q=100)NHL  
+    *   [Home](https://www.fanduel.com/research/nhl)
+    *   [News](https://www.fanduel.com/research/nhl/news)
+    *   [Odds](https://sportsbook.fanduel.com/navigation/nhl)
+    *   [Fantasy](https://www.fanduel.com/contests/nhl)
+    *   [Projections](https://fanduel.com/research/nhl/fantasy/dfs-projections)
+    *   [NHL Predictions](https://www.fanduel.com/research/nhl/predictions)
+    *   [Player Prop Bets](https://www.fanduel.com/research/nhl/best-prop-bets-today)
+    *   [Player News](https://www.fanduel.com/research/nhl/player-news)
+    *   [Game Updates](https://www.fanduel.com/research/nhl/player-news/game-updates)
+    *   [Injuries](https://www.fanduel.com/research/nhl/player-news/injuries)
+    *   [Lineups](https://www.fanduel.com/research/nhl/player-news/lineups)
+    *   [Transactions](https://www.fanduel.com/research/nhl/player-news/transactions)
+    *   [How to Bet on the NHL](https://www.fanduel.com/sports-betting-guide/how-to-bet-on-nhl)
+
+*   ![Image 29: NCAAB icon](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2F8877645a457f4b548a131eb1f11f968fe53e066c-16x16.svg&w=100&q=100)NCAAB  
+    *   [Home](https://www.fanduel.com/research/ncaab)
+    *   [March Madness](https://www.fanduel.com/research/ncaab/march-madness-odds-picks-predictions)
+    *   [CBB Betting Content](https://www.fanduel.com/research/ncaab/news)
+    *   [College Basketball Odds](https://sportsbook.fanduel.com/navigation/ncaab)
+    *   [College Basketball DFS](https://www.fanduel.com/contests/ncaab)
+    *   [NCAAB Predictions](https://www.fanduel.com/research/ncaab/predictions)
+
+*   ![Image 30: MLB icon](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2F0a08a27ef1fd102c0ebad9e8857a610c47b1320f-16x17.svg&w=100&q=100)MLB  
+    *   [Home](https://www.fanduel.com/research/mlb)
+    *   [MLB Betting Advice](https://www.fanduel.com/research/mlb/news)
+    *   [Player Prop Bets](https://www.fanduel.com/research/mlb/best-prop-bets-today)
+    *   [MLB Predictions](https://www.fanduel.com/research/mlb/predictions)
+    *   [MLB Odds](https://sportsbook.fanduel.com/navigation/mlb)
+    *   [Player News](https://www.fanduel.com/research/mlb/player-news)
+    *   [Daily Fantasy](https://www.fanduel.com/contests/mlb)
+    *   [DFS Projections](https://www.fanduel.com/research/mlb/fantasy/dfs-projections/batters)
+    *   [Teams](https://sportsbook.fanduel.com/teams/mlb/teams)
+    *   [Game Updates](https://www.fanduel.com/research/mlb/player-news/game-updates)
+    *   [Injuries](https://www.fanduel.com/research/mlb/player-news/injuries)
+    *   [Lineups](https://www.fanduel.com/research/mlb/player-news/lineups)
+    *   [Transactions](https://www.fanduel.com/research/mlb/player-news/transactions)
+    *   [World Series](https://www.fanduel.com/research/mlb/world-series-odds-picks-predictions)
+    *   [How to Bet on MLB](https://www.fanduel.com/sports-betting-guide/how-to-bet-on-mlb)
+
+*   ![Image 31: FanDuel Sportsbook Promos  icon](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2F1da192d6f350f345079c56ce58365b1f6f14ebe4-16x16.svg&w=100&q=100)FanDuel Sportsbook Promos   
+    *   [FanDuel Sportsbook Promos](https://www.fanduel.com/research/fanduel-sportsbook-promo-codes)
+    *   [FanDuel Sportsbook Welcome Offer](https://sportsbook.fanduel.com/promotions)
+
+*   ![Image 32: Horse Racing icon](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2F938f6db7d4ba79902192d304056a5e8dab97e778-16x16.svg&w=100&q=100)Horse Racing  
+    *   [Home](https://www.fanduel.com/research/horse-racing)
+    *   [Horse Racing Content](https://www.fanduel.com/research/horse-racing/news)
+    *   [Odds](https://racing.fanduel.com/)
+    *   [Upcoming Races](https://www.fanduel.com/research/horse-racing/picks)
+    *   [Track List](https://www.fanduel.com/research/horse-racing/tracks)
+    *   [Consensus Picks](https://www.fanduel.com/research/horse-racing/consensus-picks-tool)
+    *   [Belmont Stakes Odds](https://www.fanduel.com/belmont-stakes-odds)
+    *   [Belmont Stakes Betting](https://www.fanduel.com/belmont-stakes-betting)
+    *   [Breeders' Cup Betting](https://www.fanduel.com/breeders-cup-betting)
+    *   [Breeders' Cup Odds](https://www.fanduel.com/breeders-cup-odds)
+
+*   ![Image 33: Soccer icon](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2F7dd539f495a7e02df1d876060b973d8a08ebf2ca-16x16.svg&w=100&q=100)Soccer  
+    *   [Home](https://www.fanduel.com/research/soccer)
+    *   [Soccer Betting Content](https://www.fanduel.com/research/soccer/news)
+    *   [Soccer Odds](https://sportsbook.fanduel.com/soccer)
+    *   [Soccer DFS](https://www.fanduel.com/contests/soccer)
+    *   [Premier League Odds](https://sportsbook.fanduel.com/soccer/english-premier-league)
+    *   [World Cup Picks & Predictions](https://www.fanduel.com/research/soccer/world-cup)
+    *   [How to Bet on Soccer](https://www.fanduel.com/sports-betting-guide/how-to-bet-on-soccer)
+
+*   ![Image 34: NBA icon](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2F7a762c8a748288841c3b50792c8f8079ab49f44a-16x16.svg&w=100&q=100)WNBA  
+    *   [Home](https://www.fanduel.com/research/wnba)
+    *   [WNBA Content](https://www.fanduel.com/research/wnba/news)
+    *   [WNBA Odds](https://sportsbook.fanduel.com/navigation/wnba)
+    *   [WNBA Predictions](https://www.fanduel.com/research/wnba/predictions)
+
+*   ![Image 35: Golf icon](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2F88f6a22891a4f2cd5ad1cbf673da2dcda3732ffc-16x17.svg&w=100&q=100)Golf  
+    *   [Home](https://www.fanduel.com/research/pga)
+    *   [Golf Odds](https://sportsbook.fanduel.com/golf)
+    *   [Masters Odds](https://sportsbook.fanduel.com/golf/the-masters-2027)
+    *   [Projections](https://www.fanduel.com/research/pga/fantasy/daily-golf-projections)
+    *   [Golf Content](https://www.fanduel.com/research/pga/news)
+    *   [Golf DFS](https://www.fanduel.com/contests/pga/)
+    *   [How to Bet on Golf](https://www.fanduel.com/sports-betting-guide/how-to-bet-on-golf)
+
+*   ![Image 36: Tennis icon](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2Fd859eb3ff31df350a48b8cfb91c2ebcffc789701-17x17.svg&w=100&q=100)Tennis  
+    *   [Home](https://www.fanduel.com/research/tennis)
+    *   [Tennis Content](https://www.fanduel.com/research/tennis/news)
+    *   [Tennis Odds](https://sportsbook.fanduel.com/tennis)
+    *   [Grand Slam Odds](https://sportsbook.fanduel.com/tennis?tab=grand-slams)
+    *   [How to Bet on Tennis](https://www.fanduel.com/research/[slug])
+
+*   ![Image 37: F1 icon](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2F06dc95bb1e2f6c29d9c9f8be7418325edd448dec-16x15.svg&w=100&q=100)NASCAR  
+    *   [Home](https://www.fanduel.com/research/nascar)
+    *   [NASCAR Content](https://www.fanduel.com/research/nascar/news)
+    *   [NASCAR Odds](https://sportsbook.fanduel.com/motorsport)
+
+*   ![Image 38: MMA icon](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2Fdc4e26e254ceaf47e7cbcf9126b2edbcf717f512-16x16.svg&w=100&q=100)UFC  
+    *   [Home](https://www.fanduel.com/research/ufc)
+    *   [UFC Content](https://www.fanduel.com/research/ufc/news)
+    *   [UFC Odds](https://sportsbook.fanduel.com/mma)
+
+*   ![Image 39: Boxing icon](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2Fbf2a41cd360cab07861295459b78adf9d2cc2772-14x16.svg&w=100&q=100)Boxing  
+    *   [Home](https://www.fanduel.com/research/boxing)
+    *   [Boxing Content](https://www.fanduel.com/research/boxing/news)
+    *   [Boxing Odds](https://sportsbook.fanduel.com/boxing)
+
+*   ![Image 40: F1 icon](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2F06dc95bb1e2f6c29d9c9f8be7418325edd448dec-16x15.svg&w=100&q=100)F1  
+    *   [Home](https://www.fanduel.com/research/f1)
+    *   [F1 Content](https://www.fanduel.com/research/f1/news)
+    *   [F1 Odds](https://sportsbook.fanduel.com/motorsport?tab=formula-1)
+
+*   ![Image 41: Casino icon](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2Fbd16b5afbebb4d2a620e3be364d885330956912f-17x17.svg&w=100&q=100)Casino  
+    *   [Home](https://www.fanduel.com/research/casino)
+    *   [News](https://www.fanduel.com/research/casino/news)
+    *   [Casino Games](https://casino.fanduel.com/)
+    *   [How To Play](https://www.fanduel.com/casino/how-to-play-online-casino-games)
+
+*   ![Image 42: MMA icon](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2Fdc4e26e254ceaf47e7cbcf9126b2edbcf717f512-16x16.svg&w=100&q=100)MMA  
+    *   [Home](https://www.fanduel.com/research/mma)
+    *   [News](https://www.fanduel.com/research/mma/news)
+    *   [Odds](https://sportsbook.fanduel.com/mma)
+
+*   ![Image 43: Sports Betting 101 icon](https://www.fanduel.com/research/_next/image?url=%2Fresearch%2Fimages%2FfallbackImage.png&w=100&q=100)Canada  
+    *   [FanDuel Canada](https://www.fanduel.com/research/canada)
+
+*   ![Image 44: Sports Betting 101 icon](https://www.fanduel.com/research/_next/image?url=%2Fresearch%2Fimages%2FfallbackImage.png&w=100&q=100)Sports Betting 101  
+
+*   ![Image 45: Email Sign-Up icon](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2F0437eb3ec427dd2fb8634859b5f086ec151519c1-18x17.svg&w=100&q=100)Email Sign-Up  
+
+![Image 46: NBA icon](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2F7a762c8a748288841c3b50792c8f8079ab49f44a-16x16.svg&w=100&q=100)NBA News
+[Home](https://www.fanduel.com/research/nba)[News](https://www.fanduel.com/research/nba/news)[Teams](https://sportsbook.fanduel.com/teams/nba/teams)[Odds](https://sportsbook.fanduel.com/navigation/nba)[Player Prop Bets](https://www.fanduel.com/research/nba/best-prop-bets-today)[NBA DFS](https://www.fanduel.com/contests/nba)[Projections](https://www.fanduel.com/research/nba/fantasy/dfs-projections)[Player News](https://www.fanduel.com/research/nba/player-news)[Game Updates](https://www.fanduel.com/research/nba/player-news/game-updates)[Injuries](https://www.fanduel.com/research/nba/player-news/injuries)[Lineups](https://www.fanduel.com/research/nba/player-news/lineups)[Transactions](https://www.fanduel.com/research/nba/player-news/transactions)[Predictions](http://www.fanduel.com/research/nba/predictions)[Playoff Predictions](https://www.fanduel.com/research/nba/playoff-predictions)[How to Bet on the NBA](https://www.fanduel.com/sports-betting-guide/how-to-bet-on-nba)
 
 START YOUR OWN WINNING STREAK
-![Player Image](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2F9ea2cf5a2cf74c2d84114cfa340079163402773b-4006x2048.png%3Fw%3D200&w=330&q=100)
-![SportsBookLogo](https://www.fanduel.com/research/_next/image?url=%2Fresearch%2F_next%2Fstatic%2Fmedia%2FsportsbookLogo.37db1646.svg&w=400&q=100)
-[ See Promos ChevronRight ](https://sportsbook.fanduel.com/promotions)
+
+![Image 47: Player Image](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2F9ea2cf5a2cf74c2d84114cfa340079163402773b-4006x2048.png%3Fw%3D200&w=330&q=100)
+
+![Image 48: SportsBookLogo](https://www.fanduel.com/research/_next/image?url=%2Fresearch%2F_next%2Fstatic%2Fmedia%2FsportsbookLogo.37db1646.svg&w=400&q=100)
+
+[See Promos](https://sportsbook.fanduel.com/promotions)
+
+![Image 49: Chevrons Texture](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2Fe0b0a425fa82026919c0e289dd2624c153536b20-485x66.png&w=1080&q=100)
+
+1.   [FanDuel Research](https://www.fanduel.com/research/)&gt;
+2.   [NBA](https://www.fanduel.com/research/nba)&gt;
+3.   NBA Predictions, Odds and Betting Lines - January 1
+
 [NBA](https://www.fanduel.com/research/nba)
 # NBA Predictions, Odds and Betting Lines - January 1
-![Data Skrive](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2F5bf66359537e46d3f0bcc0cc0296fab977a47316-800x800.png%3Fw%3D42%26h%3D42&w=100&q=100)
-[Data Skrive](https://www.fanduel.com/research/author/data-skrive)
-21h
-Link
-![NBA Predictions, Odds and Betting Lines - January 1](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2F141db6574a7629a6dafd1a5814874cbb181e6a99-6276x4186.jpg%3Frect%3D0%2C541%2C6276%2C3105%26w%3D964%26h%3D477&w=1920&q=100)
-In one of the many exciting matchups on the NBA schedule today, the Orlando Magic and the Detroit Pistons take the floor at Little Caesars Arena.
-Ready to dive in the odds for today's NBA action? Let's break down them together.
-### Washington Wizards vs. San Antonio Spurs
-  * **Projected Favorite:** Spurs (80.49% win probability)
-  * **Spread:** Spurs (-11.5)
-  * **Total:** 216.5
-  * **Moneyline:** Spurs -600, Wizards +450
-  * **Time:** 5:00 PM ET
-  * **TV Channel:** NBA TV, MNMT, Monumental+, DAZN-SAS
 
+![Image 50: Data Skrive](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2F5bf66359537e46d3f0bcc0cc0296fab977a47316-800x800.png%3Fw%3D42%26h%3D42&w=100&q=100)
+
+[Data Skrive](https://www.fanduel.com/research/author/data-skrive)
+
+21h
+
+Subscribe to our newsletter
+
+Subscribe
+
+- [x] 
+
+I confirm I am 21+ years of age 
+
+![Image 51: NBA Predictions, Odds and Betting Lines - January 1](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2F141db6574a7629a6dafd1a5814874cbb181e6a99-6276x4186.jpg%3Frect%3D0%2C541%2C6276%2C3105%26w%3D964%26h%3D477&w=1920&q=100)
+
+In one of the many exciting matchups on the NBA schedule today, the Orlando Magic and the Detroit Pistons take the floor at Little Caesars Arena.
+
+Ready to dive in the odds for today's NBA action? Let's break down them together.
+
+### Washington Wizards vs. San Antonio Spurs
+
+*   **Projected Favorite:** Spurs (80.49% win probability)
+*   **Spread:** Spurs (-11.5)
+*   **Total:** 216.5
+*   **Moneyline:** Spurs -600, Wizards +450
+*   **Time:** 5:00 PM ET
+*   **TV Channel:** NBA TV, MNMT, Monumental+, DAZN-SAS
 
 [Bet on Washington Wizards vs. San Antonio Spurs with FanDuel Sportsbook.](https://sportsbook.fanduel.com/navigation/nba)
-### Toronto Raptors vs. Los Angeles Clippers
-  * **Projected Favorite:** Raptors (79.66% win probability)
-  * **Spread:** Raptors (-9.5)
-  * **Total:** 218.5
-  * **Moneyline:** Raptors -400, Clippers +315
-  * **Time:** 7:30 PM ET
-  * **TV Channel:** TSN, TSN+, ClipperVision
 
+### Toronto Raptors vs. Los Angeles Clippers
+
+*   **Projected Favorite:** Raptors (79.66% win probability)
+*   **Spread:** Raptors (-9.5)
+*   **Total:** 218.5
+*   **Moneyline:** Raptors -400, Clippers +315
+*   **Time:** 7:30 PM ET
+*   **TV Channel:** TSN, TSN+, ClipperVision
 
 [Bet on Toronto Raptors vs. Los Angeles Clippers with FanDuel Sportsbook.](https://sportsbook.fanduel.com/navigation/nba)
-### Detroit Pistons vs. Orlando Magic
-  * **Projected Favorite:** Pistons (75.24% win probability)
-  * **Spread:** Pistons (-6.5)
-  * **Total:** 211.5
-  * **Moneyline:** Pistons -245, Magic +200
-  * **Time:** 7:30 PM ET
-  * **TV Channel:** WMYD, DAZN-DET, WRDQ, DAZN-ORL
 
+### Detroit Pistons vs. Orlando Magic
+
+*   **Projected Favorite:** Pistons (75.24% win probability)
+*   **Spread:** Pistons (-6.5)
+*   **Total:** 211.5
+*   **Moneyline:** Pistons -245, Magic +200
+*   **Time:** 7:30 PM ET
+*   **TV Channel:** WMYD, DAZN-DET, WRDQ, DAZN-ORL
 
 [Bet on Detroit Pistons vs. Orlando Magic with FanDuel Sportsbook.](https://sportsbook.fanduel.com/navigation/nba)
-### Milwaukee Bucks vs. Philadelphia 76ers
-  * **Projected Favorite:** 76ers (78.10% win probability)
-  * **Spread:** 76ers (-12.5)
-  * **Total:** 229.5
-  * **Moneyline:** 76ers -590, Bucks +440
-  * **Time:** 8:00 PM ET
-  * **TV Channel:** WCGV, Bucks+, NBCS-PH, PCK-PHI
 
+### Milwaukee Bucks vs. Philadelphia 76ers
+
+*   **Projected Favorite:** 76ers (78.10% win probability)
+*   **Spread:** 76ers (-12.5)
+*   **Total:** 229.5
+*   **Moneyline:** 76ers -590, Bucks +440
+*   **Time:** 8:00 PM ET
+*   **TV Channel:** WCGV, Bucks+, NBCS-PH, PCK-PHI
 
 [Bet on Milwaukee Bucks vs. Philadelphia 76ers with FanDuel Sportsbook.](https://sportsbook.fanduel.com/navigation/nba)
-### Houston Rockets vs. Dallas Mavericks
-  * **Projected Favorite:** Rockets (74.57% win probability)
-  * **Spread:** Rockets (-13.5)
-  * **Total:** 219.5
-  * **Moneyline:** Rockets -750, Mavericks +530
-  * **Time:** 8:30 PM ET
-  * **TV Channel:** NBA TV, SCHN, SCHN+, KFAA, MavsTV
 
+### Houston Rockets vs. Dallas Mavericks
+
+*   **Projected Favorite:** Rockets (74.57% win probability)
+*   **Spread:** Rockets (-13.5)
+*   **Total:** 219.5
+*   **Moneyline:** Rockets -750, Mavericks +530
+*   **Time:** 8:30 PM ET
+*   **TV Channel:** NBA TV, SCHN, SCHN+, KFAA, MavsTV
 
 [Bet on Houston Rockets vs. Dallas Mavericks with FanDuel Sportsbook.](https://sportsbook.fanduel.com/navigation/nba)
-### Utah Jazz vs. Boston Celtics
-  * **Projected Favorite:** Celtics (80.90% win probability)
-  * **Spread:** Celtics (-7.5)
-  * **Total:** 223.5
-  * **Moneyline:** Celtics -300, Jazz +245
-  * **Time:** 9:30 PM ET
-  * **TV Channel:** KJZZ, Jazz+, NBCS-BOS, PCK-BOS
 
+### Utah Jazz vs. Boston Celtics
+
+*   **Projected Favorite:** Celtics (80.90% win probability)
+*   **Spread:** Celtics (-7.5)
+*   **Total:** 223.5
+*   **Moneyline:** Celtics -300, Jazz +245
+*   **Time:** 9:30 PM ET
+*   **TV Channel:** KJZZ, Jazz+, NBCS-BOS, PCK-BOS
 
 [Bet on Utah Jazz vs. Boston Celtics with FanDuel Sportsbook.](https://sportsbook.fanduel.com/navigation/nba)
+
 _All NBA win probability predictions and picks are according to numberFire._
+
 For more NBA betting insights, check out [FanDuel Research's NBA home page](https://fanduel.com/research/nba).
-_Sign up for[FanDuel Sportsbook](https://servedby.flashtalking.com/click/8/307307;11218157;369307;211;0/?ft_width=1&ft_height=1&gdpr=${GDPR}&gdpr_consent=${GDPR_CONSENT_78}&us_privacy=${US_PRIVACY}&url=46072759) and [FanDuel Daily Fantasy](https://servedby.flashtalking.com/click/8/270261;9559798;369307;211;0/?gdpr=$%7BGDPR%7D&gdpr_consent=$%7BGDPR_CONSENT_78%7D&us_privacy=$%7BUS_PRIVACY%7D&force_transparent=true&url=https://www.fanduel.com/contests) today!_
+
+_Sign up for [FanDuel Sportsbook](https://servedby.flashtalking.com/click/8/307307;11218157;369307;211;0/?ft\_width=1&ft\_height=1&gdpr=${GDPR}&gdpr\_consent=${GDPR\_CONSENT\_78}&us\_privacy=${US\_PRIVACY}&url=46072759) and [FanDuel Daily Fantasy](https://servedby.flashtalking.com/click/8/270261;9559798;369307;211;0/?gdpr=$%7BGDPR%7D&gdpr\_consent=$%7BGDPR\_CONSENT\_78%7D&us\_privacy=$%7BUS\_PRIVACY%7D&force\_transparent=true&url=https://www.fanduel.com/contests) today!_
+
 Watch FanDuel TV's NBA show "Run It Back" with Lou Williams, Michelle Beadle, DeMarcus "Boogie" Cousins and Chandler Parsons weekdays at 10am ET on [FanDuel TV](https://www.fanduel.com/watch), the [Run It Back YouTube page](https://www.youtube.com/@RunItBackFDTV), or download the podcast here: [fanduel.com/research/tv-and-podcast](https://fanduel.com/research/tv-and-podcast).
-Link
+
+### Subscribe to our newsletter
+
+Want more stories like this?
+
+Sign up to our newsletter to receive the latest news.
+
+Subscribe
+
+- [x] 
+
+I confirm I am 21+ years of age 
+
+![Image 52: Newsletter Signup](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2Fd34479175d292388a6afc16815185708ec0cc379-211x239.png&w=500&q=100)
+
+![Image 53: Newsletter Signup](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2F81be23f1213fe1f1abcd32df8617b44c52ac80cd-281x239.png&w=640&q=100)
+
+### Recent Stories
+
+[Oilers vs Red Wings NHL Prediction, Odds, Picks, Best Bets for Jan. 2](https://www.fanduel.com/research/oilers-vs-red-wings-prediction-nhl-odds-1-2-2027)
+
+1h
+
+![Image 54: Oilers vs Red Wings NHL Prediction, Odds, Picks, Best Bets for Jan. 2](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2F5a0b731b1c65eaca8ee051c0e2ade620f61214f6-4859x3239.jpg%3Frect%3D0%2C303%2C4859%2C2634%26w%3D332%26h%3D180&w=330&q=100)
+
+[NFL Picks for Saturday: 3 Predictions and Prop Bets for Tomorrow's Games (Jan. 2)](https://www.fanduel.com/research/nfl-picks-saturday-predictions-prop-bets-jan-2)
+
+4h
+
+![Image 55: NFL Picks for Saturday: 3 Predictions and Prop Bets for Tomorrow's Games (Jan. 2)](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2Ff08c28a4efe11dad8ecb1d3825df360294de98ab-5788x3859.jpg%3Frect%3D549%2C0%2C4572%2C2479%26w%3D332%26h%3D180&w=330&q=100)
+
+[Georgia vs. BYU Picks and Prediction for Today](https://www.fanduel.com/research/georgia-vs-byu-picks-prediction-today-jan-1)
+
+4h
+
+![Image 56: Georgia vs. BYU Picks and Prediction for Today](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2F356640984783802fdf7da1060fc5124a85db84e6-4974x3314.jpg%3Frect%3D304%2C26%2C4670%2C2532%26w%3D332%26h%3D180&w=330&q=100)
+
+[J.K. Dobbins Fantasy Football Week 17: Stats and Projections vs. Commanders](https://www.fanduel.com/research/j-k-dobbins-nfl-fantasy-week-17-vs-commanders-2026)
+
+6h
+
+![Image 57: J.K. Dobbins Fantasy Football Week 17: Stats and Projections vs. Commanders](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2Ff037cf18055774c646c041be4f2a98142773a852-4498x2999.jpg%3Frect%3D0%2C281%2C4498%2C2439%26w%3D332%26h%3D180&w=330&q=100)
+
+[FanDuel New Customer Promo: Bet $5 for Four Days, Get $200 in Bonus Bets](https://www.fanduel.com/research/fanduel-new-customer-promo-bet-5-for-four-days-get-200-in-bonus-bets)
+
+7h
+
+![Image 58: FanDuel New Customer Promo: Bet $5 for Four Days, Get $200 in Bonus Bets](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2F147b3fb015d6fd2a1feb284c41afeb9cbcdefd53-600x300.jpg%3Frect%3D24%2C0%2C553%2C300%26w%3D332%26h%3D180&w=330&q=100)
+
+[NBA Props Today: 3 Best NBA Player Prop Bets for Friday, Jan. 1](https://www.fanduel.com/research/nba-props-today-friday-jan-1)
+
+7h
+
+![Image 59: NBA Props Today: 3 Best NBA Player Prop Bets for Friday, Jan. 1](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2F89d09b2bc3cb5d38a68cf7dee1ce8d99c872726b-5811x3874.jpg%3Frect%3D97%2C0%2C5618%2C3046%26w%3D332%26h%3D180&w=330&q=100)
+
+Show more news
+
+## Featured Promos
+
+[View All](https://sportsbook.fanduel.com/promotions)
+
+![Image 60: Refer-A-Friend Get Bonus Bets](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fd1m565i184w2i9.cloudfront.net%2Fcpp%2Ffd%2F2026%2F9%2F29%2F2026-09-29_18-54-00_600x300.jpg&w=1920&q=100)
+
+[More Info](https://ar.sportsbook.fanduel.com/promotions?promoCode=RAF010127STAT)[Invite friends](https://sportsbook.fanduel.com/refer)
+
+![Image 61: Real Community Picks](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fd1m565i184w2i9.cloudfront.net%2Fcpp%2Ffd%2F2026%2F10%2F30%2F2026-10-30_19-13-12_600x300.jpg&w=1920&q=100)
+
+[More Info](https://oh.sportsbook.fanduel.com/promotions?promoCode=REALCMPKST0101)[Bet the Picks Now](https://sportsbook.fanduel.com/addToBetslip?marketId[0]=42.631967214&selectionId[0]=673399&marketId[1]=42.631967197&selectionId[1]=484725&marketId[2]=42.631967208&selectionId[2]=567122)
+
+![Image 62: Track Your Bets on Prime Video](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fd1m565i184w2i9.cloudfront.net%2Fcpp%2Ffd%2F2026%2F10%2F23%2F2026-10-23_19-47-59_600x300.jpg&w=1920&q=100)
+
+[More Info](https://nj.sportsbook.fanduel.com/promotions?promoCode=NBAPRIMEST26)[Learn More](https://watch.amazon.com/settings?page=bettracking&ref_=fanduelingress)
+
+![Image 63: Bet $5, Get $50 for 4 days](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fd1m565i184w2i9.cloudfront.net%2Fcpp%2Ffd%2F2026%2F12%2F28%2F2026-12-28_15-47-56_600x300.jpg&w=1920&q=100)
+
+[More Info](https://tn.sportsbook.fanduel.com/promotions?promoCode=ACQB5G200BB0101)[Join Now](https://va.sportsbook.fanduel.com/login?external-referrer-next=promotions%3FpromoCode%3DACQB5G200BB0101)
+
 ## More Articles You May Like
+
 [NBA](https://www.fanduel.com/research/nba)
 ## [NBA Props Today: 3 Best NBA Player Prop Bets for Friday, Jan. 1](https://www.fanduel.com/research/nba-props-today-friday-jan-1)
+
 7h
+
 NBA player prop bets for today. What are the best NBA props for Friday, Jan
-[](https://www.fanduel.com/research/nba-props-today-friday-jan-1)
+
+[![Image 64: NBA Props Today: 3 Best NBA Player Prop Bets for Friday, Jan. 1](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2F89d09b2bc3cb5d38a68cf7dee1ce8d99c872726b-5811x3874.jpg%3Frect%3D0%2C86%2C5811%2C2875%26w%3D964%26h%3D477&w=1920&q=100)](https://www.fanduel.com/research/nba-props-today-friday-jan-1)
+
 [NBA](https://www.fanduel.com/research/nba)
 ## [Pistons vs. Magic Prediction, Odds, Picks, Best Bets for Jan. 1](https://www.fanduel.com/research/pistons-vs-magic-prediction-nba-odds-spread-best-bets-for-1-1-2027)
+
 15h
+
 Find Pistons vs. Magic predictions, betting odds, moneyline, spread, over/under and more for the Jan. 1 NBA matchup.
-[](https://www.fanduel.com/research/pistons-vs-magic-prediction-nba-odds-spread-best-bets-for-1-1-2027)
+
+[![Image 65: Pistons vs. Magic Prediction, Odds, Picks, Best Bets for Jan. 1](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2F21d06131844c97f2fd95bfd8d12eb442a8d6ff23-4880x3254.jpg%3Frect%3D0%2C420%2C4880%2C2415%26w%3D964%26h%3D477&w=1920&q=100)](https://www.fanduel.com/research/pistons-vs-magic-prediction-nba-odds-spread-best-bets-for-1-1-2027)
+
 [NBA](https://www.fanduel.com/research/nba)
 ## [Raptors vs. Clippers Prediction, Odds, Picks, Best Bets for Jan. 1](https://www.fanduel.com/research/raptors-vs-clippers-prediction-nba-odds-spread-best-bets-for-1-1-2027)
+
 15h
+
 Find Raptors vs. Clippers predictions, betting odds, moneyline, spread, over/under and more for the Jan. 1 NBA matchup.
-[](https://www.fanduel.com/research/raptors-vs-clippers-prediction-nba-odds-spread-best-bets-for-1-1-2027)
+
+[![Image 66: Raptors vs. Clippers Prediction, Odds, Picks, Best Bets for Jan. 1](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2F6b5597bdbb4a8891379c3e076952aad29980b593-6377x4252.jpg%3Frect%3D0%2C549%2C6377%2C3155%26w%3D964%26h%3D477&w=1920&q=100)](https://www.fanduel.com/research/raptors-vs-clippers-prediction-nba-odds-spread-best-bets-for-1-1-2027)
+
 [NBA](https://www.fanduel.com/research/nba)
 ## [Wizards vs. Spurs Prediction, Odds, Picks, Best Bets for Jan. 1](https://www.fanduel.com/research/wizards-vs-spurs-prediction-nba-odds-spread-best-bets-for-1-1-2027)
+
 15h
+
 Find Wizards vs. Spurs predictions, betting odds, moneyline, spread, over/under and more for the Jan. 1 NBA matchup.
-[](https://www.fanduel.com/research/wizards-vs-spurs-prediction-nba-odds-spread-best-bets-for-1-1-2027)
+
+[![Image 67: Wizards vs. Spurs Prediction, Odds, Picks, Best Bets for Jan. 1](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2Fd1f9e560976bf62c2f250bd398290ce7d274b303-8256x5504.jpg%3Frect%3D0%2C710%2C8256%2C4085%26w%3D964%26h%3D477&w=1920&q=100)](https://www.fanduel.com/research/wizards-vs-spurs-prediction-nba-odds-spread-best-bets-for-1-1-2027)
+
+*   ### ABOUT
+
+*   [Support](https://support.fanduel.com/)
+*   [About FanDuel](https://www.fanduel.com/about)
+*   [What's New on Sportsbook](https://www.fanduel.com/whats-new-nfl)
+*   [Betting Guides](https://www.fanduel.com/sports-betting-guide)
+*   [How It Works](https://www.fanduel.com/daily-fantasy-sports)
+*   [Rules & Scoring](https://www.fanduel.com/rules)
+*   [Responsible Play](https://www.fanduel.com/responsible-play)
+*   [Modern Slavery Statement](https://www.flutter.com/operating-responsibly/modern-slavery-statement)
+*   [Legal Sports Betting Map](https://www.fanduel.com/legal-sports-betting-us-map)
+*   [Affiliates](https://www.fanduel.com/)
+*   [Sitemap](https://www.fanduel.com/research/sitemap)
+
+*   ### SPORTSBOOK ODDS
+
+*   [NFL Odds](https://sportsbook.fanduel.com/navigation/nfl)
+*   [Super Bowl Odds](https://sportsbook.fanduel.com/navigation/nfl?tab=super-bowl)
+*   [NBA Odds](https://sportsbook.fanduel.com/navigation/nba)
+*   [MLB Odds](https://sportsbook.fanduel.com/navigation/mlb)
+*   [College Football Odds](https://sportsbook.fanduel.com/navigation/ncaaf)
+*   [College Basketball Odds](https://sportsbook.fanduel.com/navigation/ncaab)
+*   [March Madness Odds](https://sportsbook.fanduel.com/navigation/ncaab?tab=march-madness)
+*   [NHL Odds](https://sportsbook.fanduel.com/navigation/nhl)
+*   [Golf Odds](https://sportsbook.fanduel.com/golf)
+*   [The Masters Odds](https://sportsbook.fanduel.com/navigation/pga?tab=the-masters)
+*   [UFC Odds](https://sportsbook.fanduel.com/mma)
+*   [Soccer Odds](https://sportsbook.fanduel.com/soccer)
+*   [NASCAR Odds](https://sportsbook.fanduel.com/motorsport)
+*   [World Series Odds](https://sportsbook.fanduel.com/navigation/mlb?tab=world-series)
+*   [CFB Playoff National Championship Odds](https://sportsbook.fanduel.com/navigation/ncaaf?tab=national-championship)
+
+*   ### FANDUEL SPORTS BETTING STATES
+
+*   [FanDuel Sportsbook AR](https://www.fanduel.com/sportsbook-ar-oaklawn)
+*   [FanDuel Sportsbook AZ](https://www.fanduel.com/sportsbook-az)
+*   [FanDuel Sportsbook CA](https://www.fanduel.com/sportsbook-ca)
+*   [FanDuel Sportsbook CO](https://www.fanduel.com/sportsbook-co)
+*   [FanDuel Sportsbook CT](https://www.fanduel.com/sportsbook-ct)
+*   [FanDuel Sportsbook DC](https://www.fanduel.com/sportsbook-dc)
+*   [FanDuel Sportsbook IA](https://www.fanduel.com/sportsbook-ia)
+*   [FanDuel Sportsbook IL](https://www.fanduel.com/sportsbook-il)
+*   [FanDuel Sportsbook IN](https://www.fanduel.com/sportsbook-in)
+*   [FanDuel Sportsbook LA](https://www.fanduel.com/sportsbook-la)
+*   [FanDuel Sportsbook MA](https://www.fanduel.com/sportsbook-ma)
+*   [FanDuel Sportsbook MI](https://www.fanduel.com/sportsbook-mi)
+*   [FanDuel Sportsbook NC](https://www.fanduel.com/sportsbook-nc)
+*   [FanDuel Sportsbook NJ](https://sportsbook.fanduel.com/)
+*   [FanDuel Sportsbook NY](https://www.fanduel.com/sportsbook-ny)
+*   [FanDuel Sportsbook OH](https://www.fanduel.com/sportsbook-oh)
+*   [FanDuel Sportsbook PA](https://www.fanduel.com/sportsbook-pa)
+*   [FanDuel Sportsbook TN](https://www.fanduel.com/sportsbook-tn)
+*   [FanDuel Sportsbook VA](https://www.fanduel.com/sportsbook-va)
+*   [FanDuel Sportsbook VT](https://www.fanduel.com/sportsbook-vt)
+*   [FanDuel Sportsbook WV](https://www.fanduel.com/sportsbook-wv)
+
+*   ### FANDUEL NEWS
+
+*   [NFL](https://www.fanduel.com/research/nfl)
+*   [NBA](https://www.fanduel.com/research/nba)
+*   [College Basketball](https://www.fanduel.com/research/ncaab)
+*   [NHL](https://www.fanduel.com/research/nhl)
+*   [UFC](https://www.fanduel.com/research/ufc)
+*   [Soccer](https://www.fanduel.com/research/soccer)
+*   [Casino](https://www.fanduel.com/research/casino)
+
+*   ### FANDUEL GROUP PRODUCTS
+
+*   [FanDuel Sportsbook](https://sportsbook.fanduel.com/)
+*   [TVG](https://www.tvg.com/)
+*   [FanDuel Casino](https://casino.fanduel.com/)
+*   [FanDuel Racing](https://racing.fanduel.com/)
+*   [FanDuel Faceoff](https://www.fanduel.com/faceoff)
+*   [FanDuel Predicts](https://www.fanduel.com/predicts)
+
+*   ### FANTASY SPORTS
+
+*   [NFL](https://www.fanduel.com/fantasy-football)
+*   [NHL](https://www.fanduel.com/fantasy-hockey)
+*   [MLB](https://www.fanduel.com/fantasy-baseball)
+*   [Soccer](https://www.fanduel.com/soccer)
+*   [CFB](https://www.fanduel.com/college-football-training-guide)
+*   [Golf](https://www.fanduel.com/fantasy-golf)
+*   [Tennis](https://www.fanduel.com/tennis-guide)
+*   [NASCAR](https://www.fanduel.com/fantasy-nascar)
+*   [WNBA](https://www.fanduel.com/fantasy-wnba)
+*   [CBB](https://www.fanduel.com/college-basketball-training-guide)
+
+*   ### FANDUEL APPS
+
+*   [Fantasy (iOS)](https://itunes.apple.com/us/app/fanduel-fantasy-football/id599664106?mt=8)
+*   [Sportsbook & Fantasy (Android)](https://www.fanduel.com/android)
+*   [Sportsbook (iOS)](https://itunes.apple.com/us/app/fanduel-sportsbook/id1413721906?mt=8)
+*   [Sportsbook (Android)](https://www.fanduel.com/android)
+
+*   ### NFL SPORTSBOOK BETTING
+
+*   [2026 Best FanDuel Sportsbook Promos](https://www.fanduel.com/best-promo-code)
+*   [NFL Betting](https://sportsbook.fanduel.com/navigation/nfl)
+*   [NFL Picks](https://www.fanduel.com/research/nfl/picks)
+*   [2025 NFL Team Power Rankings](https://www.fanduel.com/sbk/nfl-power-rankings)
+*   [NFL Team Schedules & Odds](https://sportsbook.fanduel.com/teams/nfl/teams)
+
+*   ### FANDUEL CASINO
+
+*   [Online Slots](https://casino.fanduel.com/c/slots)
+*   [New Casino Games](https://casino.fanduel.com/c/new)
+*   [Blackjack Online](https://casino.fanduel.com/c/blackjack)
+*   [Live Dealer Casino](https://casino.fanduel.com/c/livecasino)
+*   [Online Roulette](https://casino.fanduel.com/c/roulette)
+*   [Online Table Games](https://casino.fanduel.com/c/table)
+*   [FanDuel Casino Promo Codes](https://casino.fanduel.com/promotions)
+
+*   ### FOLLOW FANDUEL
+
+*   [Facebook](https://facebook.com/fanduel)
+*   [Twitter](https://twitter.com/FanDuel)
+*   [Instagram](https://www.instagram.com/FanDuel/)
+*   [YouTube](https://www.youtube.com/channel/UCbPP6F-3ASqkBkT9Obro-TQ)
+*   [Snapchat](https://www.snapchat.com/add/fanduel)
+
+*   [Careers](https://www.fanduel.careers/)
+*   [Governance](https://www.fanduel.com/legal)
+*   [Trust & Safety](https://www.fanduel.com/trust)
+*   [Bill of Rights](https://www.fanduel.com/bill-of-rights)
+*   [Privacy Policy](https://www.fanduel.com/privacy)
+*   [California Privacy Rights](https://www.fanduel.com/privacy#privacy_section_9)
+*   [Terms of Use](https://www.fanduel.com/termsofuse)
+*   [Your Privacy Choices](https://privacy.fanduel.com/dont_sell)
+*   [Modern Slavery Statement](https://www.flutter.com/operating-responsibly/modern-slavery-statement)
+*   [Press & Media](https://www.fanduel.com/about/news)
+
+© Betfair Interactive US LLC, 2027
+
+Gambling Problem? Call![Image 68: One Eight Hundred G A M B L E R](https://cdn.sanity.io/images/pbwem9y5/fanduel_marketing_production/06b870aaf8c5e6b4ea9b3db90527d34e9144ad34-87x10.png?fit=max&w=600&h=600)or![Image 69: One Eight Hundred My Reset](https://cdn.sanity.io/images/pbwem9y5/fanduel_marketing_production/c09e98cd9ff32c26d08d935739e6339aef50a4a9-87x8.png). Call![Image 70: Eight Eight Eight Seven Eight Nine Seven Seven Seven Seven](https://cdn.sanity.io/images/pbwem9y5/fanduel_marketing_production/a60b10d5292d0694bca33412097898ceb46beaa2-81x10.png?fit=max&w=600&h=600)or visit[ccpg.org/chat](https://ccpg.org/chat)(CT). Hope is here.[GamblingHelpLineMA.org](https://gamblinghelplinema.org/)or call![Image 71: Eight Hundred Three Two Seven Five Zero Five Zero](https://cdn.sanity.io/images/pbwem9y5/fanduel_marketing_production/b339733068af2b92ac9fc0a7fc726d0e207b686f-83x12.png?fit=max&w=600&h=600)for 24/7 support (MA). Visit[www.mdgamblinghelp.org](https://www.mdgamblinghelp.org/)(MD). Call![Image 72: Eight Seven Seven Eight H O P E N Y](https://cdn.sanity.io/images/pbwem9y5/fanduel_marketing_production/f4f96326463e6e46e182b387887c45136c88111b-89x10.png?fit=max&w=1200&h=1200)or text HOPENY (467369) (NY). 21+ (18+ D.C., WY) and present in select states (for KS, in affiliation with Kansas Star Casino). Call![Image 73: One Eight Seven Seven Seven Seven Zero Seven Eight Six Seven](https://cdn.sanity.io/images/pbwem9y5/fanduel_marketing_production/3569e988fe6c9c6016f2025af80305ad425a0afd-81x8.png)(LA).
+
+Persons under 21 are not permitted to engage in sports wagering. For customer support please[contact us](https://sportsbook.fanduel.com/support).
+
+[![Image 74: ROGA](https://cdn.sanity.io/images/pbwem9y5/ch_production/83fa764e05224a943f9e798ecc699768c087927e-200x200.webp)](https://www.responsibleonlinegaming.org/certification/)
+
+![Image 75: 21+](https://cdn.sanity.io/images/pbwem9y5/ch_production/2c809da4a713e60852d48e93967fbe9ffebafa23-48x48.svg)
+
+![Image 76: ACH](https://cdn.sanity.io/images/pbwem9y5/ch_production/90f92c6e9715404acd947b770e6c685300a89246-80x48.svg)
+
+![Image 77: ADG](https://cdn.sanity.io/images/pbwem9y5/ch_production/b371429b167187b22deaa5f6d92a13e588369645-352x46.svg)
+
+![Image 78: GameOn](https://cdn.sanity.io/images/pbwem9y5/ch_production/4af5da9d6f3dc7ed2f2b3983f543fe8d773cba3a-162x40.svg)
+
+![Image 79: Mastercard](https://cdn.sanity.io/images/pbwem9y5/ch_production/27c49e62deda03c3231c39df036d26f24b454279-80x48.svg)
+
+![Image 80: pay-near-me](https://cdn.sanity.io/images/pbwem9y5/ch_production/4b31d5b5788fa070dc45f41aa722da1065c36728-84x46.svg)
+
+![Image 81: Responsible_Gaming](https://cdn.sanity.io/images/pbwem9y5/ch_production/1f916614c98ab832b1843a0853bace4a1403c0cd-46x46.svg)
+
+![Image 82: Paypal](https://cdn.sanity.io/images/pbwem9y5/ch_production/d365026dc4b3329b90ae14b43a97661f3d8fb6b7-80x48.svg)
+
+![Image 83: sightline](https://cdn.sanity.io/images/pbwem9y5/ch_production/3733c1f0bf99e25c1978e8149c5c992d8eb358c0-156x46.svg)
+
+![Image 84: Venmo](https://cdn.sanity.io/images/pbwem9y5/ch_production/8d0691e76cac389a74ecc8fd9a455428ff91e07c-80x48.svg)
+
+![Image 85: Visa](https://cdn.sanity.io/images/pbwem9y5/ch_production/83e726365ab2a5dd51ef826824feeec24081abd7-74x44.svg)
+
+[Back to top](https://www.fanduel.com/research/nba-predictions-odds-1-1-2027#)
 
 
 
@@ -238,7 +843,7 @@ START YOUR OWN WINNING STREAK
 # Rockets vs. Mavericks Prediction, Odds, Picks, Best Bets for Jan. 1
 ![Data Skrive](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2F5bf66359537e46d3f0bcc0cc0296fab977a47316-800x800.png%3Fw%3D42%26h%3D42&w=100&q=100)
 [Data Skrive](https://www.fanduel.com/research/author/data-skrive)
-19h
+20h
 Link
 ![Rockets vs. Mavericks Prediction, Odds, Picks, Best Bets for Jan. 1](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2F04038201a25fde7bff2d2abc729717fb5723bfcd-4479x2986.jpg%3Frect%3D0%2C385%2C4479%2C2216%26w%3D964%26h%3D477&w=1920&q=100)
 ## Rockets vs. Mavericks Game Info
@@ -296,17 +901,17 @@ NBA player prop bets for today. What are the best NBA props for Friday, Jan
 [](https://www.fanduel.com/research/nba-props-today-friday-jan-1)
 [NBA](https://www.fanduel.com/research/nba)
 ## [Pistons vs. Magic Prediction, Odds, Picks, Best Bets for Jan. 1](https://www.fanduel.com/research/pistons-vs-magic-prediction-nba-odds-spread-best-bets-for-1-1-2027)
-15h
+16h
 Find Pistons vs. Magic predictions, betting odds, moneyline, spread, over/under and more for the Jan. 1 NBA matchup.
 [](https://www.fanduel.com/research/pistons-vs-magic-prediction-nba-odds-spread-best-bets-for-1-1-2027)
 [NBA](https://www.fanduel.com/research/nba)
 ## [Raptors vs. Clippers Prediction, Odds, Picks, Best Bets for Jan. 1](https://www.fanduel.com/research/raptors-vs-clippers-prediction-nba-odds-spread-best-bets-for-1-1-2027)
-15h
+16h
 Find Raptors vs. Clippers predictions, betting odds, moneyline, spread, over/under and more for the Jan. 1 NBA matchup.
 [](https://www.fanduel.com/research/raptors-vs-clippers-prediction-nba-odds-spread-best-bets-for-1-1-2027)
 [NBA](https://www.fanduel.com/research/nba)
 ## [Wizards vs. Spurs Prediction, Odds, Picks, Best Bets for Jan. 1](https://www.fanduel.com/research/wizards-vs-spurs-prediction-nba-odds-spread-best-bets-for-1-1-2027)
-15h
+16h
 Find Wizards vs. Spurs predictions, betting odds, moneyline, spread, over/under and more for the Jan. 1 NBA matchup.
 [](https://www.fanduel.com/research/wizards-vs-spurs-prediction-nba-odds-spread-best-bets-for-1-1-2027)
 
@@ -326,7 +931,7 @@ START YOUR OWN WINNING STREAK
 # Jazz vs. Celtics Prediction, Odds, Picks, Best Bets for Jan. 1
 ![Data Skrive](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2F5bf66359537e46d3f0bcc0cc0296fab977a47316-800x800.png%3Fw%3D42%26h%3D42&w=100&q=100)
 [Data Skrive](https://www.fanduel.com/research/author/data-skrive)
-19h
+20h
 Link
 ![Jazz vs. Celtics Prediction, Odds, Picks, Best Bets for Jan. 1](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2F342fbcd4a77c13afa9eedb8bdfa1c248f9be221d-7466x4977.jpg%3Frect%3D0%2C642%2C7466%2C3694%26w%3D964%26h%3D477&w=1920&q=100)
 ## Jazz vs. Celtics Game Info
@@ -384,17 +989,17 @@ NBA player prop bets for today. What are the best NBA props for Friday, Jan
 [](https://www.fanduel.com/research/nba-props-today-friday-jan-1)
 [NBA](https://www.fanduel.com/research/nba)
 ## [Pistons vs. Magic Prediction, Odds, Picks, Best Bets for Jan. 1](https://www.fanduel.com/research/pistons-vs-magic-prediction-nba-odds-spread-best-bets-for-1-1-2027)
-15h
+16h
 Find Pistons vs. Magic predictions, betting odds, moneyline, spread, over/under and more for the Jan. 1 NBA matchup.
 [](https://www.fanduel.com/research/pistons-vs-magic-prediction-nba-odds-spread-best-bets-for-1-1-2027)
 [NBA](https://www.fanduel.com/research/nba)
 ## [Raptors vs. Clippers Prediction, Odds, Picks, Best Bets for Jan. 1](https://www.fanduel.com/research/raptors-vs-clippers-prediction-nba-odds-spread-best-bets-for-1-1-2027)
-15h
+16h
 Find Raptors vs. Clippers predictions, betting odds, moneyline, spread, over/under and more for the Jan. 1 NBA matchup.
 [](https://www.fanduel.com/research/raptors-vs-clippers-prediction-nba-odds-spread-best-bets-for-1-1-2027)
 [NBA](https://www.fanduel.com/research/nba)
 ## [Wizards vs. Spurs Prediction, Odds, Picks, Best Bets for Jan. 1](https://www.fanduel.com/research/wizards-vs-spurs-prediction-nba-odds-spread-best-bets-for-1-1-2027)
-15h
+16h
 Find Wizards vs. Spurs predictions, betting odds, moneyline, spread, over/under and more for the Jan. 1 NBA matchup.
 [](https://www.fanduel.com/research/wizards-vs-spurs-prediction-nba-odds-spread-best-bets-for-1-1-2027)
 
@@ -414,7 +1019,7 @@ START YOUR OWN WINNING STREAK
 # Bucks vs. 76ers Prediction, Odds, Picks, Best Bets for Jan. 1
 ![Data Skrive](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2F5bf66359537e46d3f0bcc0cc0296fab977a47316-800x800.png%3Fw%3D42%26h%3D42&w=100&q=100)
 [Data Skrive](https://www.fanduel.com/research/author/data-skrive)
-19h
+20h
 Link
 ![Bucks vs. 76ers Prediction, Odds, Picks, Best Bets for Jan. 1](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2F333bade3b6696d3838fa7646ac1490ea08ef02b4-3927x2209.jpg%3Frect%3D0%2C134%2C3927%2C1943%26w%3D964%26h%3D477&w=1920&q=100)
 ## Bucks vs. 76ers Game Info
@@ -472,17 +1077,17 @@ NBA player prop bets for today. What are the best NBA props for Friday, Jan
 [](https://www.fanduel.com/research/nba-props-today-friday-jan-1)
 [NBA](https://www.fanduel.com/research/nba)
 ## [Pistons vs. Magic Prediction, Odds, Picks, Best Bets for Jan. 1](https://www.fanduel.com/research/pistons-vs-magic-prediction-nba-odds-spread-best-bets-for-1-1-2027)
-15h
+16h
 Find Pistons vs. Magic predictions, betting odds, moneyline, spread, over/under and more for the Jan. 1 NBA matchup.
 [](https://www.fanduel.com/research/pistons-vs-magic-prediction-nba-odds-spread-best-bets-for-1-1-2027)
 [NBA](https://www.fanduel.com/research/nba)
 ## [Raptors vs. Clippers Prediction, Odds, Picks, Best Bets for Jan. 1](https://www.fanduel.com/research/raptors-vs-clippers-prediction-nba-odds-spread-best-bets-for-1-1-2027)
-15h
+16h
 Find Raptors vs. Clippers predictions, betting odds, moneyline, spread, over/under and more for the Jan. 1 NBA matchup.
 [](https://www.fanduel.com/research/raptors-vs-clippers-prediction-nba-odds-spread-best-bets-for-1-1-2027)
 [NBA](https://www.fanduel.com/research/nba)
 ## [Wizards vs. Spurs Prediction, Odds, Picks, Best Bets for Jan. 1](https://www.fanduel.com/research/wizards-vs-spurs-prediction-nba-odds-spread-best-bets-for-1-1-2027)
-15h
+16h
 Find Wizards vs. Spurs predictions, betting odds, moneyline, spread, over/under and more for the Jan. 1 NBA matchup.
 [](https://www.fanduel.com/research/wizards-vs-spurs-prediction-nba-odds-spread-best-bets-for-1-1-2027)
 
@@ -502,7 +1107,7 @@ START YOUR OWN WINNING STREAK
 # Raptors vs. Clippers Prediction, Odds, Picks, Best Bets for Jan. 1
 ![Data Skrive](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2F5bf66359537e46d3f0bcc0cc0296fab977a47316-800x800.png%3Fw%3D42%26h%3D42&w=100&q=100)
 [Data Skrive](https://www.fanduel.com/research/author/data-skrive)
-15h
+16h
 Link
 ![Raptors vs. Clippers Prediction, Odds, Picks, Best Bets for Jan. 1](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2F6b5597bdbb4a8891379c3e076952aad29980b593-6377x4252.jpg%3Frect%3D0%2C549%2C6377%2C3155%26w%3D964%26h%3D477&w=1920&q=100)
 ## Raptors vs. Clippers Game Info
@@ -560,17 +1165,17 @@ NBA player prop bets for today. What are the best NBA props for Friday, Jan
 [](https://www.fanduel.com/research/nba-props-today-friday-jan-1)
 [NBA](https://www.fanduel.com/research/nba)
 ## [Pistons vs. Magic Prediction, Odds, Picks, Best Bets for Jan. 1](https://www.fanduel.com/research/pistons-vs-magic-prediction-nba-odds-spread-best-bets-for-1-1-2027)
-15h
+16h
 Find Pistons vs. Magic predictions, betting odds, moneyline, spread, over/under and more for the Jan. 1 NBA matchup.
 [](https://www.fanduel.com/research/pistons-vs-magic-prediction-nba-odds-spread-best-bets-for-1-1-2027)
 [NBA](https://www.fanduel.com/research/nba)
 ## [Raptors vs. Clippers Prediction, Odds, Picks, Best Bets for Jan. 1](https://www.fanduel.com/research/raptors-vs-clippers-prediction-nba-odds-spread-best-bets-for-1-1-2027)
-15h
+16h
 Find Raptors vs. Clippers predictions, betting odds, moneyline, spread, over/under and more for the Jan. 1 NBA matchup.
 [](https://www.fanduel.com/research/raptors-vs-clippers-prediction-nba-odds-spread-best-bets-for-1-1-2027)
 [NBA](https://www.fanduel.com/research/nba)
 ## [Wizards vs. Spurs Prediction, Odds, Picks, Best Bets for Jan. 1](https://www.fanduel.com/research/wizards-vs-spurs-prediction-nba-odds-spread-best-bets-for-1-1-2027)
-15h
+16h
 Find Wizards vs. Spurs predictions, betting odds, moneyline, spread, over/under and more for the Jan. 1 NBA matchup.
 [](https://www.fanduel.com/research/wizards-vs-spurs-prediction-nba-odds-spread-best-bets-for-1-1-2027)
 
@@ -590,7 +1195,7 @@ START YOUR OWN WINNING STREAK
 # Wizards vs. Spurs Prediction, Odds, Picks, Best Bets for Jan. 1
 ![Data Skrive](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2F5bf66359537e46d3f0bcc0cc0296fab977a47316-800x800.png%3Fw%3D42%26h%3D42&w=100&q=100)
 [Data Skrive](https://www.fanduel.com/research/author/data-skrive)
-15h
+16h
 Link
 ![Wizards vs. Spurs Prediction, Odds, Picks, Best Bets for Jan. 1](https://www.fanduel.com/research/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2Fpbwem9y5%2Fch_production%2Fd1f9e560976bf62c2f250bd398290ce7d274b303-8256x5504.jpg%3Frect%3D0%2C710%2C8256%2C4085%26w%3D964%26h%3D477&w=1920&q=100)
 ## Wizards vs. Spurs Game Info
@@ -648,17 +1253,17 @@ NBA player prop bets for today. What are the best NBA props for Friday, Jan
 [](https://www.fanduel.com/research/nba-props-today-friday-jan-1)
 [NBA](https://www.fanduel.com/research/nba)
 ## [Pistons vs. Magic Prediction, Odds, Picks, Best Bets for Jan. 1](https://www.fanduel.com/research/pistons-vs-magic-prediction-nba-odds-spread-best-bets-for-1-1-2027)
-15h
+16h
 Find Pistons vs. Magic predictions, betting odds, moneyline, spread, over/under and more for the Jan. 1 NBA matchup.
 [](https://www.fanduel.com/research/pistons-vs-magic-prediction-nba-odds-spread-best-bets-for-1-1-2027)
 [NBA](https://www.fanduel.com/research/nba)
 ## [Raptors vs. Clippers Prediction, Odds, Picks, Best Bets for Jan. 1](https://www.fanduel.com/research/raptors-vs-clippers-prediction-nba-odds-spread-best-bets-for-1-1-2027)
-15h
+16h
 Find Raptors vs. Clippers predictions, betting odds, moneyline, spread, over/under and more for the Jan. 1 NBA matchup.
 [](https://www.fanduel.com/research/raptors-vs-clippers-prediction-nba-odds-spread-best-bets-for-1-1-2027)
 [NBA](https://www.fanduel.com/research/nba)
 ## [Wizards vs. Spurs Prediction, Odds, Picks, Best Bets for Jan. 1](https://www.fanduel.com/research/wizards-vs-spurs-prediction-nba-odds-spread-best-bets-for-1-1-2027)
-15h
+16h
 Find Wizards vs. Spurs predictions, betting odds, moneyline, spread, over/under and more for the Jan. 1 NBA matchup.
 [](https://www.fanduel.com/research/wizards-vs-spurs-prediction-nba-odds-spread-best-bets-for-1-1-2027)
 
