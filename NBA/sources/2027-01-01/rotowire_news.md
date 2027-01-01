@@ -1,4 +1,4 @@
-<!-- source: https://www.rotowire.com/basketball/news.php | fetched: 2027-01-01 18:06 ET -->
+<!-- source: https://www.rotowire.com/basketball/news.php | fetched: 2027-01-01 18:35 ET -->
 
 News Filters
 [All](https://www.rotowire.com/basketball/news.php?view=all) [Latest](https://www.rotowire.com/basketball/news.php) [Injuries](https://www.rotowire.com/basketball/news.php?view=injuries) [Top](https://www.rotowire.com/basketball/news.php?view=top) [ATL](https://www.rotowire.com/basketball/news.php?team=ATL) [BKN](https://www.rotowire.com/basketball/news.php?team=BKN) [BOS](https://www.rotowire.com/basketball/news.php?team=BOS) [CHA](https://www.rotowire.com/basketball/news.php?team=CHA) [CHI](https://www.rotowire.com/basketball/news.php?team=CHI) [CLE](https://www.rotowire.com/basketball/news.php?team=CLE) [DET](https://www.rotowire.com/basketball/news.php?team=DET) [IND](https://www.rotowire.com/basketball/news.php?team=IND) [MIA](https://www.rotowire.com/basketball/news.php?team=MIA) [MIL](https://www.rotowire.com/basketball/news.php?team=MIL) [NYK](https://www.rotowire.com/basketball/news.php?team=NYK) [ORL](https://www.rotowire.com/basketball/news.php?team=ORL) [PHI](https://www.rotowire.com/basketball/news.php?team=PHI) [TOR](https://www.rotowire.com/basketball/news.php?team=TOR) [WAS](https://www.rotowire.com/basketball/news.php?team=WAS)
@@ -12,6 +12,59 @@ Positions
 News Display Mode
 Compact 
 Expanded 
+![LAC](https://assets.rotowire.com/images/teamlogo/basketball/100LAC.png?v=10)
+[Kobe Sanders](https://www.rotowire.com/basketball/player/kobe-sanders-6619)[Not starting Friday](https://www.rotowire.com/basketball/headlines/kobe-sanders-news-not-starting-friday-546708)
+**F** Los Angeles Clippers
+January 1, 2027
+Sanders is not listed in the starting lineup for Friday's game versus Toronto, [Ohm Youngmisuk of ESPN.com](https://x.com/NotoriousOHM/status/2139138278540636428?RO=NcYYZvGHWFS30Zws0n0&s=20) reports.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![LAC](https://assets.rotowire.com/images/teamlogo/basketball/100LAC.png?v=10)
+[Isaiah Jackson](https://www.rotowire.com/basketball/player/isaiah-jackson-5403)[Will start Friday](https://www.rotowire.com/basketball/headlines/isaiah-jackson-news-will-start-friday-546707)
+**C** Los Angeles Clippers
+January 1, 2027
+Jackson will start Friday's game against Toronto, according to [Ohm Youngmisuk of ESPN.com](https://x.com/NotoriousOHM/status/2139138278540636428).
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![LAC](https://assets.rotowire.com/images/teamlogo/basketball/100LAC.png?v=10)
+[Keaton Wagler](https://www.rotowire.com/basketball/player/keaton-wagler-6928)[Will start Friday](https://www.rotowire.com/basketball/headlines/keaton-wagler-news-will-start-friday-546706)
+**G** Los Angeles Clippers
+January 1, 2027
+Wagler will start Friday's game against the Clippers, [Ohm Youngmisuk of ESPN.com](https://x.com/NotoriousOHM/status/2139135451025850631) reports.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![MIA](https://assets.rotowire.com/images/teamlogo/basketball/100MIA.png?v=10)
+[Pelle Larsson](https://www.rotowire.com/basketball/player/pelle-larsson-6013)[Probable for Saturday](https://www.rotowire.com/basketball/headlines/pelle-larsson-injury-probable-for-saturday-546705)
+**F** Miami Heat
+Ankle
+January 1, 2027
+Larsson (ankle) is [listed as probable](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2027-01-01_06_00PM.pdf) for Saturday's game against the Pelicans.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![MIL](https://assets.rotowire.com/images/teamlogo/basketball/100MIL.png?v=10)
+[Ryan Rollins](https://www.rotowire.com/basketball/player/ryan-rollins-5668)[Sitting out Friday](https://www.rotowire.com/basketball/headlines/ryan-rollins-injury-sitting-out-friday-546704)
+**G** Milwaukee Bucks
+Back
+January 1, 2027
+Rollins (lumbar spine spasm) is [out](https://x.com/Bucks/status/2139134331419291724) for Friday's game against Philadelphia.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![LAL](https://assets.rotowire.com/images/teamlogo/basketball/100LAL.png?v=10)
+[Walker Kessler](https://www.rotowire.com/basketball/player/walker-kessler-5644)[Questionable for Saturday](https://www.rotowire.com/basketball/headlines/walker-kessler-injury-questionable-for-saturday-546703)
+**C** Los Angeles Lakers
+Illness
+January 1, 2027
+Kessler (illness) is listed as [questionable](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2027-01-01_06_00PM.pdf) for Saturday's game in Chicago.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
+![NOP](https://assets.rotowire.com/images/teamlogo/basketball/100NOP.png?v=10)
+[Herbert Jones](https://www.rotowire.com/basketball/player/herbert-jones-5414)[Iffy for Saturday](https://www.rotowire.com/basketball/headlines/herbert-jones-injury-iffy-for-saturday-546702)
+**F** New Orleans Pelicans
+Ankle
+January 1, 2027
+Jones (ankle) is [listed as questionable](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2027-01-01_05_45PM.pdf) for Saturday's game against the Heat.
+**ANALYSIS**  
+[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
 ![NOP](https://assets.rotowire.com/images/teamlogo/basketball/100NOP.png?v=10)
 [Saddiq Bey](https://www.rotowire.com/basketball/player/saddiq-bey-5182)[Probable for Saturday](https://www.rotowire.com/basketball/headlines/saddiq-bey-injury-probable-for-saturday-546701)
 **F** New Orleans Pelicans
@@ -145,57 +198,6 @@ Bridges supplied 12 points (4-15 FG, 2-9 3Pt, 2-4 FT), five rebounds, five assis
 **G** Phoenix Suns
 January 1, 2027
 Booker supplied 37 points (12-24 FG, 2-7 3Pt, 11-12 FT), six rebounds and nine assists over 37 minutes during Thursday's 121-102 win over the Knicks.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![CLE](https://assets.rotowire.com/images/teamlogo/basketball/100CLE.png?v=10)
-[Jaylon Tyson](https://www.rotowire.com/basketball/player/jaylon-tyson-6277)[Listed as questionable for Saturday](https://www.rotowire.com/basketball/headlines/jaylon-tyson-injury-listed-as-questionable-for-saturday-546683)
-**F** Cleveland Cavaliers
-Ankle
-January 1, 2027
-Tyson (right ankle injury management) is [questionable](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2027-01-01_04_45PM.pdf) for Saturday's game against the Hornets.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![OKC](https://assets.rotowire.com/images/teamlogo/basketball/100OKC.png?v=10)
-[Bennett Stirtz](https://www.rotowire.com/basketball/player/bennett-stirtz-6982)[Third straight double-digit scoring effort](https://www.rotowire.com/basketball/headlines/bennett-stirtz-news-third-straight-double-digit-scoring-effort-546682)
-**G** Oklahoma City Thunder
-January 1, 2027
-Stirtz racked up 12 points (5-8 FG, 2-4 3Pt), one rebound, two assists and one steal in 25 minutes during Thursday's 114-109 win over Miami.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![OKC](https://assets.rotowire.com/images/teamlogo/basketball/100OKC.png?v=10)
-[Kenrich Williams](https://www.rotowire.com/basketball/player/kenrich-williams-4462)[Drains four triples off bench](https://www.rotowire.com/basketball/headlines/kenrich-williams-news-drains-four-triples-off-bench-546681)
-**F** Oklahoma City Thunder
-January 1, 2027
-Williams closed with 14 points (5-6 FG, 4-4 3Pt, 0-2 FT), eight rebounds and one assist across 27 minutes during Thursday's 114-109 victory over Miami.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![CLE](https://assets.rotowire.com/images/teamlogo/basketball/100CLE.png?v=10)
-[Jarrett Allen](https://www.rotowire.com/basketball/player/jarrett-allen-4122)[Listed as questionable for Saturday](https://www.rotowire.com/basketball/headlines/jarrett-allen-injury-listed-as-questionable-for-saturday-546680)
-**C** Cleveland Cavaliers
-Knee
-January 1, 2027
-Allen (right knee injury management) is [questionable](https://ak-static.cms.nba.com/referee/injury/Injury-Report_2027-01-01_04_45PM.pdf) for Saturday's game against the Hornets.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![OKC](https://assets.rotowire.com/images/teamlogo/basketball/100OKC.png?v=10)
-[Jared McCain](https://www.rotowire.com/basketball/player/jared-mccain-6266)[Sinks six triples in victory](https://www.rotowire.com/basketball/headlines/jared-mccain-news-sinks-six-triples-in-victory-546679)
-**G** Oklahoma City Thunder
-January 1, 2027
-McCain racked up 24 points (8-16 FG, 6-11 3Pt, 2-2 FT), six rebounds and three assists in 35 minutes during Thursday's 114-109 victory over the Heat.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![WAS](https://assets.rotowire.com/images/teamlogo/basketball/100WAS.png?v=10)
-[Tre Johnson](https://www.rotowire.com/basketball/player/tre-johnson-6543)[Shifting to bench](https://www.rotowire.com/basketball/headlines/tre-johnson-news-shifting-to-bench-546678)
-**G** Washington Wizards
-January 1, 2027
-Johnson is not in the [starting lineup](https://x.com/WashWizards/status/2139111944409767969?s=20) for Friday's game versus the Spurs.
-**ANALYSIS**  
-[Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
-![WAS](https://assets.rotowire.com/images/teamlogo/basketball/100WAS.png?v=10)
-[Bub Carrington](https://www.rotowire.com/basketball/player/bub-carrington-6270)[Starting Friday](https://www.rotowire.com/basketball/headlines/bub-carrington-news-starting-friday-546677)
-**G** Washington Wizards
-January 1, 2027
-Carrington is in the [starting lineup](https://x.com/WashWizards/status/2139111944409767969?s=20) for Friday's game versus the Spurs.
 **ANALYSIS**  
 [Subscribe now](https://www.rotowire.com/subscribe/) to instantly reveal our take on this news.
 [Get More News](https://www.rotowire.com/subscribe/)

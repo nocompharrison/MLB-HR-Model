@@ -1,4 +1,4 @@
-<!-- source: https://www.fantasypros.com/nba/player-news.php | fetched: 2027-01-01 18:06 ET -->
+<!-- source: https://www.fantasypros.com/nba/player-news.php | fetched: 2027-01-01 18:35 ET -->
 
 # Fantasy Basketball News
 ##  Latest Player Updates 
@@ -7,6 +7,48 @@
 All News Breaking News Rumors NBA Draft Game Recaps Injuries Transactions
 Teams Atlanta Hawks Boston Celtics Brooklyn Nets Charlotte Hornets Chicago Bulls Cleveland Cavaliers Dallas Mavericks Denver Nuggets Detroit Pistons Golden State Warriors Houston Rockets Indiana Pacers Los Angeles Clippers Los Angeles Lakers Memphis Grizzlies Miami Heat Milwaukee Bucks Minnesota Timberwolves New Orleans Pelicans New York Knicks Oklahoma City Thunder Orlando Magic Philadelphia 76ers Phoenix Suns Portland Trail Blazers Sacramento Kings San Antonio Spurs Toronto Raptors Utah Jazz Washington Wizards
 Positions Guards Forwards Centers
+[![Zach LaVine](https://images.fantasypros.com/images/players/nba/2912/headshot/100x100.png)](https://www.fantasypros.com/nba/players/zach-lavine.php)
+G - SAC
+[» Rankings](https://www.fantasypros.com/nba/players/zach-lavine.php)  
+[» Stats](https://www.fantasypros.com/nba/stats/zach-lavine.php)  
+[» More News](https://www.fantasypros.com/nba/news/zach-lavine.php)
+[Zach LaVine leads offense in Thursday's loss to Nets](https://www.fantasypros.com/nba/news/630445/zach-lavine-leads-offense-thursdays-loss-to-nets.php)  
+
+Fri, Jan 1st 6:20pm EST  
+By [Chris Schommer](https://www.fantasypros.com/news/correspondents/chris-schommer.php)
+Zach LaVine led the Kings offense Thursday night, scoring a team-high 29 points (11-16 FG, 3-7 3PT, 4-4 FT) while also dishing out one assist, grabbing six rebounds, and recording one steal in a 129-105 loss to the Nets.
+**_Fantasy Impact:_** LaVine continues a modest stretch on both ends of the floor, finishing with one or more rebounds and seven or more points in each of his last five contests. The guard remains one of many inconsistent options in the Sacramento starting five for head coach Mike Woodson, averaging 19.6 points, 2.4 assists, and 3.8 rebounds per game to go along with a usage rate of 22.8% so far this season.
+Category: [Game Recaps](https://www.fantasypros.com/nba/game-recaps.php)
+**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
+* * *
+[![Julius Randle](https://images.fantasypros.com/images/players/nba/2852/headshot/100x100.png)](https://www.fantasypros.com/nba/players/julius-randle.php)
+F - BKN
+[» Rankings](https://www.fantasypros.com/nba/players/julius-randle.php)  
+[» Stats](https://www.fantasypros.com/nba/stats/julius-randle.php)  
+[» More News](https://www.fantasypros.com/nba/news/julius-randle.php)
+[Julius Randle posts near triple-double Thursday against Kings](https://www.fantasypros.com/nba/news/630444/julius-randle-posts-near-triple-double-thursday-against-kings.php)  
+
+Fri, Jan 1st 6:14pm EST  
+By [Chris Schommer](https://www.fantasypros.com/news/correspondents/chris-schommer.php)
+Julius Randle posted a near triple-double for the Nets Thursday night, dishing out five assists, grabbing five rebounds, and scoring 19 points (6-13 FG, 1-6 3PT, 6-8 FT) while also blocking one shot in a 129-105 win over the Kings.
+**_Fantasy Impact:_** Randle continues a steady stretch on both ends of the floor, dishing out two or more assists, grabbing five or more rebounds, and scoring 19 or more points in each of his last five games. The 32-year-old remains one of the few stable options as part of an underperforming Brooklyn starting five, averaging 22.5 points, 4.2 assists, and 6.2 rebounds per game while carrying a usage rate of 27.8% so far this season.
+Category: [Game Recaps](https://www.fantasypros.com/nba/game-recaps.php)
+**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
+* * *
+[![Trey Murphy III](https://images.fantasypros.com/images/players/nba/5372/headshot/100x100.png)](https://www.fantasypros.com/nba/players/trey-murphy.php)
+F - BKN
+[» Rankings](https://www.fantasypros.com/nba/players/trey-murphy.php)  
+[» Stats](https://www.fantasypros.com/nba/stats/trey-murphy.php)  
+[» More News](https://www.fantasypros.com/nba/news/trey-murphy.php)
+[Trey Murphy III leads offense in Thursday's win over Kings](https://www.fantasypros.com/nba/news/630442/trey-murphy-iii-leads-offense-thursdays-win-over-kings.php)  
+
+Fri, Jan 1st 6:10pm EST  
+By [Chris Schommer](https://www.fantasypros.com/news/correspondents/chris-schommer.php)
+Trey Murphy III led the Nets offense Thursday night, scoring 23 points (8-15 FG, 7-12 3PT) while also dishing out one assist and grabbing four rebounds in a 129-105 win over the Kings.
+**_Fantasy Impact:_** Murphy III continues a modest stretch on both ends of the floor, finishing with three or more rebounds and nine or more points in each of his last five contests. The forward remains one of many frustrating options in an inconsistent Brooklyn starting five, averaging 17.0 points and 4.6 rebounds per game to go along with a usage rate of 19.0% so far this season.
+Category: [Game Recaps](https://www.fantasypros.com/nba/game-recaps.php)
+**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
+* * *
 [![Derik Queen](https://images.fantasypros.com/images/players/nba/6323/headshot/100x100.png)](https://www.fantasypros.com/nba/players/derik-queen.php)
 C - NOR
 [» Rankings](https://www.fantasypros.com/nba/players/derik-queen.php)  
@@ -243,48 +285,6 @@ By [Chris Schommer](https://www.fantasypros.com/news/correspondents/chris-schomm
 Darius Garland (ankle) has been ruled out for Friday’s matchup between the Los Angeles Clippers and Toronto Raptors according to Ohm Youngmisuk. (Source: [Ohm Youngmisuk on Twitter](https://x.com/notoriousohm/status/2139057809438163400?wN=pbYs4XiQkuO4DuHrj2c&s=46))
 **_Fantasy Impact:_** Garland will sit out the second leg of a back-to-back for ankle injury management, with Keaton Wagler in line for increased minutes against the Raptors Friday.
 Category: [Injury Updates](https://www.fantasypros.com/nba/injury-news.php)
-**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
-* * *
-[![Stephon Castle](https://images.fantasypros.com/images/players/nba/6160/headshot/100x100.png)](https://www.fantasypros.com/nba/players/stephon-castle.php)
-G - SAS
-[» Rankings](https://www.fantasypros.com/nba/players/stephon-castle.php)  
-[» Stats](https://www.fantasypros.com/nba/stats/stephon-castle.php)  
-[» More News](https://www.fantasypros.com/nba/news/stephon-castle.php)
-[Stephon Castle (rest) ruled out Friday](https://www.fantasypros.com/nba/news/630386/stephon-castle-rest-ruled-out-friday.php)  
-
-Fri, Jan 1st 1:02pm EST  
-By [Chris Schommer](https://www.fantasypros.com/news/correspondents/chris-schommer.php)
-Stephon Castle (rest) has been ruled out for Friday’s matchup between the San Antonio Spurs against the Washington Wizards according to Matthew Tynan. (Source: [Matthew Tynan on Twitter](https://x.com/matthew_tynan/status/2139052051313119357?RO=6a5eQfau17XqsCydUM8&s=46))
-**_Fantasy Impact:_** Castle will receive the second leg of a back-to-back off for head coach Mitch Johnson, with Carter Bryant in line for increased minutes against the Wizards Friday.
-Category: [Injury Updates](https://www.fantasypros.com/nba/injury-news.php)
-**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
-* * *
-[![Julian Champagnie](https://images.fantasypros.com/images/players/nba/5498/headshot/100x100.png)](https://www.fantasypros.com/nba/players/julian-champagnie.php)
-F - SAS
-[» Rankings](https://www.fantasypros.com/nba/players/julian-champagnie.php)  
-[» Stats](https://www.fantasypros.com/nba/stats/julian-champagnie.php)  
-[» More News](https://www.fantasypros.com/nba/news/julian-champagnie.php)
-[Julian Champagnie (rest) ruled out Friday](https://www.fantasypros.com/nba/news/630385/julian-champagnie-rest-ruled-out-friday.php)  
-
-Fri, Jan 1st 12:58pm EST  
-By [Chris Schommer](https://www.fantasypros.com/news/correspondents/chris-schommer.php)
-Julian Champagnie (rest) has been ruled out for Friday’s contest between the San Antonio Spurs and Washington Wizards according to Matthew Tynan. (Source: [Matthew Tynan on Twitter](https://x.com/matthew_tynan/status/2139052051313119357?RO=6a5eQfau17XqsCydUM8&s=46))
-**_Fantasy Impact:_** Champagnie will sit out the second leg of a back-to-back for head coach Mitch Johnson, with Tobias Harris and Harrison Barnes in line for increased frontcourt minutes against the Wizards Friday.
-Category: [Injury Updates](https://www.fantasypros.com/nba/injury-news.php)
-**Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
-* * *
-[![Kevin Porter Jr.](https://images.fantasypros.com/images/players/nba/4484/headshot/100x100.png)](https://www.fantasypros.com/nba/players/kevin-porter-jr.php)
-G - ORL
-[» Rankings](https://www.fantasypros.com/nba/players/kevin-porter-jr.php)  
-[» Stats](https://www.fantasypros.com/nba/stats/kevin-porter-jr.php)  
-[» More News](https://www.fantasypros.com/nba/news/kevin-porter-jr.php)
-[Kevin Porter Jr. racks up 8 assists in win](https://www.fantasypros.com/nba/news/630366/kevin-porter-jr-racks-up-8-assists-win.php)  
-
-Fri, Jan 1st 8:42am EST  
-By [Garrett Ball](https://www.fantasypros.com/news/correspondents/garrett-ball.php)
-Kevin Porter Jr. scored 15 points (5-9 FG, 2-2 3P, 3-4 FT) with three rebounds, eight assists, and a steal in the Magic's 135-110 win over the Pacers. 
-**_Fantasy Impact:_** Porter Jr. has been a valuable asset for the Magic off the bench when given decent minutes, and should continue to be a worthwhile start as long as Paolo Banchero and Franz Wagner are out.
-Category: [Game Recaps](https://www.fantasypros.com/nba/game-recaps.php)
 **Was this helpful?**![thumbs up button](https://images.fantasypros.com/images/icons/fp-thumbs-up.png)![thumbs down button](https://images.fantasypros.com/images/icons/fp-thumbs-down.png)
 * * *
   * [Next »](https://www.fantasypros.com/nba/player-news.php?page=2)

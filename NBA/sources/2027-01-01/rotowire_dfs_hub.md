@@ -1,4 +1,4 @@
-<!-- source: https://www.rotowire.com/basketball/nba-dfs-picks-today.php | fetched: 2027-01-01 18:06 ET -->
+<!-- source: https://www.rotowire.com/basketball/nba-dfs-picks-today.php | fetched: 2027-01-01 18:35 ET -->
 
 # NBA DFS Picks Today
 ![Author Image](https://assets.rotowire.com/images/photos/Joe-Mayo.png)
@@ -21,37 +21,37 @@ Stay on top of the most important news impacting today's slate with our live new
 Friday, January 1 - Latest RotoWire player news for tonight's games
 All newsTop stories
 Teams playing today (12) All NBA news Boston Celtics (BOS @ UTA) Dallas Mavericks (DAL @ HOU) Detroit Pistons (ORL @ DET) Houston Rockets (DAL @ HOU) Los Angeles Clippers (LAC @ TOR) Milwaukee Bucks (PHI @ MIL) Orlando Magic (ORL @ DET) Philadelphia 76ers (PHI @ MIL) San Antonio Spurs (SAN @ WSH) Toronto Raptors (LAC @ TOR) Utah Jazz (BOS @ UTA) Washington Wizards (SAN @ WSH)
+Los Angeles ClippersLAC @ TOR - 7:30 PM ET
+**[Kobe Sanders](https://www.rotowire.com/basketball/player/kobe-sanders-6619)** _F_ 6:22 PM ET
+#### Not starting Friday
+Sanders is not listed in the starting lineup for Friday's game versus Toronto, Ohm Youngmisuk of ESPN.com reports.
+Analysis
+Sanders has started in the last three contests for the Clippers but will return to the bench for Friday's game against the Raptors. Instead, Isaiah Jackson will make his first start since the 117-106 loss to the Heat on Dec. 18.
+Los Angeles ClippersLAC @ TOR - 7:30 PM ET
+**[Isaiah Jackson](https://www.rotowire.com/basketball/player/isaiah-jackson-5403)** _C_ 6:18 PM ET
+#### Will start Friday
+Jackson will start Friday's game against Toronto, according to Ohm Youngmisuk of ESPN.com.
+Analysis
+Jackson is included in the Clippers' starting group, for the first time since Dec. 18 in Miami. That placement could give him a better path to minutes than usual, though he's still contending with Yanic Konan Niederhauser and Kobe Sanders for frontcourt minutes.
+Los Angeles ClippersLAC @ TOR - 7:30 PM ET
+**[Keaton Wagler](https://www.rotowire.com/basketball/player/keaton-wagler-6928)** _G_ 6:08 PM ET
+#### Will start Friday
+Wagler will start Friday's game against the Clippers, Ohm Youngmisuk of ESPN.com reports.
+Analysis
+Wagler is back in the starting five after coming off the bench Thursday, and he should be in line for another short-term bump in minutes. The rookie first-round pick has scored at least 15 points in three straight games, so the lineup promotion is a welcome one for fantasy managers while Darius Garland is out for rest purposes.
+Milwaukee BucksPHI @ MIL - 8:00 PM ET
+**[Ryan Rollins](https://www.rotowire.com/basketball/player/ryan-rollins-5668)** _G_ OUT6:06 PM ET
+#### Sitting out Friday
+Rollins (lumbar spine spasm) is out for Friday's game against Philadelphia.
+Analysis
+With Rollins now officially unavailable after being listed as questionable earlier Friday, Milwaukee will be without a key backcourt option for a third straight game. His absence should keep extra guard minutes available, especially for rookie first-rounder Brayden Burries.
 Toronto RaptorsLAC @ TOR - 7:30 PM ET
 **[Jakob Poeltl](https://www.rotowire.com/basketball/player/jakob-poeltl-3870)** _C_ OUT5:54 PM ET
 #### Won't play Friday
 Poeltl (rib) is out for Friday's game against the Clippers, Michael Grange of Sportsnet.ca reports.
 Analysis
 Poeltl is unavailable Friday, so Toronto will be without its starting center against the Clippers. His absence should allow Collin Murray-Boyles to pivot to the starting center spot for the Raptors on Friday, while the door is open for Allen Graves to re-enter the first unit at power forward.
-Toronto RaptorsLAC @ TOR - 7:30 PM ET
-**[Immanuel Quickley](https://www.rotowire.com/basketball/player/immanuel-quickley-5201)** _G_ _Top_ 5:52 PM ET
-#### Will play Friday
-Quickley (finger) is available for Friday's game against the Clippers, Michael Grange of Sportsnet.ca reports.
-Analysis
-Quickley is back after missing Wednesday's game versus the Wizards, therefore Toronto regains its lead guard and primary playmaker. His availability should stabilize the Raptors' backcourt rotation and reduce the extra workload that would have otherwise fallen to Jamal Shead, who got the spot start at the point his last time out.
-Washington WizardsSAN @ WSH - 5:00 PM ET
-**[Tre Johnson](https://www.rotowire.com/basketball/player/tre-johnson-6543)** _G_ 4:39 PM ET
-#### Shifting to bench
-Johnson is not in the starting lineup for Friday's game versus the Spurs.
-Analysis
-The banged-up Wizards are taking a look at Bub Carrington in the first unit Friday instead of Johnson. Johnson has logged at least 23 minutes in three of his last four games and should continue to see meaningful run for the time being.
-Washington WizardsSAN @ WSH - 5:00 PM ET
-**[Bub Carrington](https://www.rotowire.com/basketball/player/bub-carrington-6270)** _G_ 4:37 PM ET
-#### Starting Friday
-Carrington is in the starting lineup for Friday's game versus the Spurs.
-Analysis
-The banged-up Wizards are getting a look at Carrington in the first unit Friday as opposed to Tre Johnson. Carrington has played at least 23 minutes in three consecutive games and should have a good chance of taking on a similar workload.
-San Antonio SpursSAN @ WSH - 5:00 PM ET
-**[Carter Bryant](https://www.rotowire.com/basketball/player/carter-bryant-6556)** _F_ 4:18 PM ET
-#### Will start Friday
-Bryant will start Friday's game against the Wizards, according to Matt Guzman of SI.com.
-Analysis
-With Bryant back in the first unit Friday for the resting Julian Champagnie, he appears set for another meaningful workload after a productive recent stretch. Bryant has started multiple times this season, and his place in the lineup gives him a better path to minutes than he would typically have off the bench.
-Show 5 more (33 remaining)
+Show 5 more (37 remaining)
 Top = RotoWire's highest-priority updates. Injury tags: Q = Questionable, P = Probable, D = Doubtful, OUT = Out (hover for details). Updates every 5 minutes.News: RotoWire
 ## **NBA Starting Lineups**
 Know who is expected to start, with salaries and projected points for Draftkings and Fanduel. Bookmark our [NBA starting lineups](https://www.rotowire.com/basketball/nba-lineups.php) page to turn on alerts and view the next day's lineups.
@@ -93,14 +93,14 @@ AllGuardsForwardsCenters
 | --- | --- | --- | --- | --- | --- | --- |  
 | 1  |  Santi AldamaDAL - PF  | @ HOU  | $4,700  | 34  | 32.8  | **6.99**  |  
 | 2  |  Walter ClaytonDAL - PG  | @ HOU  | $3,400  | 28  | 23.0  | **6.76**  |  
-| 3  |  Neemias QuetaBOS - C  | @ UTA  | $5,300  | 28  | 32.9  | **6.21**  |  
+| 3  |  Neemias QuetaBOS - C  | @ UTA  | $5,300  | 28  | 32.9  | **6.20**  |  
 | 4  |  Naji MarshallDAL - SF  | @ HOU  | $4,500  | 30  | 27.9  | **6.19**  |  
-| 5  |  Derrick WhiteBOS - PG  | @ UTA  | $6,000  | 35  | 36.5  | **6.09**  |  
-| 6  |  Isaiah CollierUTA - PG  | vs BOS  | $3,300  | 21  | 20.0  | **6.08**  |  
-| 7  |  Sam HauserBOS - SF  | @ UTA  | $3,400  | 26  | 20.6  | **6.05**  |  
-| 8  |  Paul GeorgeBOS - SF  | @ UTA  | $7,300  | 35  | 44.1  | **6.04**  |  
-| 9  |  Jordan WalshBOS - SG  | @ UTA  | $3,300  | 23  | 19.5  | **5.90**  |  
-| 10  |  Morez JohnsonDAL - PF  | @ HOU  | $5,300  | 34  | 30.8  | **5.80**  |  
+| 5  |  Derrick WhiteBOS - PG  | @ UTA  | $6,000  | 35  | 36.4  | **6.07**  |  
+| 6  |  Isaiah CollierUTA - PG  | vs BOS  | $3,300  | 21  | 20.0  | **6.06**  |  
+| 7  |  Sam HauserBOS - SF  | @ UTA  | $3,400  | 26  | 20.5  | **6.04**  |  
+| 8  |  Paul GeorgeBOS - SF  | @ UTA  | $7,300  | 35  | 44.0  | **6.03**  |  
+| 9  |  Kel'el WareMIL - C  | vs PHI  | $7,300  | 35  | 43.7  | **5.98**  |  
+| 10  |  Jordan WalshBOS - SG  | @ UTA  | $3,300  | 23  | 19.4  | **5.89**  |  
 Value = projected points / (salary / 1,000). Min. 15 projected points to qualify. Scored with each site's NBA rules. Injury tags: Q = Questionable, P = Probable, D = Doubtful, OUT = Out (hover for details).Projections: RotoWire
 ## Today's Boom-or-Bust Board
 Get a snapshot of today's highest upside plays. Or get the raw data that powers this tool from our [NBA ceiling projections](https://www.rotowire.com/basketball/projections-ceil-floor.php) or [NBA floor projections](https://www.rotowire.com/basketball/projections-ceil-floor.php?ceilFloor=F), which are also included for subscribers in our [NBA DFS Lineup Optimizer](https://www.rotowire.com/daily/nba/optimizer.php). 
@@ -109,7 +109,7 @@ NBA Boom-or-Bust Board
 Players whose ceiling outruns their salary and whose outcomes swing wider than their peers, in DraftKings and FanDuel points.
 Site
 DraftKingsFanDuel
-Slate Main · Today · 7:30 PM ET · 5 games — 104 players projected Night · Today · 8:30 PM ET · 2 games — 40 players projected Early · Sat 1/2 · 1:00 PM ET · 2 games — projections not yet available Main · Sat 1/2 · 7:00 PM ET · 6 games — 20 players projected Turbo · Sat 1/2 · 8:00 PM ET · 3 games — 10 players projected Night · Sat 1/2 · 9:00 PM ET · 2 games — 10 players projected Today · 5:00 PM ET · SAS@WAS single game — 20 players projected Today · 7:30 PM ET · ORL@DET single game — 23 players projected Today · 8:00 PM ET · PHI@MIL single game — 20 players projected Today · 9:30 PM ET · BOS@UTA single game — 20 players projected Sat 1/2 · 5:00 PM ET · NYK@DEN single game — projections not yet available Sat 1/2 · 7:00 PM ET · MIN@IND single game — projections not yet available Sat 1/2 · 7:30 PM ET · DAL@ATL single game — 10 players projected Sat 1/2 · 10:00 PM ET · BOS@POR single game — 10 players projected
+Slate Main · Today · 7:30 PM ET · 5 games — 103 players projected Night · Today · 8:30 PM ET · 2 games — 40 players projected Early · Sat 1/2 · 1:00 PM ET · 2 games — projections not yet available Main · Sat 1/2 · 7:00 PM ET · 6 games — 20 players projected Turbo · Sat 1/2 · 8:00 PM ET · 3 games — 10 players projected Night · Sat 1/2 · 9:00 PM ET · 2 games — 10 players projected Today · 5:00 PM ET · SAS@WAS single game — 20 players projected Today · 7:30 PM ET · ORL@DET single game — 23 players projected Today · 8:00 PM ET · PHI@MIL single game — 19 players projected Today · 9:30 PM ET · BOS@UTA single game — 20 players projected Sat 1/2 · 5:00 PM ET · NYK@DEN single game — projections not yet available Sat 1/2 · 7:00 PM ET · MIN@IND single game — projections not yet available Sat 1/2 · 7:30 PM ET · DAL@ATL single game — 10 players projected Sat 1/2 · 10:00 PM ET · BOS@POR single game — 10 players projected
 TeamAll BOS DAL DET HOU LAC MIL ORL PHI TOR UTA
 Lineup slotUtility (1×) Captain (1.5× points and salary)
 PositionAll PG SG SF PF C
@@ -118,28 +118,28 @@ Rank bySwing Score Ceiling Ceiling vs. salary Volatility vs. peers
 ### Where the upside lives
 Each dot is a player. Left to right is salary; the line is how much ceiling that salary typically buys on this slate. Dots above it are ceiling bargains, and dark dots are also in the top third for volatility compared with players of a similar projection. Hover or tap a dot for details.
 Ceiling bargain + top-third volatilityCeiling bargain, less volatileAt or below the line
-$3K$4K$5K$6K$7K$8K$9K$10K−10−50+5+10+15CEILING BARGAINSPRICEY FOR THE CEILINGSalaryCeiling vs. typical for salary (pts)ThomasGravesJamesAldamaGordonCisse
+$3K$4K$5K$6K$7K$8K$9K$10K−10−50+5+10+15CEILING BARGAINSPRICEY FOR THE CEILINGSalaryCeiling vs. typical for salary (pts)AldamaJamesCisseGravesGordonThomas
 ### The board — DraftKings points
 Swing Score (0–100) averages a player’s percentile rank for ceiling vs. salary and for volatility vs. peers among the players shown. Bar = floor to ceiling; red tick = projection.
 **Slate games:** BOS@UTA, DAL@HOU, ORL@DET, LAC@TOR, PHI@MIL  
 | #  | Player  | Salary  | Floor  | Proj  | Ceiling  | Floor → Ceiling  | Ceil vs sal  | Vol vs peers  | Swing  |  
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |  
-| 1  |  Cam ThomasUTA · PG/SG · BOS@UTA  | $3,900  | 6.8  | 24.5  | **38.5**  |   | +11.9  | +10  | 90  |  
-| 2  |  Allen GravesTOR · SF/PF · LAC@TOR  | $4,200  | 5.4  | 21.1  | **35.4**  |   | +7.0  | +15  | 89  |  
-| 3  |  LeBron JamesPHI · SF/PF · PHI@MIL  | $7,700  | 20.7  | 38.7  | **61.0**  |   | +12.5  | +8  | 87  |  
-| 4  |  Santi AldamaDAL · PF/C · DAL@HOU  | $4,700  | 10.3  | 32.8  | **47.0**  |   | +15.8  | +8  | 87  |  
-| 5  |  Ousmane DiengMIL · SF/PF · PHI@MIL  | $4,300  | 5.3  | 20.3  | **34.6**  |   | +5.6  | +15  | 87  |  
-| 6  |  Aaron GordonLAC · PF · LAC@TOR  | $5,900  | 8.2  | 25.5  | **42.4**  |   | +4.3  | +17  | 85  |  
-| 7  |  Moussa CisseDAL · C · DAL@HOU  | $3,000  | 4.2  | 16.7  | **29.2**  |   | +7.7  | +10  | 84  |  
-| 8  |  Jordan WalshBOS · SG · BOS@UTA  | $3,300  | 4.1  | 19.5  | **31.1**  |   | +7.9  | +7  | 79  |  
-| 9  |  Neemias QuetaBOS · C · BOS@UTA  | $5,300  | 15.1  | 32.9  | **49.9**  |   | +15.2  | +1  | 78  |  
-| 10  |  Max ChristieDAL · SG/SF · DAL@HOU  | $3,800  | 3.8  | 19.5  | **31.0**  |   | +4.9  | +8  | 77  |  
-| 11  |  Kel'el WareMIL · C · PHI@MIL  | $7,300  | 13.8  | 41.2  | **54.1**  |   | +7.9  | +5  | 77  |  
-| 12  |  Sergio de LarreaDAL · PG/SG · DAL@HOU  | $3,100  | 0.5  | 13.3  | **23.0**  |   | +0.9  | +17  | 76  |  
-| 13  |  Morez JohnsonDAL · PF/C · DAL@HOU  | $5,300  | 11.1  | 30.8  | **45.1**  |   | +10.5  | +3  | 76  |  
-| 14  |  Derrick WhiteBOS · PG · BOS@UTA  | $6,000  | 13.4  | 36.5  | **50.2**  |   | +11.6  | +2  | 76  |  
-| 15  |  Nikola VucevicORL · PF/C · ORL@DET  | $5,500  | 8.3  | 24.6  | **39.8**  |   | +4.0  | +9  | 76  |  
-Show all 88 players
+| 1  |  Santi AldamaDAL · PF/C · DAL@HOU  | $4,700  | 10.3  | 32.8  | **47.0**  |   | +15.5  | +9  | 89  |  
+| 2  |  LeBron JamesPHI · SF/PF · PHI@MIL  | $7,700  | 20.8  | 38.8  | **61.0**  |   | +12.7  | +10  | 89  |  
+| 3  |  Kel'el WareMIL · C · PHI@MIL  | $7,300  | 17.1  | 43.7  | **59.4**  |   | +13.3  | +9  | 87  |  
+| 4  |  Moussa CisseDAL · C · DAL@HOU  | $3,000  | 4.2  | 16.7  | **29.2**  |   | +7.3  | +11  | 86  |  
+| 5  |  Allen GravesTOR · SF/PF · LAC@TOR  | $4,200  | 5.4  | 21.5  | **35.4**  |   | +6.7  | +14  | 86  |  
+| 6  |  Ousmane DiengMIL · SF/PF · PHI@MIL  | $4,300  | 4.9  | 21.2  | **34.6**  |   | +5.4  | +14  | 84  |  
+| 7  |  Aaron GordonLAC · PF · LAC@TOR  | $5,900  | 8.2  | 25.7  | **42.2**  |   | +4.0  | +17  | 83  |  
+| 8  |  Cam ThomasUTA · PG/SG · BOS@UTA  | $3,900  | 7.8  | 24.4  | **38.5**  |   | +11.6  | +7  | 82  |  
+| 9  |  Neemias QuetaBOS · C · BOS@UTA  | $5,300  | 15.1  | 32.9  | **49.9**  |   | +15.0  | +3  | 78  |  
+| 10  |  Nikola VucevicORL · PF/C · ORL@DET  | $5,500  | 8.3  | 24.6  | **39.8**  |   | +3.8  | +10  | 77  |  
+| 11  |  Derrick WhiteBOS · PG · BOS@UTA  | $6,000  | 13.0  | 36.4  | **50.2**  |   | +11.4  | +5  | 77  |  
+| 12  |  Sergio de LarreaDAL · PG/SG · DAL@HOU  | $3,100  | 0.5  | 13.3  | **23.0**  |   | +0.6  | +19  | 76  |  
+| 13  |  Jaylen BrownPHI · SG/SF · PHI@MIL  | $8,100  | 12.2  | 33.4  | **51.7**  |   | +1.1  | +16  | 76  |  
+| 14  |  Isaiah CollierUTA · PG · BOS@UTA  | $3,300  | 6.4  | 20.0  | **32.9**  |   | +9.3  | +4  | 74  |  
+| 15  |  Brayden BurriesMIL · PG/SG · PHI@MIL  | $6,500  | 10.1  | 35.8  | **47.8**  |   | +6.2  | +7  | 74  |  
+Show all 89 players
 **How it works:** RotoWire’s projected, floor and ceiling stat lines are converted to DraftKings points with the site’s official scoring (1 pt, 0.5 per 3PM, 1.25 reb, 1.5 ast, 2 stl, 2 blk, −0.5 TO, plus double/triple-double bonuses at their projected probability). **Ceiling vs. salary** = a player’s ceiling minus the ceiling typical at his salary on this slate (the slate’s trend line). **Volatility vs. peers** = his (ceiling − floor) ÷ projection minus the typical figure for players with a similar projection, in percentage points; dark dots are the top third of the slate on that measure. Both trend lines ignore the most extreme 10% of players so outliers do not tilt them. Raw volatility is mostly a function of projection size (small projections have proportionally wider ranges), so this isolates who is wider than comparable players. Salaries from the Main · Today · 7:30 PM ET · 5 games slate · 2027-01-01.
 ## **NBA Injury Report**
 Stay on top of who may be out on today's NBA slate, and who could be the next man up to earn extra minutes in a player's absence. For the full list of injured players and their estimated return dates, visit our [NBA injury report](https://www.rotowire.com/basketball/injury-report.php).
