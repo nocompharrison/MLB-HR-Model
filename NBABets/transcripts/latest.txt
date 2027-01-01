@@ -1,20 +1,22 @@
-# NBABets transcripts | 2026-12-31 | updated 2026-12-31 18:54 ET
+# NBABets transcripts | 2027-01-01 | updated 2027-01-01 11:12 ET
 # raw base: https://raw.githubusercontent.com/nocompharrison/MLB-HR-Model/main/
-# 1 files in NBABets/transcripts/2026-12-31:
-NBABets/transcripts/2026-12-31/tD3LE0vmiuQ_ChrisBets_Dec_31st_NBA_Betting_Angles_ChrisBeCappinn_Show.txt
+# 0 files in NBABets/transcripts/2027-01-01:
+
 
 # this run:
 NONE    channel CallingOurShot: nothing new in the date window (or everything already saved)
 NONE    channel whatslaps: nothing new in the date window (or everything already saved)
 NONE    channel JayMoney: nothing new in the date window (or everything already saved)
-NONE    channel ChrisBets: nothing new in the date window (or everything already saved)
-UPCOMING NBAGamblingPod IcM3dKZnSs4 NBA Friday Picks - 1/1/27 | NBA Bets, Player Props and Predi  (not aired yet - scheduled for 12/31/26 9:00PM)
+DEFER   ChrisBets 65LYlSoaYRo Jan 1st  NBA Betting Angles | ChrisBeCappinn Show  (still rate-limited after a new IP - will retry next run)
+NONE    channel NBAGamblingPod: nothing new in the date window (or everything already saved)
 NONE    channel BackdoorFantasy: nothing new in the date window (or everything already saved)
 FAILED  channel NBAPicksPreds: RuntimeError: channel page backup returned no videos
 NONE    channel PickemNBA: nothing new in the date window (or everything already saved)
 NONE    channel CemirGamble: nothing new in the date window (or everything already saved)
 NONE    channel NBAPicks: nothing new in the date window (or everything already saved)
-NONE    channel ActionNetwork: nothing new in the date window (or everything already saved)
+UPCOMING ActionNetwork 1c6jZWxOVn8 Top NBA Picks, Player Props & Best Bets for Saturday 1/2! |   (not aired yet - scheduled for 01/01/27 11:00PM)
 NONE    channel BettingPros: nothing new in the date window (or everything already saved)
-UPCOMING SportsLine y_avCTOePJA CFP Quarterfinal Picks + NBA Bets + EPL | Early Edge  (not aired yet - scheduled for 01/01/27 10:00AM)
+NOCAPS  SportsLine y_avCTOePJA CFP Quarterfinal Picks + NBA Bets + EPL | Early Edge  (no captions; Groq: live stream still processing - audio not final yet)
 NONE    channel CirclesOff: nothing new in the date window (or everything already saved)
+NOTE    changed VPN IP 1 time(s) this run after YouTube rate limits
+NOTE    deferred videos are picked up automatically on the next scheduled run
