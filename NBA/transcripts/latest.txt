@@ -1,4 +1,4 @@
-# NBA transcripts | 2027-01-01 | updated 2027-01-01 18:07 ET
+# NBA transcripts | 2027-01-01 | updated 2027-01-01 18:36 ET
 # raw base: https://raw.githubusercontent.com/nocompharrison/MLB-HR-Model/main/
 # 13 files in NBA/transcripts/2027-01-01:
 NBA/transcripts/2027-01-01/EIkt6sz0wnE_Stokastic_NBA_DFS_Strategy_Friday_1_1_27_DraftKings_FanDuel_NBA_Lineup_Picks.txt
