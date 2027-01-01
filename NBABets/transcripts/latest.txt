@@ -1,4 +1,4 @@
-# NBABets transcripts | 2027-01-01 | updated 2027-01-01 16:12 ET
+# NBABets transcripts | 2027-01-01 | updated 2027-01-01 18:10 ET
 # raw base: https://raw.githubusercontent.com/nocompharrison/MLB-HR-Model/main/
 # 1 files in NBABets/transcripts/2027-01-01:
 NBABets/transcripts/2027-01-01/65LYlSoaYRo_ChrisBets_Jan_1st_NBA_Betting_Angles_ChrisBeCappinn_Show.txt
@@ -7,7 +7,7 @@ NBABets/transcripts/2027-01-01/65LYlSoaYRo_ChrisBets_Jan_1st_NBA_Betting_Angles_
 NONE    channel CallingOurShot: nothing new in the date window (or everything already saved)
 NONE    channel whatslaps: nothing new in the date window (or everything already saved)
 NONE    channel JayMoney: nothing new in the date window (or everything already saved)
-NEW     NBABets/transcripts/2027-01-01/65LYlSoaYRo_ChrisBets_Jan_1st_NBA_Betting_Angles_ChrisBeCappinn_Show.txt  (4,419 words)
+NONE    channel ChrisBets: nothing new in the date window (or everything already saved)
 NONE    channel NBAGamblingPod: nothing new in the date window (or everything already saved)
 NONE    channel BackdoorFantasy: nothing new in the date window (or everything already saved)
 FAILED  channel NBAPicksPreds: RuntimeError: channel page backup returned no videos
