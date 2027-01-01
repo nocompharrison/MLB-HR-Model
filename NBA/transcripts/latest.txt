@@ -1,40 +1,49 @@
-# NBA transcripts | 2027-01-01 | updated 2027-01-01 11:09 ET
+# NBA transcripts | 2027-01-01 | updated 2027-01-01 16:09 ET
 # raw base: https://raw.githubusercontent.com/nocompharrison/MLB-HR-Model/main/
-# 7 files in NBA/transcripts/2027-01-01:
+# 13 files in NBA/transcripts/2027-01-01:
 NBA/transcripts/2027-01-01/EIkt6sz0wnE_Stokastic_NBA_DFS_Strategy_Friday_1_1_27_DraftKings_FanDuel_NBA_Lineup_Picks.txt
 NBA/transcripts/2027-01-01/IcM3dKZnSs4_NBAGamblingPod_NBA_Friday_Picks_1_1_27_NBA_Bets_Player_Props_and_Predictions.txt
+NBA/transcripts/2027-01-01/L0gWx27wEps_WagerTalk_Best_NBA_Picks_Tonight_Clippers_vs_Raptors_Sixers_vs_Bucks_Teddy_Cover.txt
+NBA/transcripts/2027-01-01/LlfZPshurWg_PickDawgz_NBA_Picks_Friday_1_1_27_Jay_s_NBA_Jam_Session.txt
 NBA/transcripts/2027-01-01/MVBjr56nZzo_FantasyAlarm_NBA_DFS_DraftKings_Preview_Top_Picks_Strategies_January_1st.txt
 NBA/transcripts/2027-01-01/N_EMClhIDR8_FantasyAces_Best_NBA_New_Year_Picks_Bets_for_Friday_1_1_27.txt
 NBA/transcripts/2027-01-01/WmNiQtXz3g4_PickDawgz_ORLANDO_MAGIC_VS_DETROIT_PISTONS_FREE_NBA_PICK_PREDICTION_The_Yang_Ang.txt
 NBA/transcripts/2027-01-01/b5_KYnX9Fig_CallingOurShot_Happy_New_Year_Friday_s_NBA_Best_Picks_and_Predictions_for_January_1st.txt
+NBA/transcripts/2027-01-01/gxoNjB7tJeo_WagerTalk_BEST_NBA_Bets_TODAY_Mavericks_vs_Rockets_Celtics_vs_Jazz_Nick_Parsons.txt
+NBA/transcripts/2027-01-01/p6wSLKJ2AnE_LockedOnNBA_BOLD_PREDICTIONS_Lakers_Win_the_West_More_Warriors_and_Thunder_Trades.txt
+NBA/transcripts/2027-01-01/u6I4-5ESyec_PickDawgz_NBA_Alternate_Line_Prediction_01_01_27_The_Extendo_Clip.txt
 NBA/transcripts/2027-01-01/xW5Ektyb93E_PickDawgz_NBA_Picks_Today_1_1_27_Best_Friday_NBA_Bets_are_ON_DECK.txt
+NBA/transcripts/2027-01-01/y_avCTOePJA_SportsLine_CFP_Quarterfinal_Picks_NBA_Bets_EPL_Early_Edge.txt
+# also filed this run under the slate their titles name: NBA/transcripts/2026-12-31
 
 # this run:
 UPCOMING ActionNetwork 1c6jZWxOVn8 Top NBA Picks, Player Props & Best Bets for Saturday 1/2! |   (not aired yet - scheduled for 01/01/27 11:00PM)
 NONE    channel SGPN: nothing new in the date window (or everything already saved)
 NONE    channel SGPNPropcast: nothing new in the date window (or everything already saved)
 NONE    channel VSiN: nothing new in the date window (or everything already saved)
-NONE    channel WagerTalk: nothing new in the date window (or everything already saved)
+NEW     NBA/transcripts/2027-01-01/L0gWx27wEps_WagerTalk_Best_NBA_Picks_Tonight_Clippers_vs_Raptors_Sixers_vs_Bucks_Teddy_Cover.txt  (2,080 words)
+NEW     NBA/transcripts/2027-01-01/gxoNjB7tJeo_WagerTalk_BEST_NBA_Bets_TODAY_Mavericks_vs_Rockets_Celtics_vs_Jazz_Nick_Parsons.txt  (1,680 words)
+NEW     NBA/transcripts/2026-12-31/DZl1-vAWXcI_WagerTalk_BEST_NBA_Bets_TODAY_Nuggets_vs_Timberwolves_Heat_vs_Thunder_Nick_Parso.txt  (1,708 words)
 NONE    channel RotoGrinders: nothing new in the date window (or everything already saved)
 NONE    channel ShipItNation: nothing new in the date window (or everything already saved)
 NONE    channel DFSArmy: nothing new in the date window (or everything already saved)
 NONE    channel DFSArmyLive: nothing new in the date window (or everything already saved)
-NEW     NBA/transcripts/2027-01-01/EIkt6sz0wnE_Stokastic_NBA_DFS_Strategy_Friday_1_1_27_DraftKings_FanDuel_NBA_Lineup_Picks.txt  (3,903 words, via Groq)
+NONE    channel Stokastic: nothing new in the date window (or everything already saved)
 NONE    channel RotoWire: nothing new in the date window (or everything already saved)
-UPCOMING LockedOnNBA p6wSLKJ2AnE BOLD PREDICTIONS: Lakers Win the West, More Warriors and Thu  (not aired yet - scheduled for 01/01/27 12:00PM)
+NEW     NBA/transcripts/2027-01-01/p6wSLKJ2AnE_LockedOnNBA_BOLD_PREDICTIONS_Lakers_Win_the_West_More_Warriors_and_Thunder_Trades.txt  (7,814 words)
 NONE    channel HoopBall: nothing new in the date window (or everything already saved)
-NEW     NBA/transcripts/2027-01-01/IcM3dKZnSs4_NBAGamblingPod_NBA_Friday_Picks_1_1_27_NBA_Bets_Player_Props_and_Predictions.txt  (6,199 words)
-NEW     NBA/transcripts/2027-01-01/b5_KYnX9Fig_CallingOurShot_Happy_New_Year_Friday_s_NBA_Best_Picks_and_Predictions_for_January_1st.txt  (2,748 words)
+NONE    channel NBAGamblingPod: nothing new in the date window (or everything already saved)
+NONE    channel CallingOurShot: nothing new in the date window (or everything already saved)
 NONE    channel JayMoney: nothing new in the date window (or everything already saved)
 NONE    channel LandYourBets: nothing new in the date window (or everything already saved)
 NONE    channel BettingPros: nothing new in the date window (or everything already saved)
-NOCAPS  SportsLine y_avCTOePJA CFP Quarterfinal Picks + NBA Bets + EPL | Early Edge  (no captions; Groq: live stream still processing - audio not final yet)
+NEW     NBA/transcripts/2027-01-01/y_avCTOePJA_SportsLine_CFP_Quarterfinal_Picks_NBA_Bets_EPL_Early_Edge.txt  (8,991 words)
 NONE    channel CirclesOff: nothing new in the date window (or everything already saved)
 NONE    channel SlopRules: nothing new in the date window (or everything already saved)
 NONE    channel MattyChucks: nothing new in the date window (or everything already saved)
-NEW     NBA/transcripts/2027-01-01/MVBjr56nZzo_FantasyAlarm_NBA_DFS_DraftKings_Preview_Top_Picks_Strategies_January_1st.txt  (6,425 words)
-NEW     NBA/transcripts/2027-01-01/N_EMClhIDR8_FantasyAces_Best_NBA_New_Year_Picks_Bets_for_Friday_1_1_27.txt  (3,404 words)
-NEW     NBA/transcripts/2027-01-01/WmNiQtXz3g4_PickDawgz_ORLANDO_MAGIC_VS_DETROIT_PISTONS_FREE_NBA_PICK_PREDICTION_The_Yang_Ang.txt  (454 words)
-NEW     NBA/transcripts/2027-01-01/xW5Ektyb93E_PickDawgz_NBA_Picks_Today_1_1_27_Best_Friday_NBA_Bets_are_ON_DECK.txt  (2,610 words)
+NONE    channel FantasyAlarm: nothing new in the date window (or everything already saved)
+NONE    channel FantasyAces: nothing new in the date window (or everything already saved)
+NEW     NBA/transcripts/2027-01-01/u6I4-5ESyec_PickDawgz_NBA_Alternate_Line_Prediction_01_01_27_The_Extendo_Clip.txt  (1,148 words)
+NEW     NBA/transcripts/2027-01-01/LlfZPshurWg_PickDawgz_NBA_Picks_Friday_1_1_27_Jay_s_NBA_Jam_Session.txt  (1,694 words)
 NONE    channel KrisFDHelp: nothing new in the date window (or everything already saved)
 NOTE    changed VPN IP 1 time(s) this run after YouTube rate limits
