@@ -1,30 +1,32 @@
-TITLE	FanDuel lineup plan - 01/01/2027  (built 6:42 PM)			
-READY	9 of 9 entries ready.   |   STACKS FIRED: AI: Leverage (Top projection, medium owned) - details below   |   PLAYING AI: Leverage in Bro Code (5 games). WHY: STACK FIRED - Top projection, medium owned; it is the only stack that fired. Without it: Sims p80.			
+TITLE	FanDuel lineup plan - 01/01/2027  (built 7:28 PM)			
+READY	9 of 9 entries ready.   |   STACKS FIRED: My Projection (Even build on big favorites), AI: Leverage (Top projection, medium owned) - details below   |   PLAYING AI: Tournament in Bro Code (5 games). WHY: the 4-6 game switch fired - the sources project AI: Tournament 29.9 points higher than Sims Optimal, and 25+ means play AI: Tournament. Without it: Sims Optimal. Sim run: 01/01 19:27.			
 ENTRY	WHY THESE LINEUPS ARE PLAYING			your entries start below this box
-HEAD	BRO CODE PLAYS: AI: Leverage			
-WHY	Reason: a stack fired and no switch did, so the stack lineup replaces the default. Without the stack it would have been Sims p80.			
+HEAD	BRO CODE PLAYS: AI: Tournament			
+WHY	Reason: the 4-6 game switch fired - the sources project AI: Tournament 29.9 points higher than Sims Optimal, and 25+ means play AI: Tournament. Without it: Sims			
+WHY	   Optimal. Sim run: 01/01 19:27.			
 HEAD	HOW THE STACK PICK WAS MADE			
-WHY	1. Did a Bro Code switch fire? NO, so a stack can play.			
-WHY	2. How many stacks fired? One: AI: Leverage. Nothing to choose between.			
-WHY	Result: AI: Leverage plays in Bro Code.			
-WHY	How far to trust it: on past nights with no switch, this pick went 5-3 against the default, +8 a night. The highest-price step went 6-2 on 8 nights. Small samples.			
+WHY	1. Did a Bro Code switch fire? YES, it plays AI: Tournament. A switch comes before a stack, so the stack was not used in Bro Code.			
+WHY	   - Why: on past nights when a switch fired, the stack lineup went 2-10 against it, about 29 points worse (11/16-12/27).			
 HEAD	WHAT FIRED, AND WHERE IT PLAYS			
+WHY	My Projection - "Even build on big favorites" (stack #9 on the list). Was the top lineup on the 4 nights it fired before 12/28.			
+WHY	   - Fired because: most expensive player $9,200 (needs $9,000 to $9,300); players at $4,500 or less 1 (needs 1 or more); players on 7+ point favorites 8 (needs 2 or			
+WHY	     more); salary spread $1,492 (needs $1,625 or less).			
+WHY	   - Plays in: league - FORCED INTO 100-Player Contest ($2 - Top 12 Win) (entry 3796164100); SportsLine left out; tournament - FORCED INTO $10K Fri NBA Pick 'N Roll (25			
+WHY	     Entries Max) (entry 3796165007); DraftEdge left out; Max moved to entry 3796164171.			
 WHY	AI: Leverage - "Top projection, medium owned" (stack #10 on the list). Was the top lineup on the 3 nights it fired before 12/28.			
-WHY	   - Fired because: total ownership 189% (needs 165% to 252%); projection rank 1 (needs exactly 1).			
-WHY	   - Plays in: league - already in 26-27🏀 Spicy🌶️Friday (NBA Contest 11) (entry 3796163943); tournament - FORCED INTO $10K Fri NBA Pick 'N Roll (25 Entries Max) (entry			
-WHY	     3796165007); Max moved to entry 3796165079.			
+WHY	   - Fired because: total ownership 227% (needs 165% to 252%); projection rank 1 (needs exactly 1).			
+WHY	   - Plays in: league - FORCED INTO 100-Player Contest ($2 - Top 12 Win) (entry 3796164099); Weighted = FantasyLabs left out; tournament - FORCED INTO $1.2K Fri NBA			
+WHY	     Dribbler (Single Entry) (entry 3796165079); Sims left out; AI: League moved to entry 3796164169.			
 WHY	A stack is a checklist for one source. Every fired lineup gets a league and a tournament; only one can play in Bro Code.			
 HEAD	SALARY WATCH (tracking only)			
+WHY	   - AI: League needs a top salary of $9,700 or more (originally $9,300 or more); tonight it is Joel Embiid at $7,900. Salary is the ONLY rule it missed. Past wins: Cade			
+WHY	     Cunningham $9,900 (11/12), Alperen Sengun $9,400 (11/13), Alperen Sengun $9,800 (11/15), Scottie Barnes $9,300 (11/23), Cooper Flagg $11,500 (12/22).			
 WHY	   - SportsLine needs a top salary of $10,400 or more (originally $10,000 or more); tonight it is Alperen Sengun at $10,100. Salary is the ONLY rule it missed. Past wins:			
 WHY	     Jayson Tatum $10,000 (10/27), Nikola Jokic $11,900 (11/30), Victor Wembanyama $12,800 (12/02), Shai Gilgeous-Alexander $10,200 (12/25).			
 WHY	   - AVG needs a top salary of $9,800 or more (originally $9,400 or more); tonight it is Joel Embiid at $7,900. Salary is the ONLY rule it missed. Past wins: Nikola Jokic			
 WHY	     $11,900 (10/24), Jalen Johnson $9,600 (11/20), Victor Wembanyama $12,700 (11/21), Karl-Anthony Towns $9,400 (11/25).			
-WHY	   - My Projection needs a top salary of $9,000 to $9,300 (originally $8,500 to $9,000); tonight it is Joel Embiid at $7,900. Salary is the ONLY rule it missed. Past			
-WHY	     wins: Donovan Mitchell $8,600 (10/28), Franz Wagner $8,900 (11/10), Jamal Murray $8,500 (11/11), Donovan Mitchell $9,000 (12/03).			
-WHY	   - Max needs a top salary of $13,000 or more (originally $12,500 or more); tonight it is Paul George at $7,600. Salary is the ONLY rule it missed. Past wins: Luka			
-WHY	     Doncic $12,500 (11/17), Victor Wembanyama $12,700 (11/21), Victor Wembanyama $13,200 (12/20).			
-WHY	   - Weighted needs a top salary of $9,800 or more (originally $9,400 or more); tonight it is Joel Embiid at $7,900. Salary is the ONLY rule it missed. Past wins: Victor			
-WHY	     Wembanyama $12,700 (11/21), Karl-Anthony Towns $9,400 (11/25), Victor Wembanyama $12,900 (12/08).			
+WHY	   - My Projection needs a top salary of $9,000 to $9,300 (originally $8,500 to $9,000); tonight it is Tyrese Maxey at $9,200. Past wins: Donovan Mitchell $8,600 (10/28),			
+WHY	     Franz Wagner $8,900 (11/10), Jamal Murray $8,500 (11/11), Donovan Mitchell $9,000 (12/03).			
 HEAD	TOP-SALARY LIMITS TONIGHT			
 WHY	market-adjusted. The 10 priciest players average $11,350 now (20 nights of prices). Top-salary limits tonight: FantasyLabs $12,300 or less (was $11,700 or less);			
 WHY	   Best 4 Avg $9,700 or more (was $9,300 or more); AI: League $9,700 or more (was $9,300 or more); SportsLine $10,400 or more (was $10,000 or more); AVG $9,800 or more			
@@ -33,20 +35,22 @@ WHY	   $9,000); Max $13,000 or more (was $12,500 or more); Weighted $9,800 or mo
 WHY	How they move: each limit comes from the past wins, converted to tonight's prices with the average price of the 10 most expensive players in the league. One player			
 WHY	   getting pricier does not move them much; the whole market does.			
 HEAD	EVERYTHING ELSE			
-WHY	Leagues: ranked by sheet support (how many sheet lineups share the players). Tournaments: FantasyLabs (7+ games) and Max (4+ games) first, then highest projection			
-WHY	   (average of DFF, FantasyLabs, Best 4).			
+WHY	Leagues: ranked by sheet support (how many sheet lineups share the players). Tournaments: FantasyLabs (7+ games) and Max (4+ games) first, then sheet support (the			
+WHY	   projections could not be read tonight).			
 HEAD	WHY EACH ENTRY HAS ITS LINEUP			
-WHY	   - 26-27🏀 Spicy🌶️Friday (NBA Contest 11) (entry 3796163943): AI: Leverage. See above.			
-WHY	   - 100-Player Contest (entry 3796164098): FantasyLabs = Best 4 Avg. Leagues pool #1: FantasyLabs = Best 4 Avg (sheet support 62%)			
-WHY	   - 100-Player Contest (entry 3796164099): AI: League. Leagues pool #2: AI: League (sheet support 61%)			
-WHY	   - 100-Player Contest (entry 3796164100): SportsLine. Leagues pool #3: SportsLine (sheet support 43%)			
-WHY	   - $10K Fri NBA Pick 'N Roll (25 Entries Max) (entry 3796165007): AI: Leverage. STACK FIRED: AI: Leverage (Top projection, medium owned) -> forced into the highest-			
-WHY	     paying tournament; Max moved to entry 3796165079			
-WHY	   - $1.2K Fri NBA Dribbler (Single Entry) (entry 3796165079): Max. Tournaments pool #1: Max (projection 327.7) - moved here from entry 3796165007 to make room for the			
-WHY	     AI: Leverage stack			
-WHY	   - $1K Fri NBA Swat (3 Entries Max) (entry 3796164168): AI: Tournament. Tournaments pool #3: AI: Tournament (projection 328.1)			
-WHY	   - $1K Fri NBA Swat (3 Entries Max) (entry 3796164169): Ceiling. Tournaments pool #4: Ceiling (projection 325.3)			
-WHY	   - $1K Fri NBA Swat (3 Entries Max) (entry 3796164171): My Projection. Tournaments pool #5: My Projection (projection 321.5)			
+WHY	   - 26-27🏀 Spicy🌶️Friday (NBA Contest 11) (entry 3796163943): AI: Tournament. See above.			
+WHY	   - 100-Player Contest (entry 3796164098): Market. Leagues pool #1: Market (sheet support 63%)			
+WHY	   - 100-Player Contest (entry 3796164099): AI: Leverage. STACK FIRED: AI: Leverage (Top projection, medium owned) -> forced in; Weighted = FantasyLabs left out			
+WHY	   - 100-Player Contest (entry 3796164100): My Projection. STACK FIRED: My Projection (Even build on big favorites) -> forced in; SportsLine left out			
+WHY	   - $10K Fri NBA Pick 'N Roll (25 Entries Max) (entry 3796165007): My Projection. STACK FIRED: My Projection (Even build on big favorites) -> forced into the highest-			
+WHY	     paying tournament; DraftEdge left out; Max moved to entry 3796164171			
+WHY	   - $1.2K Fri NBA Dribbler (Single Entry) (entry 3796165079): AI: Leverage. STACK FIRED: AI: Leverage (Top projection, medium owned) -> forced into the highest-paying			
+WHY	     tournament; Sims left out; AI: League moved to entry 3796164169			
+WHY	   - $1K Fri NBA Swat (3 Entries Max) (entry 3796164168): Ceiling. Tournaments pool #3: Ceiling (sheet support 53%)			
+WHY	   - $1K Fri NBA Swat (3 Entries Max) (entry 3796164169): AI: League. Tournaments pool #2: AI: League (sheet support 54%) - moved here from entry 3796165079 to make room			
+WHY	     for the AI: Leverage stack			
+WHY	   - $1K Fri NBA Swat (3 Entries Max) (entry 3796164171): Max. Tournaments pool #1: Max (sheet support 59%) - moved here from entry 3796165007 to make room for the My			
+WHY	     Projection stack			
 END				
 ENTRY				
 END				
@@ -54,129 +58,129 @@ ENTRY
 END				
 ENTRY				
 END				
-ENTRY	26-27🏀 Spicy🌶️Friday (NBA Contest 11) ($25, 6/20 entered, LEAGUE)			entry 3796163943
-HEAD	Optimal Lineup - AI: Leverage	Pos	Salary	Projection
-WHY	PLAYING AI: Leverage in Bro Code (5 games). WHY: STACK FIRED - Top projection, medium owned; it is the only stack that fired. Without it: Sims p80.			
-ROW	Immanuel Quickley	PG	7300	38.29
-ROW	RJ Barrett	SG	7300	40.12
-ROW	Paul George	SF	7600	42.68
-ROW	Collin Murray-Boyles	PF	7200	38.47
-ROW	Joel Embiid	C	7900	40.84
-ROW	Santi Aldama	G/F	4200	31.06
-ROW	Kel'el Ware	F/C	7000	38.88
-ROW	Derrick White	UTIL	6200	36.19
-ROW	Payton Pritchard	UTIL	5300	33.64
-TOTAL	Total		60000	340.17
+ENTRY	26-27🏀 Spicy🌶️Friday (NBA Contest 11) ($25, 7/20 entered, LEAGUE)			entry 3796163943
+HEAD	Optimal Lineup - AI: Tournament	Pos	Salary	Projection
+WHY	PLAYING AI: Tournament in Bro Code (5 games). WHY: the 4-6 game switch fired - the sources project AI: Tournament 29.9 points higher than Sims Optimal, and 25+ means play AI: Tournament. Without it: Sims Optimal. Sim run: 01/01 19:27.			
+ROW	Derrick White	PG	6200	36.30
+ROW	RJ Barrett	SG	7300	39.85
+ROW	Kevin Durant	SF	6600	34.92
+ROW	Santi Aldama	PF	4200	31.08
+ROW	Joel Embiid	C	7900	41.06
+ROW	Payton Pritchard	G/F	5300	33.63
+ROW	Kel'el Ware	F/C	7000	38.69
+ROW	Keyonte George	UTIL	7700	37.56
+ROW	Paul George	UTIL	7600	42.69
+TOTAL	Total		59800	335.78
 END				
 ENTRY	100-Player Contest ($2 - Top 12 Win) ($2, 100/100 entered - full, LEAGUE)			entry 3796164098
-HEAD	Optimal Lineup - FantasyLabs = Best 4 Avg	Pos	Salary	Projection
-WHY	Leagues pool #1: FantasyLabs = Best 4 Avg (sheet support 62%)			
-ROW	Immanuel Quickley	PG	7300	38.29
-ROW	RJ Barrett	SG	7300	40.12
-ROW	Paul George	SF	7600	42.68
-ROW	Morez Johnson	PF	5800	29.56
-ROW	Kel'el Ware	C	7000	38.88
-ROW	Derrick White	G/F	6200	36.19
-ROW	Jaylen Brown	F/C	7400	36.83
-ROW	Brayden Burries	UTIL	6100	34.35
-ROW	Payton Pritchard	UTIL	5300	33.64
-TOTAL	Total		60000	330.54
+HEAD	Optimal Lineup - Market	Pos	Salary	Projection
+WHY	Leagues pool #1: Market (sheet support 63%)			
+ROW	Amen Thompson	PG	6400	34.17
+ROW	RJ Barrett	SG	7300	39.85
+ROW	Paul George	SF	7600	42.69
+ROW	Morez Johnson	PF	5800	29.57
+ROW	Joel Embiid	C	7900	41.06
+ROW	Derrick White	G/F	6200	36.30
+ROW	Kel'el Ware	F/C	7000	38.69
+ROW	Brayden Burries	UTIL	6100	34.72
+ROW	Payton Pritchard	UTIL	5300	33.63
+TOTAL	Total		59600	330.67
 END				
 ENTRY	100-Player Contest ($2 - Top 12 Win) ($2, 100/100 entered - full, LEAGUE)			entry 3796164099
-HEAD	Optimal Lineup - AI: League	Pos	Salary	Projection
-WHY	Leagues pool #2: AI: League (sheet support 61%)			
-ROW	Immanuel Quickley	PG	7300	38.29
-ROW	Payton Pritchard	SG	5300	33.64
-ROW	RJ Barrett	SF	7300	40.12
-ROW	Santi Aldama	PF	4200	31.06
-ROW	Joel Embiid	C	7900	40.84
-ROW	Paul George	G/F	7600	42.68
-ROW	Kel'el Ware	F/C	7000	38.88
-ROW	Derrick White	UTIL	6200	36.19
-ROW	Lauri Markkanen	UTIL	6900	34.68
-TOTAL	Total		59700	336.38
+HEAD	Optimal Lineup - AI: Leverage	Pos	Salary	Projection
+WHY	STACK FIRED: AI: Leverage (Top projection, medium owned) -> forced in; Weighted = FantasyLabs left out			
+ROW	Immanuel Quickley	PG	7300	38.43
+ROW	Brayden Burries	SG	6100	34.72
+ROW	RJ Barrett	SF	7300	39.85
+ROW	Collin Murray-Boyles	PF	7200	38.41
+ROW	Joel Embiid	C	7900	41.06
+ROW	Santi Aldama	G/F	4200	31.08
+ROW	Kel'el Ware	F/C	7000	38.69
+ROW	Payton Pritchard	UTIL	5300	33.63
+ROW	Paul George	UTIL	7600	42.69
+TOTAL	Total		59900	338.56
 END				
 ENTRY	100-Player Contest ($2 - Top 12 Win) ($2, 100/100 entered - full, LEAGUE)			entry 3796164100
-HEAD	Optimal Lineup - SportsLine	Pos	Salary	Projection
-WHY	Leagues pool #3: SportsLine (sheet support 43%)			
-ROW	Immanuel Quickley	PG	7300	38.29
-ROW	Amen Thompson	SG	6400	33.63
-ROW	RJ Barrett	SF	7300	40.12
-ROW	Lauri Markkanen	PF	6900	34.68
-ROW	Alperen Sengun	C	10100	45.98
-ROW	Derrick White	G/F	6200	36.19
-ROW	Kevin Durant	F/C	6600	34.85
-ROW	Max Christie	UTIL	3900	22.99
-ROW	Payton Pritchard	UTIL	5300	33.64
-TOTAL	Total		60000	320.37
+HEAD	Optimal Lineup - My Projection	Pos	Salary	Projection
+WHY	STACK FIRED: My Projection (Even build on big favorites) -> forced in; SportsLine left out			
+ROW	Tyrese Maxey	PG	9200	41.28
+ROW	Amen Thompson	SG	6400	34.17
+ROW	Paul George	SF	7600	42.69
+ROW	Allen Graves	PF	3800	21.18
+ROW	Joel Embiid	C	7900	41.06
+ROW	Derrick White	G/F	6200	36.30
+ROW	Jaylen Brown	F/C	7400	36.80
+ROW	Brayden Burries	UTIL	6100	34.72
+ROW	Payton Pritchard	UTIL	5300	33.63
+TOTAL	Total		59900	321.82
 END				
 ENTRY	$10K Fri NBA Pick 'N Roll (25 Entries Max) ($2.22, 5362/5362 entered - full, guaranteed, $10,000 prizes, TOURNAMENT)			entry 3796165007
-HEAD	Optimal Lineup - AI: Leverage	Pos	Salary	Projection
-WHY	STACK FIRED: AI: Leverage (Top projection, medium owned) -> forced into the highest-paying tournament; Max moved to entry 3796165079			
-ROW	Immanuel Quickley	PG	7300	38.29
-ROW	RJ Barrett	SG	7300	40.12
-ROW	Paul George	SF	7600	42.68
-ROW	Collin Murray-Boyles	PF	7200	38.47
-ROW	Joel Embiid	C	7900	40.84
-ROW	Santi Aldama	G/F	4200	31.06
-ROW	Kel'el Ware	F/C	7000	38.88
-ROW	Derrick White	UTIL	6200	36.19
-ROW	Payton Pritchard	UTIL	5300	33.64
-TOTAL	Total		60000	340.17
+HEAD	Optimal Lineup - My Projection	Pos	Salary	Projection
+WHY	STACK FIRED: My Projection (Even build on big favorites) -> forced into the highest-paying tournament; DraftEdge left out; Max moved to entry 3796164171			
+ROW	Tyrese Maxey	PG	9200	41.28
+ROW	Amen Thompson	SG	6400	34.17
+ROW	Paul George	SF	7600	42.69
+ROW	Allen Graves	PF	3800	21.18
+ROW	Joel Embiid	C	7900	41.06
+ROW	Derrick White	G/F	6200	36.30
+ROW	Jaylen Brown	F/C	7400	36.80
+ROW	Brayden Burries	UTIL	6100	34.72
+ROW	Payton Pritchard	UTIL	5300	33.63
+TOTAL	Total		59900	321.82
 END				
 ENTRY	$1.2K Fri NBA Dribbler (Single Entry) ($1, 1428/1428 entered - full, guaranteed, $1,200 prizes, TOURNAMENT)			entry 3796165079
-HEAD	Optimal Lineup - Max	Pos	Salary	Projection
-WHY	Tournaments pool #1: Max (projection 327.7) - moved here from entry 3796165007 to make room for the AI: Leverage stack			
-ROW	Immanuel Quickley	PG	7300	38.29
-ROW	RJ Barrett	SG	7300	40.12
-ROW	Paul George	SF	7600	42.68
-ROW	Morez Johnson	PF	5800	29.56
-ROW	Kel'el Ware	C	7000	38.88
-ROW	Derrick White	G/F	6200	36.19
-ROW	Jaylen Brown	F/C	7400	36.83
-ROW	Brayden Burries	UTIL	6100	34.35
-ROW	Payton Pritchard	UTIL	5300	33.64
-TOTAL	Total		60000	330.54
+HEAD	Optimal Lineup - AI: Leverage	Pos	Salary	Projection
+WHY	STACK FIRED: AI: Leverage (Top projection, medium owned) -> forced into the highest-paying tournament; Sims left out; AI: League moved to entry 3796164169			
+ROW	Immanuel Quickley	PG	7300	38.43
+ROW	Brayden Burries	SG	6100	34.72
+ROW	RJ Barrett	SF	7300	39.85
+ROW	Collin Murray-Boyles	PF	7200	38.41
+ROW	Joel Embiid	C	7900	41.06
+ROW	Santi Aldama	G/F	4200	31.08
+ROW	Kel'el Ware	F/C	7000	38.69
+ROW	Payton Pritchard	UTIL	5300	33.63
+ROW	Paul George	UTIL	7600	42.69
+TOTAL	Total		59900	338.56
 END				
 ENTRY	$1K Fri NBA Swat (3 Entries Max) ($1, 1190/1190 entered - full, guaranteed, $1,000 prizes, TOURNAMENT)			entry 3796164168
-HEAD	Optimal Lineup - AI: Tournament	Pos	Salary	Projection
-WHY	Tournaments pool #3: AI: Tournament (projection 328.1)			
-ROW	Derrick White	PG	6200	36.19
-ROW	RJ Barrett	SG	7300	40.12
-ROW	Jaylen Brown	SF	7400	36.83
-ROW	Santi Aldama	PF	4200	31.06
-ROW	Joel Embiid	C	7900	40.84
-ROW	Paul George	G/F	7600	42.68
-ROW	Neemias Queta	F/C	5900	32.09
-ROW	Keyonte George	UTIL	7700	37.54
-ROW	Payton Pritchard	UTIL	5300	33.64
-TOTAL	Total		59500	330.98
+HEAD	Optimal Lineup - Ceiling	Pos	Salary	Projection
+WHY	Tournaments pool #3: Ceiling (sheet support 53%)			
+ROW	Keyonte George	PG	7700	37.56
+ROW	RJ Barrett	SG	7300	39.85
+ROW	Paul George	SF	7600	42.69
+ROW	Lauri Markkanen	PF	6900	34.68
+ROW	Joel Embiid	C	7900	41.06
+ROW	Derrick White	G/F	6200	36.30
+ROW	Kel'el Ware	F/C	7000	38.69
+ROW	Max Christie	UTIL	3900	23.70
+ROW	Payton Pritchard	UTIL	5300	33.63
+TOTAL	Total		59800	328.15
 END				
 ENTRY	$1K Fri NBA Swat (3 Entries Max) ($1, 1190/1190 entered - full, guaranteed, $1,000 prizes, TOURNAMENT)			entry 3796164169
-HEAD	Optimal Lineup - Ceiling	Pos	Salary	Projection
-WHY	Tournaments pool #4: Ceiling (projection 325.3)			
-ROW	Keyonte George	PG	7700	37.54
-ROW	RJ Barrett	SG	7300	40.12
-ROW	Paul George	SF	7600	42.68
-ROW	Lauri Markkanen	PF	6900	34.68
-ROW	Joel Embiid	C	7900	40.84
-ROW	Derrick White	G/F	6200	36.19
-ROW	Kel'el Ware	F/C	7000	38.88
-ROW	Max Christie	UTIL	3900	22.99
-ROW	Payton Pritchard	UTIL	5300	33.64
-TOTAL	Total		59800	327.55
+HEAD	Optimal Lineup - AI: League	Pos	Salary	Projection
+WHY	Tournaments pool #2: AI: League (sheet support 54%) - moved here from entry 3796165079 to make room for the AI: Leverage stack			
+ROW	Immanuel Quickley	PG	7300	38.43
+ROW	RJ Barrett	SG	7300	39.85
+ROW	Paul George	SF	7600	42.69
+ROW	Collin Murray-Boyles	PF	7200	38.41
+ROW	Kel'el Ware	C	7000	38.69
+ROW	Santi Aldama	G/F	4200	31.08
+ROW	Joel Embiid	F/C	7900	41.06
+ROW	Derrick White	UTIL	6200	36.30
+ROW	Payton Pritchard	UTIL	5300	33.63
+TOTAL	Total		60000	340.13
 END				
 ENTRY	$1K Fri NBA Swat (3 Entries Max) ($1, 1190/1190 entered - full, guaranteed, $1,000 prizes, TOURNAMENT)			entry 3796164171
-HEAD	Optimal Lineup - My Projection	Pos	Salary	Projection
-WHY	Tournaments pool #5: My Projection (projection 321.5)			
-ROW	Immanuel Quickley	PG	7300	38.29
-ROW	RJ Barrett	SG	7300	40.12
-ROW	Paul George	SF	7600	42.68
-ROW	Lauri Markkanen	PF	6900	34.68
-ROW	Joel Embiid	C	7900	40.84
-ROW	Derrick White	G/F	6200	36.19
-ROW	Jaylen Brown	F/C	7400	36.83
-ROW	Payton Pritchard	UTIL	5300	33.64
-ROW	Allen Graves	UTIL	3800	21.11
-TOTAL	Total		59700	324.38
+HEAD	Optimal Lineup - Max	Pos	Salary	Projection
+WHY	Tournaments pool #1: Max (sheet support 59%) - moved here from entry 3796165007 to make room for the My Projection stack			
+ROW	Immanuel Quickley	PG	7300	38.43
+ROW	RJ Barrett	SG	7300	39.85
+ROW	Paul George	SF	7600	42.69
+ROW	Morez Johnson	PF	5800	29.57
+ROW	Joel Embiid	C	7900	41.06
+ROW	Derrick White	G/F	6200	36.30
+ROW	Kel'el Ware	F/C	7000	38.69
+ROW	Brayden Burries	UTIL	6100	34.72
+ROW	Zaccharie Risacher	UTIL	4800	27.43
+TOTAL	Total		60000	328.73
 END				
