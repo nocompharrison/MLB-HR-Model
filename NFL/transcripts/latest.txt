@@ -1,11 +1,14 @@
-# NFL transcripts | week 17 | updated 2027-01-01 20:15 ET
+# NFL transcripts | week 17 | updated 2027-01-02 06:49 ET
 # raw base: https://raw.githubusercontent.com/nocompharrison/MLB-HR-Model/main/
-# 60 files in NFL/transcripts/week-17:
+# 75 files in NFL/transcripts/week-17:
 NFL/transcripts/week-17/006QULrSad8_SGPN_Bills_vs_Dolphins_Prediction_Picks_Best_Bets_NFL_Week_17.txt
 NFL/transcripts/week-17/0I8d9OZDcMc_Footballers_Championship_MEGA_SHOW_Fantasy_Football_2026_Ep_2045.txt
 NFL/transcripts/week-17/0r1Tm8WEPtM_ActionNetwork_Top_Week_17_Waiver_Wire_Targets_NFL_Fantasy_Football_RBs_WRs_Priority.txt
 NFL/transcripts/week-17/14qGvcTo0Jw_TheAudible_On_the_Hotseat_Who_Can_You_Trust_With_a_Title_on_the_Line.txt
+NFL/transcripts/week-17/2ZOAzLa7dic_RotoGrinders_Beer_s_Daily_Fantasy_Six_Pack_Week_17_NFL_Breakdown.txt
+NFL/transcripts/week-17/3Vm9AtYx-c8_PickDawgz_Commanders_vs_Jaguars_Picks_Predictions_1_2_27_NFL_Picks_Best_Bets.txt
 NFL/transcripts/week-17/3dMYnDtqwXg_DFSArmy_NFL_Week_17_FanDuel_First_Look_George_Pickens_vs_CeeDee_Lamb_Full_DFS.txt
+NFL/transcripts/week-17/6UpaqqT8I5E_ActionNetwork_Commanders_vs_Jaguars_Prediction_Picks_NFL_Best_Bets_Odds_For_Saturday.txt
 NFL/transcripts/week-17/6iKjuPqw1M4_SGPN_Commanders_vs_Jaguars_Prediction_Picks_Best_Bets_NFL_Week_17.txt
 NFL/transcripts/week-17/8LMfbTvR-QY_Stokastic_NFL_DFS_First_Look_Week_17_Picks_NFL_DFS_Strategy.txt
 NFL/transcripts/week-17/8kvOVOF0p0s_SGPN_Seahawks_vs_Panthers_Prediction_Picks_Best_Bets_NFL_Week_17.txt
@@ -13,6 +16,7 @@ NFL/transcripts/week-17/9dTRnk4KTes_ActionNetwork_FULL_NFL_Week_17_Betting_Previ
 NFL/transcripts/week-17/BbJsWW8zao0_SGPN_Lions_vs_Bears_Prediction_Picks_Best_Bets_NFL_Week_17.txt
 NFL/transcripts/week-17/CHrUzDbU24c_TheAudible_NFL_DFS_Week_17_Best_DraftKings_Plays_Stacks_Sleepers_Fades_Main_Slate.txt
 NFL/transcripts/week-17/CoivA_-gTFE_DFSArmy_NFL_Week_17_DraftKings_First_Look_with_FFootballGeek_Main_Slate_Picks.txt
+NFL/transcripts/week-17/DhA-QDhc5to_CallingOurShot_NFL_Week_17_Best_Picks_Predictions_12_4_Run_Saturday_Sunday_Monday.txt
 NFL/transcripts/week-17/EKKOLQ0p5KE_TheAudible_Fantasy_Championship_Waiver_Wire_Audric_Estime_Rattler_Winston_The_Aud.txt
 NFL/transcripts/week-17/F8iWTooPwYU_BettingPros_Top_NFL_Picks_for_TNF_and_Saturday_Slate_Best_Bets_Props_Predictions_W.txt
 NFL/transcripts/week-17/Fdpa08cPx9Q_PickDawgz_Ravens_vs_Bengals_Picks_Predictions_12_31_26_Thursday_Night_Football_P.txt
@@ -20,20 +24,25 @@ NFL/transcripts/week-17/Iv8HrYbUAcc_SGPN_Giants_vs_Cowboys_Prediction_Picks_Best
 NFL/transcripts/week-17/K3l_VqGAPic_BettingPros_NFL_Week_17_Early_Picks_Line_Movement_Predictions_2026.txt
 NFL/transcripts/week-17/Kc7JID_Hh4k_SGPN_Rams_vs_Buccaneers_Prediction_Picks_Best_Bets_NFL_Week_17.txt
 NFL/transcripts/week-17/L_m_DM8luBI_FantasyAlarm_Fantasy_Football_CHAMPIONSHIP_Week_Start_Sit_Show.txt
+NFL/transcripts/week-17/MK-n1_5wFlA_DFSArmy_NFL_Week_17_DraftKings_DFS_Tournament_Tactics_Top_Plays_Stacks_GPP_Str.txt
 NFL/transcripts/week-17/NOvUEptqdlk_Stokastic_Ravens_Bengals_Showdown_Strategy_TNF_Week_17_DFS_Picks_NFL_DFS_Strateg.txt
 NFL/transcripts/week-17/OIxGgvbqC8I_TheAudible_Lions_vs_Bears_oh_my_Can_Justin_Jefferson_deliver_in_fantasy_champions.txt
 NFL/transcripts/week-17/Qig_JrmuYFI_DFSArmy_Ravens_vs_Bengals_Showdown_Breakdown_Thursday_Night_Football_DraftKing.txt
+NFL/transcripts/week-17/RnxhW9GDLO4_Stokastic_NFL_DFS_Sims_Tournament_Strategy_Week_17_NFL_DFS_Strategy.txt
 NFL/transcripts/week-17/Ro0nRQu4LvQ_ActionNetwork_NFL_Week_17_Best_Bets_Player_Props_SGPs_Longshots_Brandon_s_Playground.txt
+NFL/transcripts/week-17/RwFbl_U_gR4_FantasyAlarm_The_BEST_Week_17_Fantasy_Football_Plays_with_guest_k.txt
 NFL/transcripts/week-17/S2iM1Jeddzk_PlayerProfiler_Top_10_Takeaways_Jeremiah_Smith_to_Dolphins_Mestemaker_to_Jets.txt
 NFL/transcripts/week-17/ScumGJzG3Fk_Footballers_Week_17_Preview_Championship_Mailbag_Dark_Magic_Fantasy_Football_2026.txt
 NFL/transcripts/week-17/Sm-u0EzNuQ4_PickDawgz_NFL_Picks_Predictions_For_Today_Thursday_12_31_26_FREE_NFL_Best_Bets_a.txt
 NFL/transcripts/week-17/TU4YmXFdz5s_SGPN_Saints_vs_Falcons_Prediction_Picks_Best_Bets_NFL_Week_17.txt
 NFL/transcripts/week-17/TknKdItJJkI_FantasyAlarm_Week_17_Waiver_Wire_Adds_For_Fantasy_Football_CHAMPIONSHIPS.txt
 NFL/transcripts/week-17/V3SJcQgeGyg_FootballersDFS_Week_17_NFL_Preview_Likely_for_Life_Fantasy_Football_DFS_Betting.txt
+NFL/transcripts/week-17/VDTUxcDiQQA_PlayerProfiler_Plays_of_the_Week_Fantasy_Football_Sleepers_for_Week_17.txt
 NFL/transcripts/week-17/VTq4WZVQ2RU_PlayerProfiler_Week_17_Fantasy_Football_Waiver_Wire_MUST_ADD_Players_to_Win_Your_Leag.txt
 NFL/transcripts/week-17/X1riu6dCYdw_SGPN_Eagles_vs_49ers_Prediction_Picks_Best_Bets_NFL_Week_17.txt
 NFL/transcripts/week-17/XkE_Ft_oT48_Footballers_Week_17_Waivers_Playoff_Miracles_David_vs_Goliath_Fantasy_Football_202.txt
 NFL/transcripts/week-17/Xli4HbeMmxk_SGPN_Broncos_vs_Patriots_Prediction_Picks_Best_Bets_NFL_Week_17.txt
+NFL/transcripts/week-17/XoCw8hdYIWw_SportsLine_NFL_Bets_and_Predictions_for_Saturday_s_Games.txt
 NFL/transcripts/week-17/YAdBZcaFP_s_SportsLine_NFL_Picks_Bets_for_Every_Week_17_Game.txt
 NFL/transcripts/week-17/YXpwwY-WeKY_PlayerProfiler_Week_17_Fantasy_Football_Rankings_Must_Starts_Sleepers_Playoff_Advice.txt
 NFL/transcripts/week-17/_CEA3i-Erx8_SGPN_Vikings_vs_Jets_Prediction_Picks_Best_Bets_NFL_Week_17.txt
@@ -42,10 +51,12 @@ NFL/transcripts/week-17/boL1Eyj6RoU_RotoGrinders_PICK_SIX_The_BEST_3_NFL_Games_t
 NFL/transcripts/week-17/bpKYtfL2-oU_SGPN_Texans_vs_Packers_Prediction_Picks_Best_Bets_NFL_Week_17.txt
 NFL/transcripts/week-17/cwHUzZyAQZI_BettingPros_NFL_Sunday_Night_Football_Bets_Player_Props_Broncos_vs_Patriots_Picks.txt
 NFL/transcripts/week-17/dA5Q4JRp6QQ_SGPN_NFL_Week_17_Locks_Dogs_Teasers_Best_Bets.txt
+NFL/transcripts/week-17/dI3wlsyr7mo_PickDawgz_Free_NFL_Betting_Picks_Predictions_Today_01_02_2027_Brian_s_Take_it_to.txt
 NFL/transcripts/week-17/e7jibKGNyAM_SGPN_Colts_vs_Browns_Prediction_Picks_Best_Bets_NFL_Week_17.txt
 NFL/transcripts/week-17/eoUYy_SKuwc_SportsLine_NFL_Week_17_Picks_and_Player_Props_to_Take_Now.txt
 NFL/transcripts/week-17/fM-t82P1R1g_TheAudible_Which_Week_17_matchups_will_decide_your_fantasy_championship_The_Audib.txt
 NFL/transcripts/week-17/fV3QjGsFuug_ActionNetwork_Ravens_vs_Bengals_Picks_Predictions_Best_Bets_for_Thursday_Night_Footb.txt
+NFL/transcripts/week-17/hLm3zatktg8_BettingPros_NFL_Monday_Night_Football_Bets_Player_Props_Texans_vs_Packers_Picks_We.txt
 NFL/transcripts/week-17/hkjlXENWB8k_DFSArmy_NFL_Playoff_Best_Ball_Strategy_Introducing_the_NEW_DFS_Army_Playoff_Be.txt
 NFL/transcripts/week-17/jbJzxNz04vw_SGPN_Chiefs_vs_Chargers_Prediction_Picks_Best_Bets_NFL_Week_17.txt
 NFL/transcripts/week-17/k1PFNVTYes8_BettingPros_Top_10_NFL_Player_Props_Picks_and_Best_Bets_for_Week_17_Prop_Bets_TD_S.txt
@@ -54,45 +65,56 @@ NFL/transcripts/week-17/lOxPncQ6Xu4_SGPNPropcast_NFL_Week_17_Circa_Million_Sprea
 NFL/transcripts/week-17/mixxuE7RcT0_PlayerProfiler_Week_17_TOP_Kickers_Defenses_High_Upside_Streamers.txt
 NFL/transcripts/week-17/nFuqzzj_FK8_ActionNetwork_Our_Anytime_Touchdown_Picks_for_Week_17_of_The_NFL_Season.txt
 NFL/transcripts/week-17/o4vOSse5Jto_SGPN_Steelers_vs_Titans_Prediction_Picks_Best_Bets_NFL_Week_17.txt
+NFL/transcripts/week-17/oxo2phYtETk_SGPN_NFL_Picks_Week_17_Get_To_The_Points.txt
 NFL/transcripts/week-17/pIE0NReuGho_SGPN_Ravens_vs_Bengals_Prediction_Picks_Best_Bets_NFL_Week_17.txt
 NFL/transcripts/week-17/pMUaRq8E4j0_FootballersDFS_Week_17_DFS_Picks_Too_Much_Jameis_Fantasy_Football_DFS_Betting.txt
+NFL/transcripts/week-17/phfczVhHYek_DFSArmy_NFL_Week_17_DFS_Picks_10_Under_10_on_DraftKings_FanDuel.txt
 NFL/transcripts/week-17/q7Mspz4zfYM_SGPNPropcast_NFL_Week_17_Thursday_Night_Football_Player_Props_12_30_26.txt
+NFL/transcripts/week-17/tabqhGh7xEo_SGPNPropcast_NFL_Week_17_Player_Props_1_1_27.txt
 NFL/transcripts/week-17/tuzx9KEKCh0_SGPN_NFL_Week_17_Picks_Best_Bets_Predictions.txt
 NFL/transcripts/week-17/udeEr8T9x8g_RotoGrinders_Ravens_vs_Bengals_TNF_Showdown_NFL_DFS_Picks_Strategy.txt
 NFL/transcripts/week-17/z1S8plIrLk8_ShipItNation_Ravens_vs_Bengals_NFL_DFS_Showdown_TNF_Week_17_Showdown_Shippers_Picks.txt
+NFL/transcripts/week-17/zVV1RXNvIm4_ShipItNation_NFL_DFS_Week_17_Cash_Game_Countdown_DraftKings_FanDuel_DFS_Strategy_an.txt
 NFL/transcripts/week-17/zvMUiOTCEkY_SGPN_Raiders_vs_Cardinals_Prediction_Picks_Best_Bets_NFL_Week_17.txt
 
 # this run:
 NONE    channel Footballers: nothing new in the date window (or everything already saved)
 NONE    channel FootballersDFS: nothing new in the date window (or everything already saved)
 NONE    channel SwankTank: nothing new in the date window (or everything already saved)
-DEFER   RotoGrinders 2ZOAzLa7dic Beer’s Daily Fantasy Six Pack | Week 17 NFL Breakdown  (YouTube rate limit - stopping transcript pulls this run)
-DEFER   RotoGrinders 8iEaPe4ZhU4 Texans vs. Packers MNF Showdown! - NFL DFS Picks & Strategy  (YouTube rate limit hit earlier this run)
-DEFER   RotoGrinders cBXlB-DpDnI Broncos vs. Patriots SNF Showdown! - NFL DFS Picks & Strateg  (YouTube rate limit hit earlier this run)
-DEFER   RotoGrinders I03T6kfWnic LIVE NFL DFS Picks & Strategy for DraftKings & FanDuel! (Wee  (YouTube rate limit hit earlier this run)
-DEFER   RotoGrinders TXi8sBTiRH0 Saturday 2-Gamer! - NFL DFS Picks & Strategy  (YouTube rate limit hit earlier this run)
-DEFER   RotoGrinders MOuvI3Fs_Wc NFL DFS Tournament Strategy for Week 17 on DraftKings & FanD  (YouTube rate limit hit earlier this run)
-DEFER   ShipItNation zVV1RXNvIm4 NFL DFS Week 17 Cash Game Countdown | DraftKings & FanDuel D  (YouTube rate limit hit earlier this run)
-DEFER   SGPN oxo2phYtETk NFL Picks Week 17 | Get To The Points  (YouTube rate limit hit earlier this run)
-DEFER   SGPNPropcast tabqhGh7xEo NFL Week 17 Player Props - 1/1/27  (YouTube rate limit hit earlier this run)
-DEFER   ActionNetwork 6UpaqqT8I5E Commanders vs. Jaguars Prediction & Picks | NFL Best Bets &   (YouTube rate limit hit earlier this run)
-DEFER   DFSArmy MK-n1_5wFlA NFL Week 17 DraftKings DFS | Tournament Tactics: Top Plays,   (YouTube rate limit hit earlier this run)
+NEW     NFL/transcripts/week-17/2ZOAzLa7dic_RotoGrinders_Beer_s_Daily_Fantasy_Six_Pack_Week_17_NFL_Breakdown.txt  (2,103 words)
+UPCOMING RotoGrinders 8iEaPe4ZhU4 Texans vs. Packers MNF Showdown! - NFL DFS Picks & Strategy  (not aired yet - scheduled for 01/04/27 7:30PM)
+UPCOMING RotoGrinders cBXlB-DpDnI Broncos vs. Patriots SNF Showdown! - NFL DFS Picks & Strateg  (not aired yet - scheduled for 01/03/27 7:30PM)
+UPCOMING RotoGrinders I03T6kfWnic LIVE NFL DFS Picks & Strategy for DraftKings & FanDuel! (Wee  (not aired yet - scheduled for 01/03/27 9:30AM)
+UPCOMING RotoGrinders TXi8sBTiRH0 Saturday 2-Gamer! - NFL DFS Picks & Strategy  (not aired yet - scheduled for 01/02/27 3:30PM)
+UPCOMING RotoGrinders MOuvI3Fs_Wc NFL DFS Tournament Strategy for Week 17 on DraftKings & FanD  (not aired yet - scheduled for 01/02/27 2:00PM)
+UPCOMING ShipItNation 57TR1k4WBAk NFL DFS Week 17 Saturday Shippers | Saturday Slate DraftKing  (not aired yet - scheduled for 01/02/27 2:00PM)
+NEW     NFL/transcripts/week-17/zVV1RXNvIm4_ShipItNation_NFL_DFS_Week_17_Cash_Game_Countdown_DraftKings_FanDuel_DFS_Strategy_an.txt  (2,176 words)
+UPCOMING ShipItNation 5tLeFC5YnqI NFL DFS Week 17 Leverage Lane | DraftKings & FanDuel Strateg  (not aired yet - scheduled for 01/02/27 10:00AM)
+NEW     NFL/transcripts/week-17/oxo2phYtETk_SGPN_NFL_Picks_Week_17_Get_To_The_Points.txt  (7,311 words)
+NEW     NFL/transcripts/week-17/tabqhGh7xEo_SGPNPropcast_NFL_Week_17_Player_Props_1_1_27.txt  (5,776 words)
+NEW     NFL/transcripts/week-17/6UpaqqT8I5E_ActionNetwork_Commanders_vs_Jaguars_Prediction_Picks_NFL_Best_Bets_Odds_For_Saturday.txt  (1,017 words)
+NEW     NFL/transcripts/week-17/phfczVhHYek_DFSArmy_NFL_Week_17_DFS_Picks_10_Under_10_on_DraftKings_FanDuel.txt  (3,118 words)
+NEW     NFL/transcripts/week-17/MK-n1_5wFlA_DFSArmy_NFL_Week_17_DraftKings_DFS_Tournament_Tactics_Top_Plays_Stacks_GPP_Str.txt  (19,904 words)
 NONE    channel DFSArmyLive: nothing new in the date window (or everything already saved)
-DEFER   TheAudible -tZw8kI7dfY Week 17 Ask Me Anything Livestream with Bob Harris  (YouTube rate limit hit earlier this run)
-DEFER   PlayerProfiler VDTUxcDiQQA Plays of the Week - Fantasy Football Sleepers for Week 17  (YouTube rate limit hit earlier this run)
-DEFER   Stokastic RnxhW9GDLO4 NFL DFS Sims Tournament Strategy Week 17 | NFL DFS Strategy  (YouTube rate limit hit earlier this run)
-DEFER   Stokastic uIze5h_ox0w NFL DFS Live Before Lock | Saturday Week 17 NFL DFS Picks (C  (YouTube rate limit hit earlier this run)
-DEFER   Stokastic nwDF_vD1qtY NFL DFS Live Before Lock | Week 17 NFL DFS Picks for DraftKi  (YouTube rate limit hit earlier this run)
-DEFER   BettingPros hLm3zatktg8 NFL Monday Night Football Bets & Player Props: Texans vs. Pa  (YouTube rate limit hit earlier this run)
-DEFER   BettingPros qxdyDAX0ipw Sunday NFL Week 17 Best Bets | Expert Picks, Predictions & P  (YouTube rate limit hit earlier this run)
+UPCOMING TheAudible -tZw8kI7dfY Week 17 Ask Me Anything Livestream with Bob Harris  (not aired yet - scheduled for 01/02/27 12:00PM)
+NEW     NFL/transcripts/week-17/VDTUxcDiQQA_PlayerProfiler_Plays_of_the_Week_Fantasy_Football_Sleepers_for_Week_17.txt  (6,930 words)
+NEW     NFL/transcripts/week-17/RnxhW9GDLO4_Stokastic_NFL_DFS_Sims_Tournament_Strategy_Week_17_NFL_DFS_Strategy.txt  (11,052 words)
+UPCOMING Stokastic uIze5h_ox0w NFL DFS Live Before Lock | Saturday Week 17 NFL DFS Picks (C  (not aired yet - scheduled for 01/02/27 3:30PM)
+UPCOMING Stokastic nwDF_vD1qtY NFL DFS Live Before Lock | Week 17 NFL DFS Picks for DraftKi  (not aired yet - scheduled for 01/03/27 10:00AM)
+NEW     NFL/transcripts/week-17/hLm3zatktg8_BettingPros_NFL_Monday_Night_Football_Bets_Player_Props_Texans_vs_Packers_Picks_We.txt  (3,293 words)
+UPCOMING BettingPros qxdyDAX0ipw Sunday NFL Week 17 Best Bets | Expert Picks, Predictions & P  (not aired yet - scheduled for 01/03/27 12:00PM)
 NONE    channel LandYourBets: nothing new in the date window (or everything already saved)
-NONE    channel SportsLine: nothing new in the date window (or everything already saved)
+NEW     NFL/transcripts/week-17/XoCw8hdYIWw_SportsLine_NFL_Bets_and_Predictions_for_Saturday_s_Games.txt  (2,290 words)
 NONE    channel CirclesOff: nothing new in the date window (or everything already saved)
 NONE    channel SlopRules: nothing new in the date window (or everything already saved)
 NONE    channel MattyChucks: nothing new in the date window (or everything already saved)
-DEFER   FantasyAlarm RwFbl_U_gR4 The BEST Week 17 Fantasy Football Plays with guest k  (YouTube rate limit hit earlier this run)
+NEW     NFL/transcripts/week-17/RwFbl_U_gR4_FantasyAlarm_The_BEST_Week_17_Fantasy_Football_Plays_with_guest_k.txt  (13,817 words)
 NONE    channel FantasyAces: nothing new in the date window (or everything already saved)
-NONE    channel PickDawgz: nothing new in the date window (or everything already saved)
+DEFER   PickDawgz RfdnVA1qtqU Chiefs vs Chargers Picks & Predictions 1/2/27 - NFL Picks &   (per-channel cap of 2 reached - raise it in the channel list or it comes next run)
+DEFER   PickDawgz Qyhwn-Ua-Eo COMMANDERS VS JAGUARS 1/2/27 | FREE NFL PICK & PREDICTION |   (per-channel cap of 2 reached - raise it in the channel list or it comes next run)
+NEW     NFL/transcripts/week-17/dI3wlsyr7mo_PickDawgz_Free_NFL_Betting_Picks_Predictions_Today_01_02_2027_Brian_s_Take_it_to.txt  (383 words)
+NEW     NFL/transcripts/week-17/3Vm9AtYx-c8_PickDawgz_Commanders_vs_Jaguars_Picks_Predictions_1_2_27_NFL_Picks_Best_Bets.txt  (764 words)
 NONE    channel KrisFDHelp: nothing new in the date window (or everything already saved)
-DEFER   CallingOurShot DhA-QDhc5to NFL Week 17 Best Picks & Predictions (12-4 Run!) (Saturday,   (YouTube rate limit hit earlier this run)
+NEW     NFL/transcripts/week-17/DhA-QDhc5to_CallingOurShot_NFL_Week_17_Best_Picks_Predictions_12_4_Run_Saturday_Sunday_Monday.txt  (11,464 words)
+NOTE    changed VPN IP 2 time(s) this run after YouTube rate limits
 NOTE    deferred videos are picked up automatically on the next scheduled run
