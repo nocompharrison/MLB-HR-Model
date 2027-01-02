@@ -1,54 +1,74 @@
-# CFB transcripts | week 18 | updated 2026-12-31 20:04 ET
+# CFB transcripts | week 18 | updated 2027-01-02 08:34 ET
 # raw base: https://raw.githubusercontent.com/nocompharrison/MLB-HR-Model/main/
-# 13 files in CFB/transcripts/week-18:
+# 30 files in CFB/transcripts/week-18:
 CFB/transcripts/week-18/-4otTatlK9A_Cover3_CFP_Preview_Predictions_Iowa_vs_Notre_Dame.txt
 CFB/transcripts/week-18/2r9ie2b0KZI_SportsLine_College_Football_BOWL_BETS_for_Thursday.txt
 CFB/transcripts/week-18/3WMEFUd-wvc_Cover3_CFP_Preview_Predictions_Texas_vs_Wake_Forest.txt
 CFB/transcripts/week-18/BbVnfHQMEKs_WagerTalk_Oklahoma_vs_Wisconsin_Citrus_Bowl_CFB_Picks_Predictions_Best_Bets_Davi.txt
+CFB/transcripts/week-18/BgQRy7FBgMs_SportsLine_CFB_Picks_BEST_BETS_for_New_Year_s_Day.txt
+CFB/transcripts/week-18/EvOL3YHoEmc_WagerTalk_College_Football_Playoff_Picks_3_New_Year_s_Day_CFP_Best_Bets_Steve_Me.txt
+CFB/transcripts/week-18/HqtLiM-qjyQ_PickDawgz_LOUSIANA_TECH_VS_MEMPHIS_1_2_27_NCAAF_FREE_VALUE_PLAY_OF_THE_DAY_PICKS.txt
+CFB/transcripts/week-18/I10cXQ7V7E8_WagerTalk_College_Football_Playoff_Picks_TODAY_BYU_vs_Georgia_Texas_vs_Wake_Fore.txt
 CFB/transcripts/week-18/JimhN0pAaM0_SportsLine_Thursday_Night_Football_Picks_College_Football_Picks_NBA_Bets_Early_Ed.txt
+CFB/transcripts/week-18/KBF1q6qmnt0_SportsLine_College_Football_Picks_and_Bets_CFP_Quarterfinals.txt
+CFB/transcripts/week-18/LXNfr7Op66c_PickDawgz_College_Football_Picks_Predictions_For_Today_Saturday_1_2_27_FREE_Coll.txt
 CFB/transcripts/week-18/N5wEnrGSAFo_BBOC_2026_College_Football_Bowl_Betting_Preview_Part_6.txt
 CFB/transcripts/week-18/NLOgYAmgY1I_TCE_College_Football_Playoff_Picks_Last_Of_Bowl_Games.txt
+CFB/transcripts/week-18/PHneYGpJIuc_Cover3_FIESTA_BOWL_INSTANT_REACTION_Utah_Defeats_Miami_CFP_Quarterfinals_Reca.txt
+CFB/transcripts/week-18/RuCraDLYUbI_SportsLine_College_Football_Picks_and_BEST_BETS_for_Wednesday.txt
+CFB/transcripts/week-18/T2aUbv8-M6k_WagerTalk_Iowa_vs_Notre_Dame_Texas_vs_Wake_Forest_CFB_Picks_Predictions_Best_Bet.txt
+CFB/transcripts/week-18/T55Cp09Qgec_SportsLine_College_Football_Picks_and_BEST_BETS_for_Saturday.txt
 CFB/transcripts/week-18/TZ9DrM25mNM_BBOC_College_Football_Playoff_Picks_Predictions_Best_Bets_for_ALL_4_Quarter.txt
+CFB/transcripts/week-18/U71_CF7qEvE_SportsLine_College_Football_Playoff_Picks_NBA_Bets_NHL_Early_Edge.txt
+CFB/transcripts/week-18/WsWhcsugZoU_PickDawgz_College_Football_Picks_For_Today_Saturday_1_2_27_Best_Saturday_CFB_Bet.txt
 CFB/transcripts/week-18/YOToRv4fPRI_BBOC_BYU_vs_Georgia_Picks_Predictions_Best_Bets_for_the_Peach_Bowl_CFP_Quar.txt
+CFB/transcripts/week-18/ewS2Ek8d7AY_Cover3_Notre_Dame_DOMINATED_Without_Even_Playing_Its_Best_Football.txt
+CFB/transcripts/week-18/fT57B1q49qs_CallingOurShot_College_Football_Playoff_Picks_and_Predictions_Friday_January_1st.txt
 CFB/transcripts/week-18/l2QqSNkPKVQ_BBOC_Can_Wake_Forest_Upset_Texas_Our_BEST_BETS_for_the_2027_Rose_Bowl.txt
+CFB/transcripts/week-18/lc-n_a62Gwk_WagerTalk_College_Football_Bowl_Picks_4_Saturday_Games_Best_Bets_Steve_Merril.txt
 CFB/transcripts/week-18/lsKsQ8JMOXk_BBOC_Utah_vs_Miami_Picks_Predictions_Best_Bets_for_the_Fiesta_Bowl_CFP_Quar.txt
 CFB/transcripts/week-18/m5r1H3_bzPE_BBOC_Notre_Dame_vs_Iowa_Picks_Best_Bets_for_the_College_Football_Playoff.txt
+CFB/transcripts/week-18/sDmoFCzaiNs_WagerTalk_Oklahoma_vs_Wisconsin_Ohio_vs_North_Dakota_State_CFB_Picks_Predictions.txt
 CFB/transcripts/week-18/vAT2LsnPpA8_Cover3_CFP_Preview_Predictions_BYU_vs_Georgia.txt
+CFB/transcripts/week-18/wlqusLHX5B0_SportsLine_Fiesta_Bowl_College_Football_BEST_BETS_for_Miami_vs_Utah.txt
 
 # this run:
-DEFER   Cover3 PHneYGpJIuc FIESTA BOWL INSTANT REACTION: Utah Defeats Miami | CFP Quart  (still rate-limited after a new IP - will retry next run)
-DEFER   Cover3 6TFUQ4aUTOs CFP QUARTERFINAL LOCKS 🔒 Best Bets For Every Game | Transfer  (still rate-limited after a new IP - will retry next run)
-NEW     CFB/transcripts/week-18/3WMEFUd-wvc_Cover3_CFP_Preview_Predictions_Texas_vs_Wake_Forest.txt  (2,521 words)
-NEW     CFB/transcripts/week-18/vAT2LsnPpA8_Cover3_CFP_Preview_Predictions_BYU_vs_Georgia.txt  (2,112 words)
-NEW     CFB/transcripts/week-18/-4otTatlK9A_Cover3_CFP_Preview_Predictions_Iowa_vs_Notre_Dame.txt  (2,736 words)
-NEW     CFB/transcripts/week-18/l2QqSNkPKVQ_BBOC_Can_Wake_Forest_Upset_Texas_Our_BEST_BETS_for_the_2027_Rose_Bowl.txt  (2,850 words)
-NEW     CFB/transcripts/week-18/YOToRv4fPRI_BBOC_BYU_vs_Georgia_Picks_Predictions_Best_Bets_for_the_Peach_Bowl_CFP_Quar.txt  (2,979 words)
-NEW     CFB/transcripts/week-18/m5r1H3_bzPE_BBOC_Notre_Dame_vs_Iowa_Picks_Best_Bets_for_the_College_Football_Playoff.txt  (2,873 words)
-NEW     CFB/transcripts/week-18/lsKsQ8JMOXk_BBOC_Utah_vs_Miami_Picks_Predictions_Best_Bets_for_the_Fiesta_Bowl_CFP_Quar.txt  (2,969 words)
-NEW     CFB/transcripts/week-18/N5wEnrGSAFo_BBOC_2026_College_Football_Bowl_Betting_Preview_Part_6.txt  (11,308 words)
-NEW     CFB/transcripts/week-18/TZ9DrM25mNM_BBOC_College_Football_Playoff_Picks_Predictions_Best_Bets_for_ALL_4_Quarter.txt  (12,928 words)
+DEFER   Cover3 -CaZ_l17HLc EARLY SUGAR BOWL PREVIEW: Notre Dame vs. Utah  (still rate-limited after a new IP - will retry next run)
+NEW     CFB/transcripts/week-18/ewS2Ek8d7AY_Cover3_Notre_Dame_DOMINATED_Without_Even_Playing_Its_Best_Football.txt  (2,833 words)
+UPCOMING Cover3 8zWFbW5rddE ROSE BOWL INSTANT REACTION: Texas vs Wake Forest | CFP Recap  (not aired yet - scheduled for 01/02/27 8:00PM)
+NEW     CFB/transcripts/week-18/PHneYGpJIuc_Cover3_FIESTA_BOWL_INSTANT_REACTION_Utah_Defeats_Miami_CFP_Quarterfinals_Reca.txt  (13,646 words)
+NONE    channel BBOC: nothing new in the date window (or everything already saved)
 NONE    channel HitTheBooks: nothing new in the date window (or everything already saved)
 NONE    channel VSiN: nothing new in the date window (or everything already saved)
-NEW     CFB/transcripts/week-18/NLOgYAmgY1I_TCE_College_Football_Playoff_Picks_Last_Of_Bowl_Games.txt  (14,839 words)
-NEW     CFB/transcripts/week-18/BbVnfHQMEKs_WagerTalk_Oklahoma_vs_Wisconsin_Citrus_Bowl_CFB_Picks_Predictions_Best_Bets_Davi.txt  (1,192 words)
+NONE    channel TCE: nothing new in the date window (or everything already saved)
+UPCOMING WagerTalk 2e4a5nrjLfA College Football Bowl Picks, Sharp Money & CBB Best Bets | L  (not aired yet - scheduled for 01/02/27 11:00AM)
+UPCOMING WagerTalk rOLLVxD6b7o College Football Bowl Picks, Sharp Money & CBB Best Bets | L  (not aired yet - scheduled for 01/02/27 11:00AM)
+UPCOMING WagerTalk cA4BOSW7sj8 College Football Playoff & Bowl Picks: 5 Saturday Games | Th  (not aired yet - scheduled for 01/02/27 10:00AM)
+UPCOMING WagerTalk wu9OOaZkLs0 College Football Playoff & Bowl Picks: 5 Saturday Games | Th  (not aired yet - scheduled for 01/02/27 10:00AM)
+NEW     CFB/transcripts/week-18/EvOL3YHoEmc_WagerTalk_College_Football_Playoff_Picks_3_New_Year_s_Day_CFP_Best_Bets_Steve_Me.txt  (4,589 words)
+NEW     CFB/transcripts/week-18/I10cXQ7V7E8_WagerTalk_College_Football_Playoff_Picks_TODAY_BYU_vs_Georgia_Texas_vs_Wake_Fore.txt  (1,945 words)
+NEW     CFB/transcripts/week-18/lc-n_a62Gwk_WagerTalk_College_Football_Bowl_Picks_4_Saturday_Games_Best_Bets_Steve_Merril.txt  (4,032 words)
+NEW     CFB/transcripts/week-18/T2aUbv8-M6k_WagerTalk_Iowa_vs_Notre_Dame_Texas_vs_Wake_Forest_CFB_Picks_Predictions_Best_Bet.txt  (1,618 words)
+NEW     CFB/transcripts/week-18/sDmoFCzaiNs_WagerTalk_Oklahoma_vs_Wisconsin_Ohio_vs_North_Dakota_State_CFB_Picks_Predictions.txt  (1,664 words)
 NONE    channel SplitZoneDuo: nothing new in the date window (or everything already saved)
 NONE    channel BettingPros: nothing new in the date window (or everything already saved)
 NONE    channel LandYourBets: nothing new in the date window (or everything already saved)
 DEFER   SportsLine BxJdLfW997A College Football Picks and BEST BETS for Tuesday!  (per-channel cap of 6 reached - raise it in the channel list or it comes next run)
-NEW     CFB/transcripts/week-18/JimhN0pAaM0_SportsLine_Thursday_Night_Football_Picks_College_Football_Picks_NBA_Bets_Early_Ed.txt  (9,788 words)
-NEW     CFB/transcripts/week-18/2r9ie2b0KZI_SportsLine_College_Football_BOWL_BETS_for_Thursday.txt  (1,860 words)
-DEFER   SportsLine KBF1q6qmnt0 College Football Picks and Bets: CFP Quarterfinals  (still rate-limited after a new IP - will retry next run)
-DEFER   SportsLine wlqusLHX5B0 Fiesta Bowl: College Football BEST BETS for Miami vs. Utah!  (YouTube rate limit - stopping transcript pulls this run)
-DEFER   SportsLine U71_CF7qEvE College Football Playoff Picks + NBA Bets + NHL | Early Edge  (YouTube rate limit hit earlier this run)
-DEFER   SportsLine RuCraDLYUbI College Football Picks and BEST BETS for Wednesday!  (YouTube rate limit hit earlier this run)
+NEW     CFB/transcripts/week-18/T55Cp09Qgec_SportsLine_College_Football_Picks_and_BEST_BETS_for_Saturday.txt  (1,463 words)
+NEW     CFB/transcripts/week-18/BgQRy7FBgMs_SportsLine_CFB_Picks_BEST_BETS_for_New_Year_s_Day.txt  (3,317 words)
+NEW     CFB/transcripts/week-18/KBF1q6qmnt0_SportsLine_College_Football_Picks_and_Bets_CFP_Quarterfinals.txt  (6,741 words)
+NEW     CFB/transcripts/week-18/wlqusLHX5B0_SportsLine_Fiesta_Bowl_College_Football_BEST_BETS_for_Miami_vs_Utah.txt  (1,829 words)
+NEW     CFB/transcripts/week-18/U71_CF7qEvE_SportsLine_College_Football_Playoff_Picks_NBA_Bets_NHL_Early_Edge.txt  (8,472 words)
+NEW     CFB/transcripts/week-18/RuCraDLYUbI_SportsLine_College_Football_Picks_and_BEST_BETS_for_Wednesday.txt  (917 words)
 NONE    channel CirclesOff: nothing new in the date window (or everything already saved)
 NONE    channel SlopRules: nothing new in the date window (or everything already saved)
 NONE    channel MattyChucks: nothing new in the date window (or everything already saved)
 NONE    channel FantasyAlarm: nothing new in the date window (or everything already saved)
 NONE    channel FantasyAces: nothing new in the date window (or everything already saved)
-DEFER   PickDawgz DTnFrgfIrHU BAYLOR VS MISSOURI 12/31/26 | NCAAF FREE VALUE PLAY OF THE D  (YouTube rate limit hit earlier this run)
-DEFER   PickDawgz GOaz6Vrd2KQ Free CFB Betting Picks & Predictions Today 12/31/2026 | Bria  (YouTube rate limit hit earlier this run)
+NEW     CFB/transcripts/week-18/HqtLiM-qjyQ_PickDawgz_LOUSIANA_TECH_VS_MEMPHIS_1_2_27_NCAAF_FREE_VALUE_PLAY_OF_THE_DAY_PICKS.txt  (1,426 words)
+NEW     CFB/transcripts/week-18/WsWhcsugZoU_PickDawgz_College_Football_Picks_For_Today_Saturday_1_2_27_Best_Saturday_CFB_Bet.txt  (2,023 words)
+NEW     CFB/transcripts/week-18/LXNfr7Op66c_PickDawgz_College_Football_Picks_Predictions_For_Today_Saturday_1_2_27_FREE_Coll.txt  (2,469 words)
 NONE    channel KrisFDHelp: nothing new in the date window (or everything already saved)
-DEFER   CallingOurShot fT57B1q49qs College Football Playoff Picks and Predictions! (Friday, Jan  (YouTube rate limit hit earlier this run)
-NOTE    changed VPN IP 4 time(s) this run after YouTube rate limits
+NEW     CFB/transcripts/week-18/fT57B1q49qs_CallingOurShot_College_Football_Playoff_Picks_and_Predictions_Friday_January_1st.txt  (3,340 words)
+NOTE    changed VPN IP 3 time(s) this run after YouTube rate limits
 NOTE    deferred videos are picked up automatically on the next scheduled run
